@@ -24,9 +24,17 @@ Version 0.2\\
 
 \begin{itemize}
 
-\item $M_\mathrm{bc}$ convention: $M_\mathrm{bc} = \sqrt{E_\mathrm{beam}^2 - p_\mathrm{Brecon}^2 c^2}/c^2$ where $E_\mathrm{beam} = \sqrt{s}/2$ and $p_\mathrm{Brecon}$ is the reconstructed B momentum.
+\item You must be consistent with unit choices across the entire
+  paper: unitful quantities, figure axes and labels, equations 
+  
+\item $M_\mathrm{bc}$ convention:
+  \[
+  M_\mathrm{bc} = \sqrt{E_\mathrm{beam}^2 - p_\mathrm{B}^2 c^2}/c^2
+  \]
+  where $E_\mathrm{beam}$ is the energy of the beam and $p_\mathrm{B}$
+  is the B momentum, both in the center-of-mass frame.
 
-\item Unit convention:  Include factors of $c$ (natural units are discouraged).
+% \item Unit convention: Include factors of $c$ (natural units are discouraged).
 
 \item HEP jargon may be used if it improves readability or clarity or is conventionally used; the first occurence should be defined. Examples of acceptable jargon include ``tracks'', ``clusters'' and  ``MC simulation''. 
 
@@ -56,40 +64,67 @@ The context of the measurements should be given. However, abbreviations and defi
 
 \item Paper abstracts should not contain citations.
 
-\item A helicity angle (like all angles) should be defined in a SINGLE frame of reference, e.g., "the $K^*$ helicity angle is the angle in the $K^*$ rest frame
-between the $K$ direction and the direction opposite that of the $B$."
+\item A helicity angle (like all angles) should be defined in a
+  \emph{single} frame of reference, e.g., in $B \to K^* \gamma$,
+  $K^*\to K\pi$, the $K^*$ helicity angle is the angle in the $K^*$
+  rest frame between the $K$ direction and the direction opposite that
+  of the $B$.
 
-\item "which" is usually preceded by a comma for a non-restrictive clause and sets off secondary or subordinate information, while "that" does not take a comma.
+\item "That'' cannot be preceded by a comma, but ``which'' can
+  be. Therefore use ``which'' before auxiliary information and
+  proeceed it by a comma and ``that'' before necessary information
+  without a comma.
 
-\item Hyphenation: compound adjectives are hyphenated but compound nouns are typically not, e.g., "round-the-clock shifts," "flux-return yoke"
-but "charm quark" or "x axis" should not be hyphenated.
-Words ending in -ly (almost) never take a hyphen.
+\item Hyphenation: compound adjectives are hyphenated but compound
+  nouns are typically not, e.g., "round-the-clock shifts,"
+  "flux-return yoke" but "charm quark" or "$x$ axis" should not be
+  hyphenated.  Two-word compound adjectives with an -ly adverb are
+  usually unhyphenated.
 
-\item "respectively" should be used only when there is possibility of ambiguity.
-"respectively" should come as close as possible to the items it refers to, preferably immediately after.
+%\item "respectively" should be used only when there is possibility of
+%  ambiguity.  "respectively" should come as close as possible to the
+%  items it refers to, preferably immediately after.
 
-\item We will follow Physical Review journal practice.
-Citations should come immediately after the item it refers to, e.g., "We generate events with EVTGEN [41], include radiative corrections with PHOTOS [42], and simulate the detector response with Geant4 [43], to produce official Belle II Monte Carlo samples."
+\item We recommend citations immediately followe the items they refer
+  to, e.g., "We generate events with EVTGEN~[41], include radiative
+  corrections with PHOTOS~[42], and simulate the detector response
+  with Geant4~[43] to produce official Belle II Monte Carlo samples."
 
-\item The unitarity angles should be referred to as $\phi_1$, $\phi_2$, and $\phi_3$.
-An author can put the explanation "$\phi_1$, $\phi_2$, $\phi_3$ also known as a $\beta$, $\alpha$, $\gamma$" in parentheses or in a footnote/endnote but then these should not be used again.
+\item The unitarity angles should be referred to as $\phi_1$,
+  $\phi_2$, and $\phi_3$.  You should explain that $\phi_1$, $\phi_2$,
+  $\phi_3$ are also known as $\beta$, $\alpha$, $\gamma$ in
+  parentheses or in a footnote but then these should not be used
+  again. Do not write ``$\phi_1/\beta$''.
 
+\item To be delivered: statement on $S$ and $C$ vs $S$ and $A$.
+  
+\end{itemize}
+
+Further style recommendations:
+
+\begin{itemize}
+  
 \item Excessive use of parentheses should be avoided.
 
-\item Avoid "statistics" use "amount of data" or "integrated luminosity" etc...
+\item Do not use ``statistics'' to mean ``amount of data'' or
+  ``integrated luminosity'' etc.
 
 \item Do not introduce unnecessary variables.
 
-\item Labels should be in Roman fonts (if longer than one letter)
+\item Labels should be in Roman fonts (especially if longer than one
+  letter)
 
-\item Avoid "Gaussian" use "Gaussian function"
+\item ``Gaussian'' is an adjective requiring a noun: use ``Gaussian
+  function'' or ``Gaussian distribution''
 
-\item Remember "while" usually means "but"
+\item Remember ``while'' means ``but'' except when used to mean ``simultaneously''.
 
-\item "Similar" is not "identical"
+\item ``Similar'' is not ``identical'' and may require explanation of
+  a difference.
 
-\item Do not replace "verbs" with "nouns".
-"We perform a measurement" $\longrightarrow$ "We measure"; "The results are in good agreement" $\longrightarrow$ "The results agree well".
+\item Do not replace verbs with nouns.  "We perform a measurement"
+  $\longrightarrow$ "We measure"; "The results are in good agreement"
+  $\longrightarrow$ "The results agree well".
 
 \item "It allows to" is incorrect.
 

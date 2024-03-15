@@ -13,27 +13,29 @@ Compile the example note for more detailed instructions.
 ## Git repository
 
 The first step is to make a fork of this repository.
-Click the `Create fork` button in the left bar.
-Select `Belle II Docs` as project and enter the note or publication identifier as project name.
-Make sure `Enable fork syncing` is checked and click `Fork repository`.
+Click the `Fork` button at the top right.
 
 ![Create fork](doc/fork_button.png)
+
+Enter the note or publication identifier as project name and give `belle2/documents` as namespace.
+Then click `Fork project`.
+
 ![Fork repository](doc/fork_repository.png)
 
-Get the URL of the repository by clicking the `Clone` button in the left bar.
+Get the URL of the repository by clicking the blue `Code` button at the right then the copy icon.
 
 ![Clone](doc/clone.png)
 
-If you have added your ssh key to stash (recommended) use the SSH URL, otherwise the HTTP URL.
+If you have added your ssh key to stash (recommended) use `Clone with SSH`, otherwise `Clone with HTTPS`.
 Clone the repository to get a local version of the repository:
 
-    git clone ssh://git@stash.desy.de:7999/b2d/belle2-note-xx-yyyy-zzz.git
+    git clone git@gitlab.desy.de:belle2/documents/belle2-note-xx-yyyy-zzz.git
 
 Tell your colleagues about the repository if you want to share the work on the document.
 Use git commands to push and pull changes.
 If you want to edit the document with Overleaf see the instructions [below](#overleaf).
 
-Use `Fork syncing` in the `Repository settings` of your git repository or the command
+Use the command
 
     ./update
 

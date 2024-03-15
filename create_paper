@@ -8,11 +8,16 @@ import subprocess
 
 # check arguments
 if len(sys.argv) != 2:
-    print('ERROR: The tar file name has to be given as argument')
+    print('ERROR: The journal name has to be given as argument')
     sys.exit(1)
 
 target = sys.argv[1]
 base = os.path.splitext(target)[0]
+
+# check existence of authors.xml
+if not os.path.exists('authors.xml'):
+    print('ERROR: The authors.xml file is needed. Run ./update')
+    sys.exit(1)
 
 # read file and remove comments at the beginning
 def get_content(filename):
@@ -54,10 +59,10 @@ dependencies = {
     'jhep': ['jheppub.sty', 'JHEP.bst'],
     'epjc': ['svjour.cls', 'svepj.clo'],
 }
-files = ['paper.pdf', 'paper.tex', 'paper.bbl', 'references.bib', 'orcidlink.sty', 'definitions.tex', 'belle2-symbols.tex'] + dependencies.get(base, [])
+files = ['paper.pdf', 'paper.tex', 'paper.bbl', 'references.bib', 'orcidlink.sty', 'definitions.tex', 'belle2-symbols.tex', 'authors.xml'] + dependencies.get(base, [])
 if os.path.isdir('figures'):
     files.append('figures')
 subprocess.run(['tar', 'czvf', 'arxiv.tgz'] + files)
-if private and os.path.exists('authors.xml'):
+if private:
     files += ['paper-PRIVATE.pdf', 'authors.xml']
     subprocess.run(['tar', 'czvf', 'journal.tgz'] + files)

@@ -41,6 +41,12 @@ Use the command
 
 to get the latest version of acknowledgements or any other update of the template.
 
+As there are three different versions of acknowledgements you have to choose one with the command
+
+    ./acknowledgements TYPE
+
+where `TYPE` is `1` for Belle only, `2` for Belle II only, and `3` for Belle + Belle II publications.
+Rerun this command whenever you have executed the `./update` command.
 
 <br>
 

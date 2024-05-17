@@ -13,16 +13,11 @@ Compile the example note for more detailed instructions.
 ## Git repository
 
 The first step is to make a fork of this repository.
-Click the `Fork` button at the top right.
+Ask [Thomas](mailto:Thomas.Kuhr@lmu.de) to create such a fork.
+Include the document identifier in the request to Thomas.
+(In urgent cases you can first make a fork in your personal area and give Thomas the rights to move it.)
 
-![Create fork](doc/fork_button.png)
-
-Enter the note or publication identifier as project name and give `belle2/documents` as namespace.
-Then click `Fork project`.
-
-![Fork repository](doc/fork_repository.png)
-
-Get the URL of the repository by clicking the blue `Code` button at the right then the copy icon.
+Get the URL of the **forked** repository (not the template repository) by clicking the blue `Code` button at the right then the copy icon.
 
 ![Clone](doc/clone.png)
 

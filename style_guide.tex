@@ -16,7 +16,7 @@
 
 \begin{center}
 {\LARGE\bfseries Belle II Style Guide}\\[24pt]
-Version 3.0 (June 11, 2024)\\
+Version 3.1 (June 11, 2024)\\
 \today
 \end{center}
 
@@ -29,29 +29,29 @@ Version 3.0 (June 11, 2024)\\
   
 \item $M_\mathrm{bc}$ convention:
   \[
-  M_\mathrm{bc} = \sqrt{E_\mathrm{beam}^2 - \vec{p}_\mathrm{B}^2 c^2}/c^2
+  M_\mathrm{bc} = \sqrt{E_\mathrm{beam}^2 - \vec{p}_\mathrm{B}^~2 c^2}/c^2
   \]
   where $E_\mathrm{beam}$ is the energy of the beam and $\vec{p}_\mathrm{B}$
   is the B momentum, both in the center-of-mass frame.
 
 % \item Unit convention: Include factors of $c$ (natural units are discouraged).
 
-\item HEP jargon may be used if it improves readability or clarity or is conventionally used; the first occurence should be defined. Examples of acceptable jargon include ``tracks'', ``clusters'' and  ``MC simulation''. 
+\item HEP jargon may be used if it improves readability or clarity or is conventionally used; the first occurence should be defined. Examples of acceptable jargon include ``tracks'', ``clusters'', ``MC simulation'' or "MC simulated data". The term "charged tracks", which refers to the recontructed trajectories of charged particles, is standard jargon in high energy physics. 
 
-\item We encourage the use of the active voice rather than the passive voice.
+\item We advise the use of the active voice rather than the passive voice.
 
 \item We encourage the use of the paragraph break for readability.
 
-\item "standard model", "the universe" etc...should not be capitalized.
+\item "standard model", "the universe" etc...should not be capitalized following the Physical Review journal convention. 
 Only proper nouns should be capitalized.
 
 \item The term "Monte Carlo" or "MC" (if previously defined) should be used as an adjective, e.g., "Monte Carlo simulation," or "MC events." Journal style guides stipulate that "Monte Carlo" or "MC" should not be used as a stand-alone noun. The use of "simulation" is also allowed.
 
 \item The term "toy MC simulation" should be defined in the text.
 A typical definition is a "a simplified fast simulation in which observables are sampled from PDFs."
-The first use of "toy" should be in quotes.
+The first use of "toy" should be in quotes. "Toy MC experiments" is allowed once the term "Toy MC" is defined. 
 
-\item Inverse fb$^{-1}$ is a unit of integrated luminosity and should be used to specify the size of data samples. The phrase "392 fb$^{-1}$ of data" is fine.
+\item Inverse fb$^{-1}$ is a unit of integrated luminosity and should be used to specify the size of data samples. The phrase "392 fb$^{-1}$ of data" is fine and direct.
 (For data recorded at the $\Upsilon(4S)$, the size is alternatively or additionally specified in terms of the number of $B\bar{B}$ pairs).
 
 \item The statement ``Charge-conjugate modes are implicitly included in the analysis.'' should be an endnote/reference and given as early as possible at an appropriate point in the paper. Please add "unless otherwise noted" if there are exceptions.
@@ -61,7 +61,7 @@ This will improve readability and facilitate the PDG and HFLAV including the res
 
 \item {\bf Abstract} should state the following as concisely as feasible: what was measured; where it was done (i.e. Belle II); 
 specify e+e- collisions as well as the CM energy and integrated luminosity; 
-what methodology was used (e.g. inclusive tagging or FEI);  what the primary results and main conclusions are.
+what methodology was used (e.g. inclusive tagging or Full Event Interpretation);  what the primary results and main conclusions are.
 However, abbreviations and definitions should not be included in the abstract.
 
 \item Paper abstracts should not contain citations.
@@ -75,6 +75,14 @@ Figure captions should be below the figure, table captions above the table.
   $K^*\to K\pi$, the $K^*$ helicity angle is the angle in the $K^*$
   rest frame between the $K$ direction and the direction opposite that
   of the $B$.
+
+  \item The use of the term "trigger" is fine. For example, 
+  "Events including an energetic ISR photon are selected with a hardware-based ECL trigger." 
+  If there is a selection using the high level trigger (HLT) computer farm, this can be described separately.  
+
+\item Here is an experimental sentence on "blind analysis". 
+"To reduce experimental bias, the signal region in data is examined only
+after the entire analysis procedure is finalized." Note that "experimental bias" covers a broad range of possibilities.
 
 \item "That'' cannot be preceded by a comma, but ``which'' can
   be. Therefore use ``which'' before auxiliary information and

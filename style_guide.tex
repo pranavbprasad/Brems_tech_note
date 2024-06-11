@@ -16,7 +16,7 @@
 
 \begin{center}
 {\LARGE\bfseries Belle II Style Guide}\\[24pt]
-Version 3.1 (June 11, 2024)\\
+Version 3.3 (June 11, 2024)\\
 \today
 \end{center}
 
@@ -29,7 +29,7 @@ Version 3.1 (June 11, 2024)\\
   
 \item $M_\mathrm{bc}$ convention:
   \[
-  M_\mathrm{bc} = \sqrt{E_\mathrm{beam}^2 - \vec{p}_\mathrm{B}^~2 c^2}/c^2
+  M_\mathrm{bc} = \sqrt{E_\mathrm{beam}^2 - \vec{p}_\mathrm{B}^{~2} c^2}/c^2
   \]
   where $E_\mathrm{beam}$ is the energy of the beam and $\vec{p}_\mathrm{B}$
   is the B momentum, both in the center-of-mass frame.
@@ -39,6 +39,19 @@ Version 3.1 (June 11, 2024)\\
 \item HEP jargon may be used if it improves readability or clarity or is conventionally used; the first occurence should be defined. Examples of acceptable jargon include ``tracks'', ``clusters'', ``MC simulation'' or "MC simulated data". The term "charged tracks", which refers to the recontructed trajectories of charged particles, is standard jargon in high energy physics. 
 
 \item We advise the use of the active voice rather than the passive voice.
+
+\item We recommend the following order of sections in a journal paper after the abstract. 
+\begin{enumerate}
+\item Introduction 
+\item Accelerator and Detector description
+\item Data samples used
+\item MC simulation and samples 
+\item Event selection (describe the "blind analysis" procedure)
+\item Signal extraction (e.g. describe the fitting method or "cut and count" procedure). Here one should give the main result with statistical uncertainties. 
+\item Systematic uncertainties and biases
+\item Conclusions (Give the final result including statistical and systematic uncertainties. If theoretical uncertainities are relevant, these should be clearly stated. Compare to previous measurements and desscribe the impact of the result)
+\item Appendices and Supplementary Material 
+\end {enumerate}
 
 \item We encourage the use of the paragraph break for readability.
 
@@ -112,6 +125,12 @@ after the entire analysis procedure is finalized." Note that "experimental bias"
 
 \item To be delivered: statement on $S$ and $C$ vs $S$ and $A$.
   
+\item For analyses that calculate Bayesian upper limits, we recommend using the correct terminology "credibility level" rather than "confidence level". The following endnote is recommended to avoid confusion: 
+[xx endnote number] For Bayesian upper limits, it is now standard to quote
+credibility intervals rather than confidence levels, which
+are appropriate for frequentist analysis. See K. Gray et al., Journal of Modern Applied Statistical Methods, Vol. 14, No. 1, 
+pp. 43-52 (2015).
+
 \end{itemize}
 
 Further style recommendations:

@@ -62,7 +62,6 @@ The content of publications is split in multiple files so that a draft version f
 Use
  * [`title.tex`](title.tex) for the title,
  * [`abstract.tex`](abstract.tex) for the abstract,
- * [`pacs.tex`](pacs.tex) for PACS codes,
  * [`body.tex`](body.tex) for the main content, and
  * [`material.tex`](material.tex) for all further figures and numbers that should be approved for public presentation.
 

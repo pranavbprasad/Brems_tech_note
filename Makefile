@@ -1,5 +1,5 @@
 # input files
-SOURCES:=title.tex abstract.tex pacs.tex body.tex authors.tex material.tex acknowledgements.tex \
+SOURCES:=title.tex abstract.tex body.tex authors.tex material.tex acknowledgements.tex \
          definitions.tex references.bib instructions.tex belle2-symbols.tex belle2.bst $(wildcard figures/*)
 
 # default is note

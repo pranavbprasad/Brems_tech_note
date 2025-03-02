@@ -288,4 +288,72 @@ https://cdn.journals.aps.org/files/styleguide-pr.pdf.
   \item{Use of generative AI:} Please see the separate guide on the appropriate use of generative AI tools in preparation of papers.
 \end{itemize}
 
+\appendix{Describing AI and Machine Learning algorithms used}
+
+For shorter papers it is challenging to provide details of machine learning algorithms used in an analysis.  At minimum the
+algorithm type (or implementation) should be mentioned. For example
+``We use the libSVM implementation of a Support Vector Machine [REF] to ... '', or ``We use the FastBDT [REF] algorithm to ... ''.  Where
+possible a reference should be given for the implementation of the algorithm.
+
+For longer papers, where there is no space limitation, then there should be sufficient explanation of the machine
+learning algorithm used so that a reader could reasonably replicate the procedure used.  Relevant information about the
+features used for the algorithm (i.e. input variables), algorithm, configuration, training approach etc. should be provided.
+For example if using a BDT you may wish to consider adapting the template below (the Adaboost is described below, as one example of
+a boosting algorithm):
+
+\begin{adjustwidth}{2.5em}{0pt}
+  ``We train a Boosted Decision Tree (BDT) using the Ada.M1 boost algorithm [REF] to supress continuum background. The                                                              
+  input variables (or features) used are [complete the list]. The maximum depth of the tree is X.                                                                                   
+  The training data are [to explain what you use for training, how many                                                                                                             
+  examples and what those examples correspond to]. The trained BDT is validated by [Again, explain how you have done this].''
+\end{adjustwidth}
+If pruning of the tree is used, then mention that fact, along with the threshold for pruning.  If you split the data into
+test/train/validate samples, then the description should be expanded to accommodate for that.  Likewise if you are using a
+random forest, then the number of trees in the forest needs to be specified.
+
+For example if using an MLP you may wish to consider adapting the template below:
+\begin{adjustwidth}{2.5em}{0pt}
+  ``We train an MLP to supress continuum background. The input variables (or features) used are [complete the list].
+  The training data used are [to explain what you use for training, how many examples and what those examples correspond to].
+  The trained BDT is validated by [Again, explain how you have done this].  The MLP is configured with X hidden layers with
+  $M_1:M_2:M_3...:M_n$ hidden layers, and Y output nodes.  The network uses an [specify] activation function,
+  and an [specify] loss function.  The [specify] optimiser is used to train the network, with a learning rate of [specify].
+\end{adjustwidth}
+If you split the data into test/train/validate samples, then the description should be expanded to accommodate for that.
+If different activation functions are used for different layers, then that should be specified, likewise if the loss function
+as a regularisation term (e.g. weight regularisation or some penalty term), then that should be specified.
+
+There is a huge array of machine learning models spanning SVMs, CNN's, GNNs, RNNs, transformer networks etc. as supervised
+learning algorithms, and an equally broad range of unsupervised methods.  There are too many variants to make specific recommendations
+for all of these algorithm variants - however please use the above examples as indicators of the levels of detail (and
+citations) that you use in your algorithm.   In cases where toy are adopting transfer learning (for example using AlexNet or
+some more modern trained deep learning algorithm), then it is essential to cite the original source, and note the model used
+as the starting point.  This will help with readability and documenting the integrity of our work in perpetuity.  For example with
+a soft margin SVM the kernel function is essential to define the algorithm being used.
+
+If you use cross validation methods in your analysis, then this needs to be described in detail (e.g. $k$-fold, leave $1$ out,
+leave $p$ out variants), with an appropriate reference to the method made.
+
+Regarding nomenclature it should be noted that the computer science terminology differs from the jargon developed in particle
+physics.  It is acceptable to use the computer science terminology if that is familiar to you.  For example:
+
+
+\begin{table*}[!ht]
+  \caption{Terminology mapping between some of the particle physics jargon and computer science (CS) nomenclature for machine learning.} \label{tbl:ml}
+  \begin{center}
+  \begin{tabular}{l|cccc}\hline\hline
+  Typical particle physics jargon & Corresponding CS terminology      \\ \hline
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%                                                            
+  Input variables                             & Features           \\
+  Space corresponding to the input variables  & Feature space      \\
+  Model parameter                             & Hyper parameter    \\
+  Learning rate                               & Learning rate      \\
+  Event                                       & Example            \\
+  Loss function                               & Loss function or Objective function \\
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%                                                            
+  \hline \hline
+  \end{tabular}
+  \end{center}
+  \end{table*}
+      
 \end{document}

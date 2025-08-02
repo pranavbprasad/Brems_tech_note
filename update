@@ -111,7 +111,8 @@ if [ "${RESULT}" != 0 ]; then
   exit 1
 fi
 ${COMMAND} authors-PRIVATE.tex "https://authors.belle2.org/deliver.pl?A=${ID}" &> /dev/null
-${COMMAND} authors.xml "https://authors.belle2.org/deliver.pl?M=${ID}" &> /dev/null
+${COMMAND} authors-arxiv.xml "https://authors.belle2.org/deliver.pl?M=${ID}" &> /dev/null
+${COMMAND} authors.xml "https://authors.belle2.org/deliver.pl?X=${ID}" &> /dev/null
 grep "does not exist" authors.xml &> /dev/null
 if [ "$?" = 0 ]; then
   rm -f authors.xml

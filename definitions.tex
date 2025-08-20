@@ -23,12 +23,15 @@
 \input{belle2-symbols}
 
 % Links for reviewtool
-%\def\analysis{XZY}   % uncomment this line and replace XZY with the analysis number from docs.belle2.org to enable clicking on line/figure/table numbers to add comments
+%\def\analysis{XYZ}   % Uncomment this line and replace XZY with the analysis number from docs.belle2.org
+                      % to enable the feature of clicking on line/figure/table numbers to add comments
+                      % https://docs.belle2.org/pub_data/analyses/XYZ/
+                      %                                            ^--- this is the analysis number
 \ifthenelse{\isundefined{\analysis}}{
     \renewcommand\thelinenumber{\hypertarget{line.\arabic{linenumber}}{\arabic{linenumber}}}
 }{
-    \renewcommand\thelinenumber{\hypertarget{line.\arabic{linenumber}}{\href{https://docs.belle2.org/pub_data/\analysis/reviewtool/\#comment=line.\arabic{linenumber}}{\arabic{linenumber}}}}
-    \renewcommand\thefigure{\href{https://docs.belle2.org/pub_data/\analysis/reviewtool/\#comment=figure.\arabic{figure}}{\arabic{figure}}}
-    \renewcommand\thetable{\href{https://docs.belle2.org/pub_data/\analysis/reviewtool/\#comment=table.\arabic{table}}{\Roman{table}}}
-%    \renewcommand\theequation{\href{https://docs.belle2.org/pub_data/\analysis/reviewtool/\#comment=equation.\arabic{equation}}{\arabic{equation}}}
+    \renewcommand\thelinenumber{\hypertarget{line.\arabic{linenumber}}{\href{https://docs.belle2.org/pub_data/analyses/\analysis/reviewtool/\#comment=line.\arabic{linenumber}}{\arabic{linenumber}}}}
+    \renewcommand\thefigure{\href{https://docs.belle2.org/pub_data/analyses/\analysis/reviewtool/\#comment=figure.\arabic{figure}}{\arabic{figure}}}
+    \renewcommand\thetable{\href{https://docs.belle2.org/pub_data/analyses/\analysis/reviewtool/\#comment=table.\arabic{table}}{\Roman{table}}}
+%    \renewcommand\theequation{\href{https://docs.belle2.org/pub_data/analyses/\analysis/reviewtool/\#comment=equation.\arabic{equation}}{\arabic{equation}}}
 }

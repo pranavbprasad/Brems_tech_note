@@ -57,7 +57,7 @@ dependencies = {
     'prl': [],
     'prd': [],
     'jhep': ['jheppub.sty', 'JHEP.bst'],
-    'epjc': ['svjour.cls', 'svepj.clo'],
+    'epjc': ['svjour3.cls', 'svglov3.clo'],
 }
 files = ['paper.pdf', 'paper.tex', 'paper.bbl', 'references.bib', 'orcidlink.sty', 'definitions.tex', 'belle2-symbols.tex', 'authors-arxiv.xml'] + dependencies.get(base, [])
 if os.path.isdir('figures'):

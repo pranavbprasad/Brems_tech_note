@@ -77,7 +77,7 @@ Add them to the git repository with the command
 
 ### References
 
-The file [`references.bib`](references.bib) contains recommended references.
+The file [`references.bib`](references.bib) contains recommended references.  Be sure to include standard references to Belle II software publications if relevant.
 You can add your own references by getting the bibtex information from [INSPIRE HEP](https://inspirehep.net/) with the command
 
     ./addref [ID]

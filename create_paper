@@ -34,7 +34,7 @@ paper = paper.replace('\\begin{document}', '\\begin{document}\n\n\\vspace*{-3\\b
 private = None
 if os.path.exists('authors-PRIVATE.tex'):
     private = get_content(f'{base}.tex')
-for part in ['definitions', 'authors', 'title', 'abstract', 'body', 'acknowledgements', 'material']:
+for part in ['definitions', 'authors', 'title', 'abstract', 'body', 'acknowledgements', 'material', 'data']:
     print(part)
     content = get_content(f'{part}.tex')
     paper = paper.replace(f'\\input{{{part}}}', content)

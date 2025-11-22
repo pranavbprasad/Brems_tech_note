@@ -22,10 +22,10 @@
 \input{belle2-symbols}
 
 % Links for reviewtool
-%\def\analysis{XYZ}   % Uncomment this line and replace XZY with the analysis number from docs.belle2.org
+%\def\analysis{XYZ}   % Uncomment this line and replace XZY with the analysis ID from docs.belle2.org
                       % to enable the feature of clicking on line/figure/table numbers to add comments
                       % https://docs.belle2.org/pub_data/analyses/XYZ/
-                      %                                            ^--- this is the analysis number
+                      %                                            ^--- this is the analysis ID
 \ifthenelse{\isundefined{\analysis}}{
     \renewcommand\thelinenumber{\hypertarget{line.\arabic{linenumber}}{\arabic{linenumber}}}
 }{

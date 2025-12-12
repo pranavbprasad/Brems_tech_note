@@ -120,7 +120,7 @@ will produce the file `draft-diff36e3ee54.pdf` with indication of changes with r
 If you want to edit the document (collaboratively) in [Overleaf](https://www.overleaf.com), you can connect your git repository with an Overleaf document in the following way:
 * Create a blank new project in Overleaf.
 * Remove `main.tex` by clicking the three dots next to it and then `Delete`.
-* Get the git URL of your Overleaf project by clicking `Git` in the `Menu` and then taking the displayed string after `git clone`.
+* Get the git URL of your Overleaf project by clicking `Integrations` in the left panel, select `Git` and then taking the displayed string after `git clone`.
 * Run the command `./connect_overleaf` with the git URL as argument in your local repository directory.
 
 Keep your local repository directory to sync changes in Overleaf to the Belle II Docs repository from time to time with the command

@@ -1,247 +1,174 @@
-\section{Title, abstract, and main text}
-Write the title in the file \texttt{title.tex}, the abstract in the file \texttt{abstract.tex}, and all other text in \texttt{body.tex}.
-It is recommended to use one line per sentence in the latex files because it makes diffs between versions more readable.
+% WRITE THE MAIN TEXT IN THIS FILE.
+\section{Introduction}
+\subsection{Theory}
 
-\section{Draft versions}
-Fill the information about the paper draft in the file \texttt{draft.tex} and about internal/conference notes in \texttt{note.tex}.
+Charged particles lose energy in traversing a medium in two ways: the ionisation energy
+loss and the process of radiation loss or bremsstrahlung. The radiative
+collisions of electrons occur principally with the atomic nuclei of the medium. 
+Bremsstrahlung occurs mainly in the electric fields of atomic nuclei: the nucleus decelerates an electron and a photon is emitted. The single-photon spectrum is approximately proportional to dE'/E' (where E' is the photon energy). Consequently, the total radiative energy loss of an electron of energy \(E\) traversing a thickness \(dx\) is proportional to \(E\); one may write
+\[
+\left(\frac{dE}{dx}\right)_{\text{rad}}=\frac{E}{X_0},
+\]
+where \(X_0\) is the radiation length. Integrating gives the mean energy \(\langle E\rangle\) of a beam of initial energy \(E_0\) after passing through thickness \(x\):
+\[
+\langle E\rangle = E_0\,e^{-x/X_0}.
+\tag{11.18}
+\]
+Thus \(X_0\) is the thickness that reduces the mean electron energy by a factor \(e\).
 
-\section{Figures}
-Put your figures in the subdirectory \texttt{figures}.
-Add them to the git repository with the commend \texttt{git add figures/*}.
+The ionization energy loss \(\left(dE/dx\right)_{\text{ion}}\) for fast electrons is roughly constant, while the average radiative loss \(\left(dE/dx\right)_{\text{rad}}\) scales \( \propto E\); therefore radiation dominates at sufficiently high energy. The critical energy \(E_c\) is defined by
+\[
+\left(\frac{dE}{dx}\right)_{\text{ion}} = \left(\frac{dE}{dx}\right)_{\text{rad}} \quad \Longrightarrow \quad \left(\frac{dE}{dx}\right)_{\text{ion}} = \frac{E_c}{X_0}.
+\]
 
-\section{Symbols}
-Several Latex macros with standard symbols to be used in \belletwo documents are provided in \texttt{belle2-symbols.tex}.
+Electrons and positirons have a much higher probability of emitting bremsstrahlung photons than heavier charged particles, such as muons or charged pions, because the bremsstrahlung cross section varies as \(1/m^2\), where \(m\) is the mass of the charged particle. \cite{Perkins:1982xb}
 
-\section{Author list}
-Replace the file \texttt{authors.tex} with the actual author list.
+\subsection{Bremsstrahlung in Belle- II}
 
-\section{References}
-The recommended references are
-\begin{itemize}
-\item \belletwo physics: \cite{Kou:2018nap}
-\item B factories: \cite{Bevan:2014iga}
-\item Belle: \cite{Brodzicka:2012jm}
-\item CKM matrix: \cite{Kobayashi:1973fv}
-\item Belle II detector: \cite{Abe:2010gxa}
-\item SuperKEKB: \cite{Akai:2018mbz}
-\item \evtgen: \cite{Lange:2001uf}
-\item \pythia: \cite{Sjostrand:2014zea}
-\item \kkmc: \cite{Jadach:1999vf}
-\item \tauola: \cite{Jadach:1990mz}
-\item \photos: \cite{Barberio:1990ms}
-\item \geant: \cite{Agostinelli:2002hh}
-\item basf2: \cite{Kuhr:2018lps}
-\item FEI: \cite{Keck:2018lcd}
-\item PDG: \cite{Zyla:2020zbs}
-\item HFLAV: \cite{Amhis:2019ckw}
-\end{itemize}
-Some other standard references are available in \texttt{references.bib}. To add your own references to the bibtex file use the command \texttt{./addref} with the arXiv number or inspire ID as argument.  The added entries are might still need some editing:
-\begin{itemize}
-\item check that Latex symbols in the titles are properly rendered (use \belletwo symbols whenever possible);
-\item page ranges should in many cases be shortened to just  having the start page;
-\item collaborations might need to be added or indeed just the word  ``collaboration'' put after them;
-\item for errata and/or addenda use the fields \texttt{extraPrefix}, \texttt{extraVolume}, \texttt{extraPages}, \texttt{extraYear}, and \texttt{extraDoi}, as done for example in Ref.~\cite{Kou:2018nap}.
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.6\textwidth]{/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Schematic-view-of-the-Belle-II-detector-top-half-in-comparison-to-the-previous-Belle.png}
+    \caption{Schematic of The Belle-II exeriment}
+    \label{fig:BelleII_schematic}
+\end{figure}
 
-\end{itemize}
+In Belle II, most of the material budget is concentrated in the inner layers (beampipe ,PXD,
+SVD). Electrons have a high probability of emitting a photon in these inner layers. The emitted photons are radiated at a tangent to the electron trajectory at the emission point. Therefore, the photons are expected to be found close to the extrapolated electron track position in the ECL. The energy of these photons can be added to the energy of the electron to account for the energy loss in the reconstruction. These photons are meausred in the Electromagnetic Calorimeter (ECL). The ECL is located at a radius of about 1.3 m from the interaction point and covers. It consists of a barrel and two endcaps, made of CsI(Tl) crystals. The ECL covers the polar angle range from $12.4^\circ$ to $155.1^\circ$.
 
-\section{Acknowledgements}
-Use the command \texttt{./update} to get the latest version of the acknowledgements and any other updates of the template.
 
-\section{Additional Material}
-Add all figures and numbers that should be approved for public presentation in the file \texttt{material.tex}.
 
-\section{Compiling the latex}
-Use the \texttt{make} command to compile the latex.
-Possible build targets are
-\begin{itemize}
-\item \texttt{note} (default) for internal notes and for conference notes;
-\item \texttt{draft} for paper drafts to be used for collaboration wide review;
-\item \texttt{prl} for submission to PRL;
-\item \texttt{prd} for submission to PRD;
-\item \texttt{jhep} for submission to JHEP;
-\item \texttt{epjc} for submission to EPJC.
-\end{itemize}
+\subsection{Bremsstrahlung Recovery Methods}
 
-\section{Word counting for PRL}
-Use the \texttt{make prlcount} command to perform a word counting following PRL requirements.
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.6\textwidth]{/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png}
+    \caption{Schematic of Bremsstrahlung emission and recovery}
+    \label{fig:brems_schematic}
+\end{figure}
 
-\section{Drafting Belle II notes}
-Here are examples of questions to ask yourself while drafting a Belle II note.
+\subsubsection{\texttt{correctBremsBelle} (Old- in use method)}
+Belle- II currently employs a simple bremsstrahlung recovery algorithm that searches for ECL clusters within a fixed cone, symmetric in phi and theta, around the extrapolated electron track position at the (ECL).
+The energy of the photons with the smallest polar angle with respect to the electron track is added to the electron energy. The method is simple but has some limitations. One is that the fixed cone assumes that the ECL is symmetrix in phi and theta. As shown in the Figure \ref{fig:BelleII_schematic} we near full coverage in phi (barrel) but in the endcaps there are gaps in phi due to the presence of the beam pipe and other detector components. Another limitation is that the fixed cone does not take into account the bremsstrahlung emission angle dependence on the electron energy. The bremsstrahlung angle difference decreases with increasing electron energy. Therefore, a fixed cone may be too large for high-energy electrons, leading to the inclusion of unrelated ECL clusters, or too small for low-energy electrons, leading to the exclusion of relevant bremsstrahlung photons. 
 
-\subsection*{Basic questions}
+
+\subsubsection{\texttt{correctBrems} (New method)}
+
+The updated bremsstrahlung recovery method in Belle-II uses a more sophisticated approach by defining a bremsstrahlung relation between the electron track and ECL clusters based on a normalized angular distance. This method should allow for a more accurate identification of bremsstrahlung photons by considering the detector geometry and the energy dependence of the bremsstrahlung photon anglular difference. 
+
+
+The bremsstrahlung relation weight is defined as
+\[
+\max!\left(
+\frac{\left|\phi_{\text{cluster}}-\phi_{\text{hit}}\right|}{\Delta\phi_{\text{cluster}}+\Delta\phi_{\text{hit}}},;
+\frac{\left|\theta_{\text{cluster}}-\theta_{\text{hit}}\right|}{\Delta\theta_{\text{cluster}}+\Delta\theta_{\text{hit}}}
+\right).
+\]
+where \(\phi_{\text{cluster}}\) and \(\theta_{\text{cluster}}\) are the azimuthal and polar angles of the ECL cluster, respectively, and \(\phi_{\text{hit}}\) and \(\theta_{\text{hit}}\) are the azimuthal and polar angles of the extrapolated electron track position at the ECL, respectively. The terms \(\Delta\phi_{\text{cluster}}\) and \(\Delta\theta_{\text{cluster}}\) represent the angular sizes of the ECL cluster in the azimuthal and polar directions, respectively, while \(\Delta\phi_{\text{hit}}\) and \(\Delta\theta_{\text{hit}}\) denote the uncertainties in the extrapolated electron track position at the ECL in the azimuthal and polar directions, respectively. \cite{Kuhr:2018lps}
+
+Some updates were made to \texttt{correctBrems} in MC16 as listed below:
 
 \begin{itemize}
-\item What are you looking for?
-Describe it in one or two sentences, and give a reference.
-If you must, you can include a Feynman diagram.
-
-\item What is interesting about it?
-Explain the physics motivation for your analysis
-
-\item What previous measurements exist?
-Give references to previous measurements and discuss
-how your measurement relates to them (\eg more data,
-better method, independent cross-check, \etc).
-
-\item How did you look for it?
-Keep it very simple: \eg ``we looked for an invariant mass peak in the
- continuum'', or ``we looked for $B$-decays to this final state'', or
-``we looked for a two-body $XY$ mass peak in $B \to XYZ$ decays''
-
-\item What data sample did you use?
-Give experiment numbers, total int-luminosity;
-specify if you used on-resonance data, off-resonance data, or both;
-and which skim.
-
-\item Did you use a signal MC sample?
-Yes or No;
-if Yes, describe the assumptions / generator settings
-used to generate it, and the sample size
-
-\item What about background MC?
-Yes or No; details as for signal MC
-
-\item What basf2 versions did you use?
-Give the basf2 version used for MC generation, skimming, and
-analysis (maybe they're different, so be specific), and any other
-version-number information that might be relevant here.
-
-\item Where can one find your analysis code?
-Give the location of the git repository with your analysis code.
+    \item The most likely hypothesis no longer needs to be an electron
+    \item No requirement on the number of CDC hits or the energy fraction of clusters wrt the track (was set to 0.02- 1 times the  electron energy)
+    \item Maximally allowed significance is increased from 3 to 10.  
+    \item Described in detail here \href{https://gitlab.desy.de/belle2/software/basf2/-/issues/7913#note_616152}{Gitlab Issue - 7193}
+    
 \end{itemize}
 
-\subsection*{Skimming}
 
+
+\section{Testing and Validation}
+
+% Mention the photos used as the generator for the bremsstrahlung photons. Also mention the samples used for testing and validation of the algorithm.
+
+\section{Setup}
+ To test the bremsstrahlung recovery we reconstructed \( B^{-} \rightarrow J/\Psi (\rightarrow \ell^+ \ell^-) K^-\). 
+ Since this is a purely hadronic decay with 3 charged final state particles, it is a relatively pure sample to test the reconstruction of the electron momentum post bremsstrahlung recovery. Additionally, we can compare against the muon decay channel as the muons miniamally interact with the detector material. 
+
+ The selection criteria for the \( B^{-} \rightarrow J/\Psi (\rightarrow \ell^+ \ell^-) K^-\) decay are listed below.
+% Left column: text
 \begin{itemize}
-
-\item Did you use a skim?
-Apart from using an official skim,
-did you use a skimming module to reduce the size of the data/MC?
-Answer Yes or No.
-If Yes, and it's taken from someone else's analysis, give a reference.
-If No, skip the rest of the subsection.
-
-\item If yes, list the cuts used by the skim
-An itemized list is fine: \eg invariant mass cuts on combinations,
-multiplicity cuts, PID cuts.
-If some variable is non-standard, and you also use it in your main
-analysis code, you can postpone the description until
-the event selection section.
-
-\item What fraction of events pass the skim condition?
-If you know the fraction for signal and background MC samples, 
-quote that as well.
-
+    \item Analysis performed on the full Run~1 $B^+ \rightarrow J/\Psi(\ell^+\ell^-)K^+$ signal skim sample (skim code: 73000200).
+    \item Electron candidates are selected with an uncorrected track-based selection:
+    \begin{itemize}
+        \item $\texttt{electronID} > 0.3$
+        \item $p_T > 0.3~\mathrm{GeV}$
+    \end{itemize}
+    \item The standard lists were used for muon and kaon candidates.
+    \item $J/\Psi$ candidates are reconstructed in the dilepton channels
+    $J/\Psi \rightarrow e^+e^-$ and $J/\Psi \rightarrow \mu^+\mu^-$, requiring
+    \[
+        2.5 < M_{\ell^+\ell^-} < 3.5~\mathrm{GeV}.
+    \]
+    \item $B^+$ candidates are reconstructed via $B^+ \rightarrow J/\Psi K^+$. (The seletion is loose for $|\Delta E|$ and $M_{bc}$ to be sensitive   electrons with large energy loss due to bremsstrahlung.)
+    \[
+        M_{\mathrm{bc}} > 5.26~\mathrm{GeV}, \qquad |\Delta E| < 0.6~\mathrm{GeV}.
+    \]
+    \item Each photon is used at most once for bremsstrahlung correction.
+    \item Photon cluster candidates used for bremsstrahlung recovery must satisfy:
+    \begin{itemize}
+        \item $\texttt{clusterNHits} > 1.5$ ,
+        \item $|\texttt{clusterTiming}| < 200~\mathrm{ns}$,
+        \item $20 < \texttt{clusterE} < 1500~\mathrm{MeV}$,
+        \item $\texttt{multiplePhotons} = \texttt{False}$.
+    \end{itemize}
 \end{itemize}
+ 
+Both \texttt{correctBrems} and \texttt{correctBremsBelle} were applied and the relavent parameters were adjusted. The minimum photon energy and the acceptance of the photon clusters were tested through the entire range of acceptance. 
 
-\subsection*{Event selection}
+\begin{table}
+    \centering
+    \small
+    \begin{tabular}{l c c}
+        \textbf{Algorithm} & \textbf{Angle / Max Threshold} & \textbf{ $E_\gamma^{min}$ (MeV)} \\
+        correctBrems       & 0.1 -- 10.0                   & 20 -- 100 \\
+        CorrectBremsBelle  & 0.05 -- 0.200                 & 20 -- 100 \\
+    \end{tabular}
+    \caption{Parameter ranges scanned for Brems Functions}
+\end{table}
 
-\begin{itemize}
 
-\item How do you select tracks, ECL clusters, \KS candidates \etc for further analysis?
-\eg list minimum track momenta and allowed ranges in polar angle; 
- minimum $E_\gamma$ or energy asymmetry cuts for $\pi^0$; 
- V0 cuts for \KS and \Lz; $\pi^0/\eta$ veto for hard gammas...
 
-\item Do you have any cuts against a very general class of background?
- \eg if you're looking for a $B$-decay,
- list your continuum-suppression cuts:
- if they are copied from another Belle II analysis, give the reference.
+\subsection{Optimization}
 
-\item Once you've selected tracks, $\pi^0$ candidates \etc, how do you select events?
- Give an itemized list:
-\eg multiplicity cuts, PID cuts,
- valid combinations of particles
- to form your signal candidates, ...
+To find the optimal parameters for the corrections we tested mutilpe photon evenrgies on a smaller MC sample of experiment 12 MC16rd. Then the optimal settings for both methods were used to compare against Data.
 
-\item How many events survive?
- If you know this for each stage of the analysis (\ie how many events
- survive after each cut) perhaps you could list this in a table,
- especially if you know the answer for signal/background MC as well.
- If not, just write what you do know.
+\subsubsection{Metrics of Correction}
 
-\item You probably have a ``signal region'': how is it defined?
- \eg give $(M_{\rm bc}, \Delta E)$ cuts if appropriate,
- invariant mass windows for your signal candidates...
+\subsubsection*{Electron Momentum Reconstruction}
 
-\item Do you get multiple signal candidates in an event?	If so, how do you handle them?
+Figure~\ref{fig:momentum_residuals_nobrems} compares the reconstructed momentum residuals of signal electrons with those of the muon control channel. 
 
-\item What about sideband regions, or control samples?
+The uncorrected electron sample shows a pronounced low-momentum (left) tail, consistent with energy loss from unrecovered bremsstrahlung photons. In the absence of bremsstrahlung, the electron momentum residual distribution is expected to closely resemble that of the muon channel.
 
-\item How many events make it into your signal/sideband regions?
- Again, this should be an easy question. If you know this for signal
- and background MC, also give those numbers here.
+To characterize these effects and to evaluate the performance of bremsstrahlung correction algorithms in later sections, we use the RMS of the residual distribution and the fraction of events in the low-momentum tail as key metrics. These observables are sensitive to both under-correction, which leaves a residual tail, and over-correction, which can broaden the distribution or introduce high-momentum distortions.
 
-\end{itemize}
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.48\textwidth]{/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf}
+  \hfill
+  \includegraphics[width=0.48\textwidth]{/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf}
+  \caption{Momentum residual distributions for uncorrected signal electrons (left) and muons (right).}
+  \label{fig:momentum_residuals_nobrems}
+\end{figure}
 
-\subsection*{Data/MC agreement}
+Once the energy corrections are applied using the distribution should be closer to the muon channel without associating a fake photon which results in overcorrection (shown in Figure \ref{fig:overcorrection_cbb_electrons})
 
-\begin{itemize}
+\begin{figure}
+    \centering
+    \includegraphics[width = 0.6\textwidth]{/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png}
+    \caption{Overcorrected Bremsstrahlung Case (\texttt{correctBremsBelle} Method)}
+    \label{fig:overcorrection_cbb_electrons}
+\end{figure}
 
-\item How did you verify that the MC describes your data?
 
-\item If the MC does not describe the data sufficiently well, how did you determine and apply corrections or calibrations?
 
-\end{itemize}
+\subsubsection*{$J/\Psi$ Reconstruction}
 
-\subsection*{Analysis}
 
-\begin{itemize}
+\section{ Data Comparison Studies and Angular distributions}
 
-\item How do you obtain the signal yield?
- \eg using a fit to $\Delta E$ or an invariant mass distribution, 
- or by counting, \etc; give details.
 
-\item How do you make sure your analysis is unbiased?
- Describe the data hiding technique you used.
 
-\item What result do you get (on MC)?
- If you use a fit, show it here, as well as giving the result.
- In any case, show the appropriate plots.
- Keep the signal in data hidden until you got the approval
- to look at it from the reviewers.
+\section{Further steps and Conclusion}
 
-\item Are there any other relevant results/plots/\etc?
- \eg show sideband distributions and yields if you know them,
- or yields in control samples...
-
-\item How did you verify that the signal extractions gives a correct estimate of the signal yield?
- Describe how you checked the fit, \eg with pseudo-experiments.
-
-\item How have you estimated the efficiency of your selection/analysis?
- If you're just looking for some final state, perhaps the answer is
- ``I used the MC described at... to estimate it''.
- Or if you're looking for an XY peak in $B \to XYZ$ decays,
- perhaps you've done a check in $M(XY)$ bins.
- Anyway, please give the details.
-
-\item What is the relevant ``physics number'' for this analysis?
- It might be a cross-section; or a product of branching fractions,
- or $\sigma \times\BF\times\BF$;
- or a quasi-two-body fraction
- $\BF(B \to \L Z) \times \BF(\L \to XY) / \BF(B \to XYZ)$.
-
-\item So, what value do you find for this number?
- Please also include all numbers you use in any calculation.
-
-\item Have you done any studies of systematic error? If yes, what studies? With what result?
- Answer Yes or No, describe all details.
-
-\end{itemize}
-
-\subsection*{Other issues}
-\begin{itemize}
-
-\item Is there anything important that has been missed so far?
-
-\item Are there other, related analyses being done by you or by people in your group?
-
-\item Do you plan to extend this analysis in the future?
- Basically, answer Yes, No, or Not Sure; and give details if appropriate.
-
-\item Do you have a plan for a longer writeup of this analysis?
- Answer Yes or No; ``No'' is an acceptable answer, if it's the truth.
- If this analysis is part of a wider study (\eg of a particular
- final state in $B$-decay), mention it here.
-
-\end{itemize}

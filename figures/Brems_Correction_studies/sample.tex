@@ -1,0 +1,756 @@
+%----------------------------------------------------------------------------------------
+%    PACKAGES AND THEMES
+%----------------------------------------------------------------------------------------
+
+
+
+% add arrows to mark loose and tight brems correction
+\documentclass[aspectratio=169,xcolor=dvipsnames]{beamer}
+\usetheme{SimpleDarkBlue}
+\usepackage{tikz}
+\usepackage{array}
+\usepackage{hyperref}
+
+\usepackage{booktabs} % Allows the use of \toprule, \midrule and \bottomrule in tables
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{pgffor}
+\usepackage{etoolbox}
+%----------------------------------------------------------------------------------------
+%    TITLE PAGE
+%----------------------------------------------------------------------------------------
+
+\title{Bremsstrahlung Correction MC studies using $B^+ \rightarrow J/\psi(\rightarrow \ell^+ \ell^-) K^+$}
+\subtitle{Validation study for New correctBrems module}
+\author{Pranav Prasad, Dr. Philipp Horak, Prof. Bob Kowalewski}
+
+\institute
+{
+    Department of Physics \\
+    University of Victoria % Your institution for the title page
+}
+\date{\today} % Date, can be changed to a custom date
+
+%----------------------------------------------------------------------------------------
+%    PRESENTATION SLIDES
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+\begin{frame}
+    % Print the title page as the first slide
+    \titlepage
+\end{frame}
+
+
+
+
+\section{Introduction and Testing Method}
+
+
+
+\begin{frame}{Bremsstrahlung Correction in Belle II}
+\begin{columns}[T,onlytextwidth]
+  % --- Left column: Text ---
+  \begin{column}{0.55\textwidth}
+    \small 
+    \begin{itemize}
+        \item Electrons traversing the beampipe and vertex detectors often emit photons
+        \item Which are ideally are absorbed in the ECL. 
+        \item If uncorrected, this causes momentum underestimation for reconstruction
+        \item The old Belle function uses a cone from the inner layers to find photons in the ECL
+        \item The new Belle II function extrapolates the tangent of the electron trajectory at every VXD hit to the ECL
+        \item Then searches for brems photon in the extrapolated area.
+        
+    \end{itemize}
+
+
+  \end{column}
+
+  % --- Right column: Image ---
+  \begin{column}{0.45\textwidth}
+    \begin{figure}
+        \centering
+        \includegraphics[width=\linewidth]{Screenshot 2025-08-20 at 15.09.48.png}
+        \caption{ \hyperlink{https://indico.belle2.org/event/9760/contributions/63326/attachments/23341/34484/20230711anatoolsmeeting.pdf}{ From Zihan Wang's slides}}
+        \label{fig:sketch}
+    \end{figure}
+  \end{column}
+\end{columns} 
+'\end{frame}
+
+
+\begin{frame}{Update to \texttt{correctBrems}}
+\begin{columns}[T,onlytextwidth]
+  % --- Left column: Text ---
+  \begin{column}{0.40\textwidth}
+    \small 
+    \begin{itemize}
+        \item The most likely hypothesis no longer needs to be an electron
+        \item No requirement on the number of CDC hits or the energy fraction of clusters wrt the track (was set to 0.02- 1 times the  electron energy)
+        \item Maximally allowed significance is increased from 3 to 10. \( \text{Max Acceptance} = \max\!\left(\tfrac{|\phi_c-\phi_h|}{\Delta\phi_c+\Delta\phi_h}, 
+        \tfrac{|\theta_c-\theta_h|}{\Delta\theta_c+\Delta\theta_h}\right)\) 
+        \item  Need to test if $\Delta\theta$ or $\Delta\phi$ is the limiting factor
+        \item Described in detail here \hyperlink{}{https://gitlab.desy.de/belle2/software/basf2/-/issues/7913#note_616152}
+        
+    \end{itemize}
+
+
+  \end{column}
+
+  % --- Right column: Image ---
+  \begin{column}{0.45\textwidth}
+    \begin{figure}
+        \centering
+        \includegraphics[width=\linewidth]{Screenshot 2025-08-20 at 15.09.48.png}
+        \caption{ \hyperlink{https://indico.belle2.org/event/9760/contributions/63326/attachments/23341/34484/20230711anatoolsmeeting.pdf}{ From Zihan Wang's slides}}
+        \label{fig:sketch}
+    \end{figure}
+  \end{column}
+\end{columns} 
+\end{frame}
+
+
+\begin{frame}{Threshold Testing Setup}
+
+\begin{columns}[T]
+    % Left column: text + table
+    \begin{column}{0.65\textwidth}
+        \begin{itemize}
+            \item Ran on exp 12 MC16rd $B^+ \rightarrow J/\psi (\ell^+ \ell^-) K^+$  signal skims
+            \item Applied Brems functions on muons as well to estimate the fake rate 
+            \item Use a photon for correction only once 
+            \item Photon cluster requirements: 
+              \begin{itemize}
+                  \item $\texttt{clusterNHits} > 1.5$ (at least 2 hits)
+                  \item $|\texttt{clusterTiming}| < 200$ ns
+                  \item $\texttt{photonEmin} < \texttt{clusterE} < 1500$ MeV
+                  \item \texttt{multiplePhotons = False}
+              \end{itemize}
+        \end{itemize}
+
+        \vspace{0.0em}
+        \begin{table}
+            \centering
+            \small
+            \begin{tabular}{l c c}
+                \toprule
+                \textbf{Algorithm} & \textbf{Angle / Max Threshold} & \textbf{ $E_\gamma^{min}$ (MeV)} \\
+                \midrule
+                correctBrems       & 0.1 -- 10.0                   & 20 -- 100 \\
+                CorrectBremsBelle  & 0.05 -- 0.200                 & 20 -- 100 \\
+                \bottomrule
+            \end{tabular}
+            \caption{Parameter ranges scanned for Brems Functions}
+        \end{table}
+    \end{column}
+
+    % Right column: thumbnail plot
+    \begin{column}{0.35\textwidth}
+        \centering
+        \includegraphics[width=0.85\linewidth]{special_p_reco/nobrems_p_reco_e+.pdf}
+        \vspace{0.3em}
+        
+        {\scriptsize Electron momentum distribution}
+    \end{column}
+\end{columns}
+
+\end{frame}
+
+
+
+\begin{frame}{Metrics of Correction}
+\begin{columns}[T]
+  % Left column: two images side by side
+  \begin{column}{0.7\textwidth}
+    \begin{figure}
+      \begin{minipage}{0.48\linewidth}
+        \includegraphics[width=\linewidth]{momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf}
+        \caption{Uncorrected Electron Momentum Residuals}
+      \end{minipage}
+      \hfill
+      \begin{minipage}{0.48\linewidth}
+        \includegraphics[width=\linewidth]{momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf}
+        \caption{Uncorrected Muon Momentum Residuals}
+      \end{minipage}
+    \end{figure}
+  \end{column}
+
+  % Right column: bullet points
+  \begin{column}{0.3\textwidth}
+    \begin{itemize}
+      \item Clear left tail in uncorrected electron events
+      \item If electrons didn't brem in detector, distribution should resemble muons
+      \item Metrics: RMS and tail fraction check under/over-corrections
+    \end{itemize}
+  \end{column}
+\end{columns}
+\end{frame}
+
+
+\begin{frame}{Metrics of Correction}
+\begin{columns}[T]
+  % Left column: two images side by side with arrow
+  \begin{column}{0.8\textwidth}
+    \begin{figure}
+      \begin{minipage}{0.47\linewidth}
+        \includegraphics[width=\linewidth]{momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf}
+        \caption{Uncorrected Electron Momentum Residuals}
+      \end{minipage}%
+      \hfill
+      % Arrow between the two plots
+      \begin{minipage}{0.04\linewidth}
+        \centering
+        \tikz{\draw[->, red, very thick] (0,0) -- (0.4,0);}
+      \end{minipage}%
+      \hfill
+      \begin{minipage}{0.48\linewidth}
+        \includegraphics[width=\linewidth]{momentum_residuals/electron_correctbrems_e-_momentumABS_gamma20.0_theta3.000.pdf}
+        \caption{Brems correction applied Momentum Residuals}
+      \end{minipage}
+    \end{figure}
+  \end{column}
+
+  % Right column: bullet points
+  \begin{column}{0.3\textwidth}
+    \begin{itemize}
+      \item Clear left tail in uncorrected electron events
+      \item Once correction applied the left tail should reduce without overcorrection
+      \item Metrics: RMS and tail fraction check under/over-corrections
+    \end{itemize}
+  \end{column}
+\end{columns}
+\end{frame}
+
+
+
+% add  simpler brems tail distribution fraction for the data give an intro simple plot to show how the rest are done then show 4 plots with muons and the electrons
+\section{Results}
+
+
+
+\begin{frame}{Results - RMS of residuals}
+        \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf}
+            \caption{CorrectBremsRMS of ($p_{reco}-p_{gen}$) }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{momentum_residuals/electron_CorrectBremsBelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf}
+            \caption{CorrectBremsBelle RMS of ($p_{reco}-p_{gen}$) }
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+
+    \vspace{-0.4cm}  % Adjust vertical spacing if needed add brems correction to the plots
+
+    \begin{itemize}
+        \item Dependence of photon thresholds for both methods (increasing lower threshold leads to larger momentum added)
+        \item \texttt{correctBremsBelle} more fake photons with wider cone 
+        \item Raising the threshold from 3 to 10 adds no extra photons, showing the fake-rate is very low — otherwise we would see more random photons added (i.e higher std).
+    \end{itemize}
+\end{frame}
+
+% add a section on the tail fraction to explain the calulcultion in more detail and show the nobrems case with the % of events that need correction
+
+\begin{frame}{Brems corrected fraction}
+    \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_brems_fraction_heatmap.pdf}
+            \caption{CorrectBremsElectron Brems corrected fraction   }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{tail_analysis/electron_CorrectBremsBelle_e-_CorrectBremsBelle_Electron_brems_fraction_heatmap.pdf}
+            \caption{CorrectBremsBelle Electron Brems corrected fraction }
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+    \begin{itemize}
+        \item The tail fraction for the electrons is 29.5\% for the uncorrected case
+        \item The Optimal corrections for both does also seem to be around 26-27\% brems correction 
+        \item CorrectBremsBelle is quite sensitive to thresholds and does overcorrect more often
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{ Brems Corrected Fraction - Muon Fake Correction } % chech the  tails both tails 
+        \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{tail_analysis/muon_correctbrems_mu-_CorrectBrems_Muon_brems_fraction_heatmap.pdf}
+            \caption{CorrectBremsMuons Brems corrected fraction   }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{tail_analysis/muon_CorrectBremsBelle_mu-_CorrectBremsBelle_Muon_brems_fraction_heatmap.pdf}
+            \caption{CorrectBremsBelle Muons Brems corrected fraction }
+            \label{fig:correctbrems}
+        \end{minipage}
+
+    \end{figure}
+
+    \vspace{-0.5cm}  % Adjust vertical spacing if needed
+
+    \begin{itemize}
+        \item \texttt{correctBrems} has much fewer fake muon corrections (Factor of 3 for Optimalcase)
+        \item Optimal setting \texttt{correctBrems} does outperform \texttt{CorrectBremsBelle} 
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Tail Fraction Metric}
+\begin{columns}[T]
+  % Left column: two images side by side
+  \begin{column}{0.7\textwidth}
+    \begin{figure}
+      \begin{minipage}{0.48\linewidth}
+        \includegraphics[width=\linewidth]{new_tail_fraction_method/reference_core_fit.pdf}
+        \caption{Uncorrected Electron Momentum Residuals with Mirrored Fit}
+      \end{minipage}
+      \hfill
+      \begin{minipage}{0.48\linewidth}
+        \includegraphics[width=\linewidth]{new_tail_fraction_method/dist_e0.02_acc3.00_matched.pdf}
+        \caption{Corrected Electron Momentum Residuals- correctBrems}
+      \end{minipage}
+    \end{figure}
+  \end{column}
+
+  % Right column: bullet points
+  \begin{column}{0.4\textwidth}
+    \begin{itemize}
+      \item  Uncorrected Tail Fraction- Fit triple gaussian to $+\text{ve}$ side of distribution
+      \item  Positive side is ony effected by the resolution of the distribution. 
+      \item This method shows the # of true electrons that did brem. 
+      \item Also can use to estimate the under/overcorrection
+    \end{itemize}
+    
+  \end{column}
+\end{columns}
+\end{frame}
+
+
+
+
+\begin{frame}{correctBrems vs. CorrectBremsBelle - Tail fraction }
+    \begin{figure}[htbp]
+    \centering
+    \begin{minipage}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{tail_gauss_simplified/heatmaps/heatmap_correctbrems_electrons.pdf}
+        \caption{CorrectBrems tail fraction}
+        \label{fig:correctbrems}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{tail_gauss_simplified/heatmaps/heatmap_correctbremsbelle_electrons.pdf}
+        \caption{CorrectBremsBelle tail fraction}
+        \label{fig:correctbremsbelle}
+    \end{minipage}
+    \end{figure}
+
+    \vspace{-0.5cm}
+
+    \begin{itemize}
+        \item  $\text{Tail fraction}=\frac{|N(P_{reco} - P_{gen})|> 25}{N(Total)}$ 
+        \item \texttt{correctBrems} has much fewer overcorrections         
+        \item The tail for the electrons have 29.5\% for the uncorrected case
+        \item 8\% relative improvement between new and old function 
+    \end{itemize}
+
+    % Tiny thumbnail at bottom right
+    \vspace{-2.1cm}    \hfill\hspace{1.0cm}\includegraphics[width=0.21\textwidth]{Screenshot 2025-09-15 at 22.11.40.png}
+\end{frame}
+
+\begin{frame}{ Positive Tail Fraction - Overcorrection}
+        \begin{figure}[htbp]
+    \centering
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{tail_gauss_simplified/heatmaps/heatmap_positive_correctbrems_electrons.pdf}
+        \caption{CorrectBrems tail fraction}
+        \label{fig:correctbrems}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{tail_gauss_simplified/heatmaps/heatmap_positive_correctbremsbelle_electrons.pdf}
+        \caption{CorrectBremsBelle tail fraction}
+        \label{fig:correctbremsbelle}
+    \end{minipage}
+    \end{figure}
+
+    \vspace{-0.5cm}
+
+    \begin{itemize} 
+        \item \texttt{correctBrems} has much fewer overcorrections         
+        \item The tail for the electrons have 29.5\% for the uncorrected case
+        \item 8\% relative improvement between new and old function 
+    \end{itemize}
+
+\end{frame}
+
+
+
+
+
+
+\begin{frame}{Jpsi Invariant Mass Reconstruction}
+        \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf}
+            \caption{correctBrems $J/\psi$ Reconstructed Residuals }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf}
+            \caption{ CorrectBremsBelle $J/\psi$ Reconstructed Residuals }
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+
+    \vspace{-0.5cm}  % Adjust vertical spacing if needed
+
+    \begin{itemize}
+        \item $\sigma(\Delta M_{J/\psi}) \% = \sigma\left(\frac{M_{J/\psi}^{reco} - M_{J/\psi}^{true}}{M_{J/\psi}^{true}}\right)\times 100$
+        \item Dependence on photon thresholds here as well (greater for \texttt{correctBremsBelle})
+        \item Also shows no difference between the e-/e+ for reconstruction
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}{OptimalCases}
+         \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{special_comparison/special_diffJpsi.pdf}
+            \caption{ $J/\psi$ Invariant Mass residual }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{special_comparison/special_momentum.pdf}
+            \caption{Electron   momentum Residual }
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+
+    \vspace{-0.5cm}  % Adjust vertical spacing if needed
+   \begin{itemize}
+       \item 5 \% relative improvement in the lepton momentum RMS for the new \texttt{correctbrems}
+       \item Nearly Identical in the $J/\psi $ reconstruction 
+   \end{itemize}
+\end{frame}
+
+
+
+
+\begin{frame}{Comparison to other Brem studies}
+
+\begin{columns}[T]
+  \begin{column}{0.3\textwidth}
+    \includegraphics[width=\linewidth]{momentum_residuals/electron_correctbremsbelle_e-_momentumFRAC_gamma10.0_theta0.070.pdf}
+  \end{column}
+  \begin{column}{0.3\textwidth}
+    \includegraphics[width=\linewidth]{}
+\begin{figure}
+      \centering
+      \includegraphics[width=0.7\linewidth]{henrik.png}
+      \label{fig:placeholder}
+  \end{figure}
+    \end{column}
+
+    
+\end{columns}
+
+\vspace{0.3em}
+\begin{table}[ht]
+\centering
+\begin{tabular}{l c c c c}
+\hline
+Case & $p_{\ell}$ region & $E_{\gamma}^{\max}$ (GeV) & angle (rad) & $E_{\gamma}^{\min}$ (GeV) \\
+\hline
+Previous Study (low $p_{\ell}$) & $0.6<p_{\ell}\leq1.0$ & 0.6 & 0.084 & 0.02 \\
+Previous Study (high $p_{\ell}$) & $p_{\ell}>1.0$ & 1.0 & 0.06 & 0.02 \\
+Our Study & $0.6<p_{\ell}< 3.0$ & 1.5 & 0.07 & 0.02 \\
+\hline
+\end{tabular}
+\caption{Comparison of \texttt{correctBremsBelle} cuts.}
+\end{table}
+\textbf{Note:} Both studies have found similar results for \texttt{correctBremsBelle}, which uses a small cone angle and a low  minimum energy photon threshold.
+
+\end{frame}
+
+
+\begin{frame}{Summary of Results - Optimal settings}
+\begin{columns}[T]
+    % Left column: figure
+    \begin{column}{0.33\textwidth}
+        \begin{figure}
+            \centering
+            \includegraphics[width=\textwidth]{special_p_reco/special_p_reco_e+.pdf}
+            \caption*{Electron Momentum Distribution}
+        \end{figure}
+    \end{column}
+
+    % Right column: table and bullet points
+    \begin{column}{0.55\textwidth}
+        % Table
+        \centering
+        \begin{tabular}{lcccccc}
+            \hline
+            Method &  $\sigma_{e^-}\%$ & $\sigma_{M_{J/\psi}}$ & Corr \% & Tail \% & Fake $\mu$ \\
+            \hline
+            Uncorr & 53.2  & 2.5 & - & 19.6 & - \\
+            CBBelle & 38.3  & 1.80 & 28 & 13.4 & 0.9 \\
+            CBrems & 40.2 & 1.78 & 27 &  12.5 & 0.3\\
+            \hline
+        \end{tabular}
+
+        % Bullet points
+        \vspace{0.3cm}
+        \begin{itemize}
+            \item \texttt{correctBrems} reduces RMS and tail fraction.
+            \item $J/\psi$ resolution remains similar.
+            \item Muon fake rate is lowered significantly.
+            \item Overcorrection less of an issue as with \texttt{correctBremsBelle}
+            \item Optimal setting for \texttt{correctBrems}: \( 20 \text(Mev)\gamma  \) and \texttt{maxAcceptance}\(> 3\)
+        \end{itemize}
+    \end{column}
+\end{columns}
+\end{frame}
+
+
+
+
+
+
+% break down the ideal corrections and the rms of the electron and positrons and the tail fraction and fake rate
+
+\section{Next steps}
+
+\begin{frame}
+\frametitle{Next steps}
+\begin{itemize}
+    \item The updates have improved \texttt{correctBrems}
+    \item  Compare $J/\psi$ reconstruction with Data (in the works)
+    \item Check the Photon energy of brems events 
+    \item We should understand if $\Delta\theta$ or $\Delta\phi$ is the limiting factor
+    \item Looks like we can recommend using \texttt{correctBrems} for B sector (validated to $ \approx 2$  GeV) once tested with data
+
+
+\end{itemize}
+\end{frame}
+
+\begin{frame}{}
+  \centering \Huge
+  \emph{Thank You}
+\end{frame}
+
+\begin{frame}{Backup- Extreme Cases}
+         \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{tail_analysis/electron_correctbrems_e+_CorrectBrems_Electron_momentum_distributions.pdf}
+            \caption{CorrectBremse- momentum residual }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{tail_analysis/electron_CorrectBremsBelle_e-_CorrectBremsBelle_Electron_momentum_distributions.pdf}
+            \caption{CorrectBremsBelle e- momentum residual }
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+\end{frame}
+
+
+
+
+\begin{frame}{Bakcup- Optimal Cases Muon}
+         \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{special_comparison/special_diffJpsi_mu+.pdf}
+            \caption{$J/\psi( \rightarrow \mu^+ \mu^-)$ Invariant Mass }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{special_comparison/special_momentum_mu+.pdf}
+            \caption{ Muon Momentum Residual }
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+\end{frame}
+
+
+
+
+\begin{frame}{Bakcup - Electron vs Positron}
+         \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf}
+            \caption{Electron momentum residual }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{heatmaps/electron_correctbrems_e+_CorrectBrems_Electron_momentum_std_heatmap.pdf}
+            \caption{ Positron momentum Residual }
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+
+\textbf{Note:} Nearly identical for both 
+\end{frame}
+
+
+\begin{frame}{Backup - Tail fraction Mirrored fit heatmap}
+         \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.45\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{new_tail_fraction_method/heatmap_CorrectBrems_electron.pdf}
+            \caption{Mirrored tail fraction Correctbrems  }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.45\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{new_tail_fraction_method/heatmap_CorrectBremsBelle_electron.pdf}
+            \caption{ Mirrored tail fraction CorrectBremsBelle  }
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+Note: Some interesting behaviour around a higher photon threshold and wide angled cone.(Plots in the backup to show the case) (May indicate overcorrection)
+\end{frame}
+
+\begin{frame}{CorrectBremsBelle Tails Comparision}
+         \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{tail_fraction_e0.07_theta0.19_matched.pdf}
+            \caption{ Wide cone angle with low tails }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{tail_fraction_e0.06_theta0.19_matched.pdf}
+            \caption{ Wide cone angle with large tails }
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+
+    \vspace{-0.5cm}  % Adjust vertical spacing if needed
+   \begin{itemize}
+       \item Even with a relatively wide code the functions seems to be more sensitive to photon thresholds. (Overcorrection seen)
+       \item Could be a random data but the \% of events Brems Corrected doesn't change drastically
+   \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}{Optimal Cases Data Comparision}
+         \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.45\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{Data_vs_MC_withbrems/jpsi_e.pdf}
+            \caption{ $J/\psi (\rightarrow e^-e^+)$ Invariant Mass- Data}
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.45\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{Data_vs_MC_withbrems/jpsi_mu.pdf}
+            \caption{ $J/\psi (\rightarrow \mu^-\mu^+)$ Invariant Mass- Data}
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+
+    \vspace{-0.3cm}  % Adjust vertical spacing if needed
+   \begin{itemize}
+       \item Still working on the fit to data and adding the luminosity of the data and mc to the plots
+       \item Low purity sample since the cuts are fairly loose
+       \item This is run on generic MC not signal skims
+   \end{itemize}
+\end{frame}
+
+\begin{frame}{Data- Optimal Cases lepton Momentum}
+             \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.45\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{Data_vs_MC_withbrems/lm_p_e.pdf }
+            \caption{Electron Momentum }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.45\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{Data_vs_MC_withbrems/lm_p_mu.pdf}
+            \caption{Electron Momentum}
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+
+\end{frame}
+
+\begin{frame}{High Photon Threshold ($1.0 < \gamma < 2.0 \text{GeV}$) Test}
+             \begin{figure}[htbp]
+        \centering
+        \begin{minipage}[t]{0.45\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{jpsi_highthreshold.png}
+            \caption{ $J/\psi (\rightarrow e^-e^+)$ Invariant Mass- For High Threshold }
+            \label{fig:correctbrems}
+        \end{minipage}
+        \hfill
+        \begin{minipage}[t]{0.45\textwidth}
+            \centering
+            \includegraphics[width=\textwidth]{high_threshold.png}
+            \caption{ Electron Momentum for High Photon Energy Threshold}
+            \label{fig:correctbrems}
+        \end{minipage}
+    \end{figure}
+
+    \vspace{-0.5cm}  % Adjust vertical spacing if needed
+   \begin{itemize}
+       \item Essentially same distribution as uncorrected case 
+    \end{itemize}
+\end{frame}
+
+
+
+
+\end{document}
+
+
+

@@ -1,0 +1,9 @@
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{1}
+
+\bibitem{Perkins:1982xb}
+D.~H. Perkins, {\em {Introduction to high energy physics}}, 1982.
+
+\bibitem{Kuhr:2018lps}
+Belle II Framework Software Group, T.~Kuhr {\em et~al.}, \ifthenelse{\boolean{articletitles}}{\emph{{The Belle II Core Software}}, }{}\href{https://doi.org/10.1007/s41781-018-0017-9}{Comput.\ Softw.\ Big Sci.\  \textbf{3} (2019) 1}, \href{http://arxiv.org/abs/1809.04299}{{\normalfont\ttfamily arXiv:1809.04299}}.
+
+\end{thebibliography}\endgroup

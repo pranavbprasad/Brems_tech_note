@@ -1,2 +1,49 @@
 % WRITE THE MAIN TEXT IN THIS FILE.
-\blindtext. Example reference~\cite{Kou:2018nap}.
+\section{Introduction}
+\subsection{Theory}
+
+Charged particles lose energy in traversing a medium in two ways: the ionisation energy
+loss and the process of radiation loss or bremsstrahlung. The radiative
+collisions of electrons occur principally with the atomic nuclei of the medium. 
+Bremsstrahlung occurs mainly in the electric fields of atomic nuclei: the nucleus decelerates an electron and a photon is emitted. The single-photon spectrum is approximately proportional to dE'/E' (where E' is the photon energy). Consequently, the total radiative energy loss of an electron of energy \(E\) traversing a thickness \(dx\) is proportional to \(E\); one may write
+\[
+\left(\frac{dE}{dx}\right)_{\text{rad}}=\frac{E}{X_0},
+\]
+where \(X_0\) is the radiation length. Integrating gives the mean energy \(\langle E\rangle\) of a beam of initial energy \(E_0\) after passing through thickness \(x\):
+\[
+\langle E\rangle = E_0\,e^{-x/X_0}.
+\tag{11.18}
+\]
+Thus \(X_0\) is the thickness that reduces the mean electron energy by a factor \(e\).
+
+The ionization energy loss \(\left(dE/dx\right)_{\text{ion}}\) for fast electrons is roughly constant, while the average radiative loss \(\left(dE/dx\right)_{\text{rad}}\) scales \( \propto E\); therefore radiation dominates at sufficiently high energy. The critical energy \(E_c\) is defined by
+\[
+\left(\frac{dE}{dx}\right)_{\text{ion}} = \left(\frac{dE}{dx}\right)_{\text{rad}} \quad \Longrightarrow \quad \left(\frac{dE}{dx}\right)_{\text{ion}} = \frac{E_c}{X_0}.
+\]
+
+Electrons and positirons have a much higher probability of emitting bremsstrahlung photons than heavier charged particles, such as muons or charged pions, because the bremsstrahlung cross section varies as \(1/m^2\), where \(m\) is the mass of the charged particle. 
+
+\subsection{Bremsstrahlung in Belle- II}
+
+In Belle II, most of the material budget is concentrated in the inner layers (beampipe ,PXD,
+SVD). Electrons have a high probability of emitting a photon in these inner layers. The emitted photons are radiated at a tangent to the electron trajectory at the emission point. Therefore, the photons are expected to be found close to the extrapolated electron track position in the ECL. The energy of these photons can be added to the energy of the electron to account for the energy loss in the reconstruction. These photons are meausred in the Electromagnetic Calorimeter (ECL).
+
+
+Belle- II currently employs a simple bremsstranlungh recovery algorithm that searches for ECL clusters within a fixed cone, symmetric in phi and theta, around the extrapolated electron track position at the (ECL).
+The enerrgy of the photons with the smallest polar angle with respect to the electron track is added to the electron energy. The method is simple but has some limitations.  
+
+
+\section{Testing and Validation}
+
+\section{Intial Optimization}
+ Intial optimzation of the bremsstrahlungh process was caried out by recostructing \( B^{-} \rightarrow J/\psi (\rightarrow \ell^+ \ell^-) K^-\). 
+ Since this is a purely hadronic decay with a 3 charged final state particles, it is a relatively pure 
+ sampel to test the reconstruction of the electron momentum post bremsstrahlung recovery. Additionally 
+ we can compare against the muon decay channel as the muons miniamally interact with the detector material. 
+
+\section{Optimization}
+
+
+
+\section{Further steps and Conclusion}
+

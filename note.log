@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025/Homebrew) (preloaded format=pdflatex 2025.11.7)  17 DEC 2025 14:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025/Homebrew) (preloaded format=pdflatex 2025.11.7)  22 DEC 2025 15:35
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -608,7 +608,7 @@ Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-Unive
 (pdftex.def)             Requested size: 273.14922pt x 185.10905pt.
 
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png, id=107, 1776.6375pt x 912.40875pt>
 File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png Graphic file (type png)
@@ -616,7 +616,7 @@ File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Gra
 Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png  used on input line 44.
 (pdftex.def)             Requested size: 273.14922pt x 140.26634pt.
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 LaTeX Font Info:    Font shape `OT1/cmtt/bx/n' in size <12> not available
 (Font)              Font shape `OT1/cmtt/m/n' tried instead on input line 49.
@@ -629,27 +629,80 @@ LaTeX Font Info:    Font shape `OT1/cmtt/bx/n' in size <12> not available
 [3 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Schematic-view-of-the-Belle-II-detector-top-half-in-comparison-to-the-previous-Belle.png> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png>]
 
 [4{/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
-
-[5]
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf, id=254, 572.14755pt x 423.4204pt>
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf, id=218, 572.14755pt x 423.4204pt>
 File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf Graphic file (type pdf)
 <use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf  used on input line 148.
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf  used on input line 152.
 (pdftex.def)             Requested size: 218.51521pt x 161.70903pt.
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf, id=255, 572.14755pt x 423.4204pt>
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf, id=219, 572.14755pt x 423.4204pt>
 File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf Graphic file (type pdf)
 <use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf  used on input line 150.
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf  used on input line 154.
 (pdftex.def)             Requested size: 218.51521pt x 161.70903pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+
+
+[5]
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png, id=262, 1249.66875pt x 891.33pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png Graphic file (type png)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png  used on input line 163.
+(pdftex.def)             Requested size: 273.14922pt x 194.81474pt.
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf, id=263, 919.90985pt x 571.37402pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf  used on input line 172.
+(pdftex.def)             Requested size: 218.51521pt x 135.72017pt.
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf, id=264, 920.03532pt x 571.37402pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf  used on input line 174.
+(pdftex.def)             Requested size: 218.51521pt x 135.70273pt.
+
+
+[6 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png>]
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf, id=403, 919.62755pt x 571.37402pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf  used on input line 185.
+(pdftex.def)             Requested size: 218.51521pt x 135.76376pt.
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf, id=404, 919.75302pt x 571.37402pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf  used on input line 187.
+(pdftex.def)             Requested size: 218.51521pt x 135.74632pt.
+
+
+[7 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf>]
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf, id=757, 570.63812pt x 422.78pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf  used on input line 203.
+(pdftex.def)             Requested size: 218.51521pt x 161.89667pt.
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf, id=758, 570.54782pt x 422.78pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf  used on input line 205.
+(pdftex.def)             Requested size: 218.51521pt x 161.92247pt.
+
+
+[8 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf>]
+Overfull \hbox (31.06088pt too wide) in paragraph at lines 222--231
+ [][] 
+ []
+
 )
 
-[6 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf>] (./note.bbl)
+[9] (./note.bbl)
 
-[7
+[10
 
 ] (./material.tex)
 
-[8
+[11
 
 ] (./note.aux)
  ***********
@@ -657,21 +710,21 @@ LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
  ***********
 Package rerunfilecheck Info: File `note.out' has not changed.
-(rerunfilecheck)             Checksum: BAB3F1F7B5825F5DF416A8E608B387BA;2035.
+(rerunfilecheck)             Checksum: 740A11AEAB55B0BB0FFCEBA4C60790F0;2210.
  ) 
 Here is how much of TeX's memory you used:
- 23047 strings out of 473190
- 436299 string characters out of 5704335
- 815902 words of memory out of 5000000
- 45723 multiletter control sequences out of 15000+600000
+ 23174 strings out of 473190
+ 448701 string characters out of 5704335
+ 816499 words of memory out of 5000000
+ 45778 multiletter control sequences out of 15000+600000
  573490 words of font info for 93 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 104i,10n,104p,1066b,578s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb>
-Output written on note.pdf (9 pages, 597692 bytes).
+ 104i,11n,104p,1207b,578s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb>
+Output written on note.pdf (12 pages, 1545103 bytes).
 PDF statistics:
- 534 PDF objects out of 1000 (max. 8388607)
- 370 compressed objects within 4 object streams
- 166 named destinations out of 1000 (max. 500000)
- 142 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1110 PDF objects out of 1200 (max. 8388607)
+ 531 compressed objects within 6 object streams
+ 238 named destinations out of 1000 (max. 500000)
+ 177 words of extra memory for PDF output out of 10000 (max. 10000000)
 

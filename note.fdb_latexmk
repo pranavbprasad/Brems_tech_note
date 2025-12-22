@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex note"] 1766010970.27783 "note.aux" "note.bbl" "note" 1766011383.69082 0
+["bibtex note"] 1766446486.11906 "note.aux" "note.bbl" "note" 1766446511.26883 0
   "./belle2.bst" 1765838913.6072 24161 ecfa31892b7d054c9686b67e189ebfcb ""
   "./references.bib" 1766000532.51944 19172 0d6995c99cd63ce6c20ce21a5b5114b0 ""
-  "note.aux" 1766011383.42793 3055 542a729cf6744fc45df4bace71b75966 "pdflatex"
+  "note.aux" 1766446510.99214 5014 c06c67ca018891d776b93f604097f269 "pdflatex"
   (generated)
   "note.bbl"
   "note.blg"
   (rewritten before read)
-["pdflatex"] 1766011382.22081 "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" "note.pdf" "note" 1766011383.69103 0
+["pdflatex"] 1766446508.77957 "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" "note.pdf" "note" 1766446511.26903 0
   "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" 1766009446.52803 1268 174a4042af2128c6c2cf1319209af223 ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1741388039 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/map/fontname/texfonts.map" 1741388039 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -46,6 +46,7 @@
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb" 1741388039 30251 6afa5cb1d0204815a708a080681d4674 ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb" 1741388039 36299 5f9df58c2139e7edcf37c8fca4bd384d ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb" 1741388039 36741 fa121aac0049305630cf160b86157ee4 ""
+  "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb" 1741388039 37166 8ab3487cbe3ab49ebce74c29ea2418db ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb" 1741388039 35469 70d41d2b9ea31d5d813066df7c99281c ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1741388039 35752 024fb6c41858982481f6968b5fc26508 ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb" 1741388039 32722 d7379af29a190c3f453aba36302ff5a9 ""
@@ -200,18 +201,25 @@
   "authors.tex" 1765838913.60681 335 cd7d6375c076c6bff58da0b98bb89b33 ""
   "belle2-symbols.tex" 1765838913.60697 23852 782a66c64a7fcda8387b6d558994150d ""
   "definitions.tex" 1765838913.6078 2028 081f9c378e39ddea1d5ba726b59318ba ""
+  "figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png" 1766002680.5393 1692826 e13a865e3dee37f2f679d12d73ed6f91 ""
+  "figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf" 1766002680.56212 32586 99b38c416cecb2a758d5afe04ddabd74 ""
+  "figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf" 1766002680.56792 32857 314f1af0bccc5d7822c1202cfa76c894 ""
   "figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf" 1766002680.57107 24003 e672952aba55549afffd8bd16937884a ""
   "figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf" 1766002680.57215 23911 1091293a0e3b125cd881bf118958f8c9 ""
+  "figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf" 1766002680.59253 25777 fb027a660c108f745812678a9a6485c7 ""
+  "figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf" 1766002680.59307 24857 2a534d3ae1730badcf1717a3a77a47c1 ""
+  "figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf" 1766002680.61116 30467 1161a06ae3edc072e5bf13ec2c916ca2 ""
+  "figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf" 1766002680.62453 30306 1d773a09d35fd9147f6249e73ff39d29 ""
   "figures/Schematic-view-of-the-Belle-II-detector-top-half-in-comparison-to-the-previous-Belle.png" 1765920852.0722 237874 ca88fdb922259cccb244d8adb5b34d81 ""
   "figures/belle2-logo.pdf" 1765838913.61012 1821 9e61eb86fa7250fa69a710690245cffa ""
   "figures/belle_visual.png" 1765929787.89695 212145 8719e74876e5c276bf2691c58c976622 ""
-  "instructions.tex" 1766011382.06589 11554 e5365ee0bc08bb597e0420ae72947469 ""
+  "instructions.tex" 1766446508.52635 20724 1f9e7b3cd08fa371ae849978c02664f7 ""
   "material.tex" 1765838913.61063 233 dca652f0f04a0aec4848b6eba1ef0a59 ""
-  "note.aux" 1766011383.42793 3055 542a729cf6744fc45df4bace71b75966 "pdflatex"
-  "note.bbl" 1766010970.3623 541 65dfe85ee214d997fb03c81d164bab0b "bibtex note"
-  "note.out" 1766011383.42894 2035 bab3f1f7b5825f5df416a8e608b387ba "pdflatex"
+  "note.aux" 1766446510.99214 5014 c06c67ca018891d776b93f604097f269 "pdflatex"
+  "note.bbl" 1766446486.20335 541 65dfe85ee214d997fb03c81d164bab0b "bibtex note"
+  "note.out" 1766446510.99336 2210 740a11aeab55b0bb0ffceba4c60790f0 "pdflatex"
   "note.tex" 1766009446.52803 1268 174a4042af2128c6c2cf1319209af223 ""
-  "note.toc" 1766011383.42923 1118 c3dfc1cf79c94857bea4fd1bad309847 "pdflatex"
+  "note.toc" 1766446510.99369 1151 3df093ed83489499a87513d50a2f7434 "pdflatex"
   "title.tex" 1765915883.52335 157 37d4efcad5a1ec7bd35f2ae7be1bf3de ""
   (generated)
   "note.aux"

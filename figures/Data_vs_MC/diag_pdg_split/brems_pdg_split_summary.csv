@@ -1,0 +1,61 @@
+tag,leg,pdg,pdg_label,n_leg_pdg,n_brems1,pct_of_leg,pct_total,scaled_n
+CorrectBremsBelle  |  DATA,lp,11.0,e-   (PDG  +11),0,0,0.0,0.0,0.0
+CorrectBremsBelle  |  DATA,lp,-11.0,e+   (PDG  -11),11893,3158,26.5534,13.9883,3158.0
+CorrectBremsBelle  |  DATA,lp,13.0,mu-  (PDG  +13),0,0,0.0,0.0,0.0
+CorrectBremsBelle  |  DATA,lp,-13.0,mu+  (PDG  -13),10683,143,1.3386,0.6334,143.0
+CorrectBremsBelle  |  DATA,lp,,other/NaN,0,0,0.0,0.0,0.0
+CorrectBremsBelle  |  DATA,lm,11.0,e-   (PDG  +11),11893,3072,25.8303,13.6074,3072.0
+CorrectBremsBelle  |  DATA,lm,-11.0,e+   (PDG  -11),0,0,0.0,0.0,0.0
+CorrectBremsBelle  |  DATA,lm,13.0,mu-  (PDG  +13),10683,166,1.5539,0.7353,166.0
+CorrectBremsBelle  |  DATA,lm,-13.0,mu+  (PDG  -13),0,0,0.0,0.0,0.0
+CorrectBremsBelle  |  DATA,lm,,other/NaN,0,0,0.0,0.0,0.0
+"CorrectBremsBelle  |  MC (sig+bkg, raw)",lp,11.0,e-   (PDG  +11),0,0,0.0,0.0,0.0
+"CorrectBremsBelle  |  MC (sig+bkg, raw)",lp,-11.0,e+   (PDG  -11),47333,12247,25.8741,13.0397,3095.68
+"CorrectBremsBelle  |  MC (sig+bkg, raw)",lp,13.0,mu-  (PDG  +13),0,0,0.0,0.0,0.0
+"CorrectBremsBelle  |  MC (sig+bkg, raw)",lp,-13.0,mu+  (PDG  -13),46588,804,1.7258,0.856,203.23
+"CorrectBremsBelle  |  MC (sig+bkg, raw)",lp,,other/NaN,0,0,0.0,0.0,0.0
+"CorrectBremsBelle  |  MC (sig+bkg, raw)",lm,11.0,e-   (PDG  +11),47333,12156,25.6819,12.9428,3072.67
+"CorrectBremsBelle  |  MC (sig+bkg, raw)",lm,-11.0,e+   (PDG  -11),0,0,0.0,0.0,0.0
+"CorrectBremsBelle  |  MC (sig+bkg, raw)",lm,13.0,mu-  (PDG  +13),46588,781,1.6764,0.8315,197.41
+"CorrectBremsBelle  |  MC (sig+bkg, raw)",lm,-13.0,mu+  (PDG  -13),0,0,0.0,0.0,0.0
+"CorrectBremsBelle  |  MC (sig+bkg, raw)",lm,,other/NaN,0,0,0.0,0.0,0.0
+CorrectBrems  |  DATA,lp,11.0,e-   (PDG  +11),0,0,0.0,0.0,0.0
+CorrectBrems  |  DATA,lp,-11.0,e+   (PDG  -11),11857,2932,24.728,12.997,2932.0
+CorrectBrems  |  DATA,lp,13.0,mu-  (PDG  +13),0,0,0.0,0.0,0.0
+CorrectBrems  |  DATA,lp,-13.0,mu+  (PDG  -13),10702,9,0.0841,0.0399,9.0
+CorrectBrems  |  DATA,lp,,other/NaN,0,0,0.0,0.0,0.0
+CorrectBrems  |  DATA,lm,11.0,e-   (PDG  +11),11857,2885,24.3316,12.7887,2885.0
+CorrectBrems  |  DATA,lm,-11.0,e+   (PDG  -11),0,0,0.0,0.0,0.0
+CorrectBrems  |  DATA,lm,13.0,mu-  (PDG  +13),10702,7,0.0654,0.031,7.0
+CorrectBrems  |  DATA,lm,-13.0,mu+  (PDG  -13),0,0,0.0,0.0,0.0
+CorrectBrems  |  DATA,lm,,other/NaN,0,0,0.0,0.0,0.0
+"CorrectBrems  |  MC (sig+bkg, raw)",lp,11.0,e-   (PDG  +11),0,0,0.0,0.0,0.0
+"CorrectBrems  |  MC (sig+bkg, raw)",lp,-11.0,e+   (PDG  -11),47263,11534,24.4039,12.2831,2915.45
+"CorrectBrems  |  MC (sig+bkg, raw)",lp,13.0,mu-  (PDG  +13),0,0,0.0,0.0,0.0
+"CorrectBrems  |  MC (sig+bkg, raw)",lp,-13.0,mu+  (PDG  -13),46638,16,0.0343,0.017,4.04
+"CorrectBrems  |  MC (sig+bkg, raw)",lp,,other/NaN,0,0,0.0,0.0,0.0
+"CorrectBrems  |  MC (sig+bkg, raw)",lm,11.0,e-   (PDG  +11),47263,11473,24.2748,12.2182,2900.03
+"CorrectBrems  |  MC (sig+bkg, raw)",lm,-11.0,e+   (PDG  -11),0,0,0.0,0.0,0.0
+"CorrectBrems  |  MC (sig+bkg, raw)",lm,13.0,mu-  (PDG  +13),46638,30,0.0643,0.0319,7.58
+"CorrectBrems  |  MC (sig+bkg, raw)",lm,-13.0,mu+  (PDG  -13),0,0,0.0,0.0,0.0
+"CorrectBrems  |  MC (sig+bkg, raw)",lm,,other/NaN,0,0,0.0,0.0,0.0
+Uncorrected  |  DATA,lp,11.0,e-   (PDG  +11),0,0,0.0,0.0,0.0
+Uncorrected  |  DATA,lp,-11.0,e+   (PDG  -11),10638,0,0.0,0.0,0.0
+Uncorrected  |  DATA,lp,13.0,mu-  (PDG  +13),0,0,0.0,0.0,0.0
+Uncorrected  |  DATA,lp,-13.0,mu+  (PDG  -13),10695,0,0.0,0.0,0.0
+Uncorrected  |  DATA,lp,,other/NaN,0,0,0.0,0.0,0.0
+Uncorrected  |  DATA,lm,11.0,e-   (PDG  +11),10638,0,0.0,0.0,0.0
+Uncorrected  |  DATA,lm,-11.0,e+   (PDG  -11),0,0,0.0,0.0,0.0
+Uncorrected  |  DATA,lm,13.0,mu-  (PDG  +13),10695,0,0.0,0.0,0.0
+Uncorrected  |  DATA,lm,-13.0,mu+  (PDG  -13),0,0,0.0,0.0,0.0
+Uncorrected  |  DATA,lm,,other/NaN,0,0,0.0,0.0,0.0
+"Uncorrected  |  MC (sig+bkg, raw)",lp,11.0,e-   (PDG  +11),0,0,0.0,0.0,0.0
+"Uncorrected  |  MC (sig+bkg, raw)",lp,-11.0,e+   (PDG  -11),42304,0,0.0,0.0,0.0
+"Uncorrected  |  MC (sig+bkg, raw)",lp,13.0,mu-  (PDG  +13),0,0,0.0,0.0,0.0
+"Uncorrected  |  MC (sig+bkg, raw)",lp,-13.0,mu+  (PDG  -13),46779,0,0.0,0.0,0.0
+"Uncorrected  |  MC (sig+bkg, raw)",lp,,other/NaN,0,0,0.0,0.0,0.0
+"Uncorrected  |  MC (sig+bkg, raw)",lm,11.0,e-   (PDG  +11),42304,0,0.0,0.0,0.0
+"Uncorrected  |  MC (sig+bkg, raw)",lm,-11.0,e+   (PDG  -11),0,0,0.0,0.0,0.0
+"Uncorrected  |  MC (sig+bkg, raw)",lm,13.0,mu-  (PDG  +13),46779,0,0.0,0.0,0.0
+"Uncorrected  |  MC (sig+bkg, raw)",lm,-13.0,mu+  (PDG  -13),0,0,0.0,0.0,0.0
+"Uncorrected  |  MC (sig+bkg, raw)",lm,,other/NaN,0,0,0.0,0.0,0.0

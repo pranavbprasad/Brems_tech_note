@@ -1,15 +1,16 @@
 \babel@toc {english}{}\relax 
 \contentsline {section}{\numberline {1}Introduction}{2}{section.1}%
 \contentsline {subsection}{\numberline {1.1}Theory}{2}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}Bremsstrahlung in Belle- II}{2}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.2}Bremsstrahlung in Belle- II}{3}{subsection.1.2}%
 \contentsline {subsection}{\numberline {1.3}Bremsstrahlung Recovery Methods}{3}{subsection.1.3}%
-\contentsline {subsubsection}{\numberline {1.3.1}\texttt {correctBremsBelle} (Old- in use method)}{3}{subsubsection.1.3.1}%
-\contentsline {subsubsection}{\numberline {1.3.2}\texttt {correctBrems} (New method)}{4}{subsubsection.1.3.2}%
-\contentsline {section}{\numberline {2}Testing and Validation}{4}{section.2}%
-\contentsline {section}{\numberline {3}Setup}{4}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Optimization}{5}{subsection.3.1}%
-\contentsline {subsubsection}{\numberline {3.1.1}Metrics of Correction}{5}{subsubsection.3.1.1}%
-\contentsline {subsubsection}{\numberline {3.1.2} Data Comparison Studies }{9}{subsubsection.3.1.2}%
-\contentsline {section}{\numberline {4}Angular distribution of Bremsstrahlung Photons}{9}{section.4}%
-\contentsline {section}{\numberline {5}Further steps and Conclusion}{9}{section.5}%
-\contentsline {section}{References}{10}{section.5}%
+\contentsline {subsubsection}{\numberline {1.3.1}\texttt {correctBremsBelle} (Old- in use method)}{4}{subsubsection.1.3.1}%
+\contentsline {subsubsection}{\numberline {1.3.2}\texttt {correctBrems} (Updated method)}{4}{subsubsection.1.3.2}%
+\contentsline {section}{\numberline {2}Testing and Validation}{5}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Setup}{5}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Optimization}{5}{subsection.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.1}Metrics of Correction}{6}{subsubsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.3}Data Comparison Studies}{9}{subsection.2.3}%
+\contentsline {paragraph}{Binned Likelihood Normalization Fit}{10}{section*.6}%
+\contentsline {section}{\numberline {3}Angular distribution of Bremsstrahlung Photons}{12}{section.3}%
+\contentsline {section}{\numberline {4}Further steps and Conclusion}{12}{section.4}%
+\contentsline {section}{References}{13}{section.4}%

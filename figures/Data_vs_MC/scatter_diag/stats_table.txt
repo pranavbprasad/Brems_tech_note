@@ -1,0 +1,15 @@
+sigma computed within ±300 MeV window
+Method                  Dataset  Category                            N  sigma[MeV]  tail>25MeV[%]  mass_res_std[MeV]   brems[%]
+-------------------------------------------------------------------------------------------------------------------------------
+CorrectBremsBelle       MC      Mu                             93,170      18.195          2.926                n/a          —
+CorrectBremsBelle       MC      e                              94,682      42.443         15.840            103.241     13.835
+CorrectBremsBelle       Data    Mu                             21,366         n/a            n/a                n/a          —
+CorrectBremsBelle       Data    e                              23,786         n/a            n/a            114.953     14.482
+CorrectBrems            MC      Mu                             93,276       9.829          1.697                n/a          —
+CorrectBrems            MC      e                              94,528      40.425         15.048            103.664     12.279
+CorrectBrems            Data    Mu                             21,404         n/a            n/a                n/a          —
+CorrectBrems            Data    e                              23,714         n/a            n/a            114.367     12.928
+Uncorrected             MC      Mu                             93,560       9.451          1.670                n/a          —
+Uncorrected             MC      e                              84,630      52.121         20.536            131.719      0.000
+Uncorrected             Data    Mu                             21,390         n/a            n/a                n/a          —
+Uncorrected             Data    e                              21,276         n/a            n/a            138.931      0.000

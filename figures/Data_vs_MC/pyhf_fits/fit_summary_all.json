@@ -1,0 +1,207 @@
+{
+  "B_Mbc": {
+    "Uncorrected": {
+      "mu_charged": 0.9379071177320931,
+      "mu_charged_err": 0.008105861980043538,
+      "chi2": 74.71063269468806,
+      "ndof": 47,
+      "par_names": [
+        "mu_charged",
+        "mu_cont",
+        "mu_mixed"
+      ],
+      "par_values": [
+        0.9379071177320931,
+        0.9826729954692525,
+        1.7479048191939355
+      ],
+      "par_errors": [
+        0.008105861980043538,
+        0.0958632603057945,
+        1.7746543639812122
+      ]
+    },
+    "CorrectBremsBelle": {
+      "mu_charged": 0.9379071177320931,
+      "mu_charged_err": 0.008105861980043538,
+      "chi2": 133.20005844747118,
+      "ndof": 46,
+      "par_names": [],
+      "par_values": [],
+      "par_errors": []
+    },
+    "CorrectBrems": {
+      "mu_charged": 0.9379071177320931,
+      "mu_charged_err": 0.008105861980043538,
+      "chi2": 131.506871074257,
+      "ndof": 46,
+      "par_names": [],
+      "par_values": [],
+      "par_errors": []
+    }
+  },
+  "B_deltaE": {
+    "Uncorrected": {
+      "mu_charged": 0.930025783730764,
+      "mu_charged_err": 0.007512457712074816,
+      "chi2": 172.28092117166085,
+      "ndof": 47,
+      "par_names": [
+        "mu_charged",
+        "mu_cont",
+        "mu_mixed"
+      ],
+      "par_values": [
+        0.930025783730764,
+        1.1616750859277614,
+        0.00024734914975555795
+      ],
+      "par_errors": [
+        0.007512457712074816,
+        0.03960722530363692,
+        6.696148161987004
+      ]
+    },
+    "CorrectBremsBelle": {
+      "mu_charged": 0.930025783730764,
+      "mu_charged_err": 0.007512457712074816,
+      "chi2": 192.56449880748153,
+      "ndof": 46,
+      "par_names": [],
+      "par_values": [],
+      "par_errors": []
+    },
+    "CorrectBrems": {
+      "mu_charged": 0.930025783730764,
+      "mu_charged_err": 0.007512457712074816,
+      "chi2": 182.57847058936252,
+      "ndof": 46,
+      "par_names": [],
+      "par_values": [],
+      "par_errors": []
+    }
+  },
+  "Jpsi_InvM": {
+    "Uncorrected": {
+      "mu_charged": 0.9301358542099463,
+      "mu_charged_err": 0.007349865444673143,
+      "chi2": 92.58266472316431,
+      "ndof": 47,
+      "par_names": [
+        "mu_charged",
+        "mu_cont",
+        "mu_mixed"
+      ],
+      "par_values": [
+        0.9301358542099463,
+        1.1571143637603534,
+        7.256696025684109e-08
+      ],
+      "par_errors": [
+        0.007349865444673143,
+        0.03331251577964933,
+        0.4181801912569841
+      ]
+    },
+    "CorrectBremsBelle": {
+      "mu_charged": 0.9301358542099463,
+      "mu_charged_err": 0.007349865444673143,
+      "chi2": 148.0491177072937,
+      "ndof": 46,
+      "par_names": [],
+      "par_values": [],
+      "par_errors": []
+    },
+    "CorrectBrems": {
+      "mu_charged": 0.9301358542099463,
+      "mu_charged_err": 0.007349865444673143,
+      "chi2": 146.72669058842132,
+      "ndof": 46,
+      "par_names": [],
+      "par_values": [],
+      "par_errors": []
+    }
+  },
+  "Jpsi_relshift": {
+    "Uncorrected": {
+      "mu_charged": 0.9162436650266376,
+      "mu_charged_err": 0.011069459807358017,
+      "chi2": 182.69129940406938,
+      "ndof": 47,
+      "par_names": [
+        "mu_charged",
+        "mu_cont",
+        "mu_mixed"
+      ],
+      "par_values": [
+        0.9162436650266376,
+        1.201771983588626,
+        5.395208813002987
+      ],
+      "par_errors": [
+        0.011069459807358017,
+        0.09551068397119933,
+        7.015132784304269
+      ]
+    },
+    "CorrectBremsBelle": {
+      "mu_charged": 0.9162436650266376,
+      "mu_charged_err": 0.011069459807358017,
+      "chi2": 208.2277025471882,
+      "ndof": 46,
+      "par_names": [],
+      "par_values": [],
+      "par_errors": []
+    },
+    "CorrectBrems": {
+      "mu_charged": 0.9162436650266376,
+      "mu_charged_err": 0.011069459807358017,
+      "chi2": 219.47192337265594,
+      "ndof": 46,
+      "par_names": [],
+      "par_values": [],
+      "par_errors": []
+    }
+  },
+  "B_InvM": {
+    "Uncorrected": {
+      "mu_charged": 0.8502288515377947,
+      "mu_charged_err": 0.01323364314604425,
+      "chi2": 86.47519785313659,
+      "ndof": 47,
+      "par_names": [
+        "mu_charged",
+        "mu_cont",
+        "mu_mixed"
+      ],
+      "par_values": [
+        0.8502288515377947,
+        7.6939604126249534,
+        9.99999328649794
+      ],
+      "par_errors": [
+        0.01323364314604425,
+        1.5635286454345696,
+        6.8759661597769215
+      ]
+    },
+    "CorrectBremsBelle": {
+      "mu_charged": 0.8502288515377947,
+      "mu_charged_err": 0.01323364314604425,
+      "chi2": 81.58860980542043,
+      "ndof": 46,
+      "par_names": [],
+      "par_values": [],
+      "par_errors": []
+    },
+    "CorrectBrems": {
+      "mu_charged": 0.8502288515377947,
+      "mu_charged_err": 0.01323364314604425,
+      "chi2": 84.1620377642432,
+      "ndof": 46,
+      "par_names": [],
+      "par_values": [],
+      "par_errors": []
+    }
+  }
+}

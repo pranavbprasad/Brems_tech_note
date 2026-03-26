@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex note"] 1766446486.11906 "note.aux" "note.bbl" "note" 1766446511.26883 0
+["bibtex note"] 1766954469.13932 "note.aux" "note.bbl" "note" 1766954470.46784 0
   "./belle2.bst" 1765838913.6072 24161 ecfa31892b7d054c9686b67e189ebfcb ""
   "./references.bib" 1766000532.51944 19172 0d6995c99cd63ce6c20ce21a5b5114b0 ""
-  "note.aux" 1766446510.99214 5014 c06c67ca018891d776b93f604097f269 "pdflatex"
+  "note.aux" 1766954470.32334 5152 d0bd0209c4fa5e55dccb08173e225bf1 "pdflatex"
   (generated)
   "note.bbl"
   "note.blg"
   (rewritten before read)
-["pdflatex"] 1766446508.77957 "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" "note.pdf" "note" 1766446511.26903 0
+["pdflatex"] 1766954469.19752 "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" "note.pdf" "note" 1766954470.46794 0
   "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" 1766009446.52803 1268 174a4042af2128c6c2cf1319209af223 ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1741388039 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/map/fontname/texfonts.map" 1741388039 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -213,13 +213,13 @@
   "figures/Schematic-view-of-the-Belle-II-detector-top-half-in-comparison-to-the-previous-Belle.png" 1765920852.0722 237874 ca88fdb922259cccb244d8adb5b34d81 ""
   "figures/belle2-logo.pdf" 1765838913.61012 1821 9e61eb86fa7250fa69a710690245cffa ""
   "figures/belle_visual.png" 1765929787.89695 212145 8719e74876e5c276bf2691c58c976622 ""
-  "instructions.tex" 1766446508.52635 20724 1f9e7b3cd08fa371ae849978c02664f7 ""
+  "instructions.tex" 1766954467.33338 20863 c0e584e3ff977cdd36f04c1b8c35c8da ""
   "material.tex" 1765838913.61063 233 dca652f0f04a0aec4848b6eba1ef0a59 ""
-  "note.aux" 1766446510.99214 5014 c06c67ca018891d776b93f604097f269 "pdflatex"
-  "note.bbl" 1766446486.20335 541 65dfe85ee214d997fb03c81d164bab0b "bibtex note"
-  "note.out" 1766446510.99336 2210 740a11aeab55b0bb0ffceba4c60790f0 "pdflatex"
+  "note.aux" 1766954470.32334 5152 d0bd0209c4fa5e55dccb08173e225bf1 "pdflatex"
+  "note.bbl" 1766954469.19501 541 65dfe85ee214d997fb03c81d164bab0b "bibtex note"
+  "note.out" 1766954470.32405 2389 5bc3e544dc41cbaee9f1fc87dcde683e "pdflatex"
   "note.tex" 1766009446.52803 1268 174a4042af2128c6c2cf1319209af223 ""
-  "note.toc" 1766446510.99369 1151 3df093ed83489499a87513d50a2f7434 "pdflatex"
+  "note.toc" 1766954470.32423 1248 ab3644cfa302572e6a986d09f264cfbd "pdflatex"
   "title.tex" 1765915883.52335 157 37d4efcad5a1ec7bd35f2ae7be1bf3de ""
   (generated)
   "note.aux"

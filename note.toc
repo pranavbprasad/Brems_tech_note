@@ -9,6 +9,7 @@
 \contentsline {section}{\numberline {3}Setup}{4}{section.3}%
 \contentsline {subsection}{\numberline {3.1}Optimization}{5}{subsection.3.1}%
 \contentsline {subsubsection}{\numberline {3.1.1}Metrics of Correction}{5}{subsubsection.3.1.1}%
-\contentsline {section}{\numberline {4} Data Comparison Studies and Angular distributions}{9}{section.4}%
+\contentsline {subsubsection}{\numberline {3.1.2} Data Comparison Studies }{9}{subsubsection.3.1.2}%
+\contentsline {section}{\numberline {4}Angular distribution of Bremsstrahlung Photons}{9}{section.4}%
 \contentsline {section}{\numberline {5}Further steps and Conclusion}{9}{section.5}%
 \contentsline {section}{References}{10}{section.5}%

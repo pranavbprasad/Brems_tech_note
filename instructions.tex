@@ -2,55 +2,58 @@
 \section{Introduction}
 \subsection{Theory}
 
-Charged particles lose energy in traversing a medium in two ways: the ionisation energy
-loss and the process of radiation loss or bremsstrahlung. The radiative
-collisions of electrons occur principally with the atomic nuclei of the medium. 
-Bremsstrahlung occurs mainly in the electric fields of atomic nuclei: the nucleus decelerates an electron and a photon is emitted. The single-photon spectrum is approximately proportional to dE'/E' (where E' is the photon energy). Consequently, the total radiative energy loss of an electron of energy \(E\) traversing a thickness \(dx\) is proportional to \(E\); one may write
-\[
-\left(\frac{dE}{dx}\right)_{\text{rad}}=\frac{E}{X_0},
-\]
-where \(X_0\) is the radiation length. Integrating gives the mean energy \(\langle E\rangle\) of a beam of initial energy \(E_0\) after passing through thickness \(x\):
-\[
-\langle E\rangle = E_0\,e^{-x/X_0}.
-\tag{11.18}
-\]
-Thus \(X_0\) is the thickness that reduces the mean electron energy by a factor \(e\).
 
-The ionization energy loss \(\left(dE/dx\right)_{\text{ion}}\) for fast electrons is roughly constant, while the average radiative loss \(\left(dE/dx\right)_{\text{rad}}\) scales \( \propto E\); therefore radiation dominates at sufficiently high energy. The critical energy \(E_c\) is defined by
-\[
-\left(\frac{dE}{dx}\right)_{\text{ion}} = \left(\frac{dE}{dx}\right)_{\text{rad}} \quad \Longrightarrow \quad \left(\frac{dE}{dx}\right)_{\text{ion}} = \frac{E_c}{X_0}.
-\]
+Bremsstrahlung is an electromagnetic process in which a charged particle emits radiation due to acceleration in the electric field of another charged object, typically an atomic nucleus. In particle physics, bremsstrahlung is particularly important for light charged particles such as electrons and positrons, whose small mass enhances radiative energy losses relative to heavier particles.
 
-Electrons and positirons have a much higher probability of emitting bremsstrahlung photons than heavier charged particles, such as muons or charged pions, because the bremsstrahlung cross section varies as \(1/m^2\), where \(m\) is the mass of the charged particle. \cite{Perkins:1982xb}
-
-\subsection*{Geometry of Bremsstrahlung Emission }
+When a relativistic charged particle traverses matter, it undergoes repeated Coulomb interactions with nuclei. These interactions induce transverse acceleration, leading to photon emission. The total radiated power of an accelerated charge:
 
 
-For highly relativistic electrons ($E \gg m_e c^2$), the photon is emitted within a very narrow cone in the forward direction. the distribution of the photon emission angle $\theta_p$ is peaked at a characteristic value:
 
+In high-energy particle physics, bremsstrahlung is most accurately described by the Bethe--Heitler theory. The process corresponds to the emission of a photon by a charged particle undergoing scattering in the Coulomb field of a nucleus:
 \begin{equation}
-    \theta_{p, \text{char}} \approx \frac{m_e c^2}{E}
+e^- + Z \rightarrow e^- + Z + \gamma.
 \end{equation}
 
-This relationship demonstrates that as the energy of the incident electron increases, the angular spread of the radiation decreases. For a 1 GeV electron, this angle is approximately $0.5\, \mathrm{mrad}$. Hence we see a forward-peaking nature of radiative energy loss in electrons seen in Belle II.
+
+Thus, the bremsstrahlung probability is inversely proportional to the square of the particle mass. Comparing two particles with masses $m_1$ and $m_2$:
+\begin{equation}
+\frac{\sigma_1}{\sigma_2} = \left( \frac{m_2}{m_1} \right)^2.
+\end{equation}
+
+Now if look at the mass dependence, comparing electrons and muons:
+\begin{equation}
+\frac{\sigma_{\mu}}{\sigma_{e}} \approx \left( \frac{m_e}{m_{\mu}} \right)^2 \approx \frac{1}{(207)^2} \sim 2 \times 10^{-5}.
+\end{equation}
+
+\begin{equation}
+\frac{dE}{dx} \propto \frac{1}{m^2} E.
+\end{equation}
+
+This leads to the definition of the radiation length $X_0$, which is much larger for heavier particles. As a result electrons lose energy through bremsstrahlung, while muons can traverse significant amounts of material with minimal energy loss.
+
+In processes such as:
+\begin{equation}
+J/\psi \rightarrow e^+ e^-,
+\end{equation}
+bremsstrahlung photons can carry away a fraction of the electron energy. In contrast, for:
+\begin{equation}
+J/\psi \rightarrow \mu^+ \mu^-,
+\end{equation}
+such effects are negligible.\cite{Perkins:1982xb}
 
 
-
-\subsection{Bremsstrahlung in Belle- II}
+\paragraph{Bremsstrahlung Recovery in Belle- II}
 
 \begin{figure}[h!]
     \centering
     \includegraphics[width=0.6\textwidth]{/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Schematic-view-of-the-Belle-II-detector-top-half-in-comparison-to-the-previous-Belle.png}
-    \caption{Schematic of The Belle-II exeriment}
+    \caption{Schematic of The Belle-II experiment}
     \label{fig:BelleII_schematic}
 \end{figure}
 
 In Belle II, most of the material budget is concentrated in the inner layers (beampipe ,PXD,
-SVD). Electrons have a high probability of emitting a photon in these inner layers. The emitted photons are radiated at a tangent to the electron trajectory at the emission point. Therefore, the photons are expected to be found close to the extrapolated electron track position in the ECL. The energy of these photons can be added to the energy of the electron to account for the energy loss in the reconstruction. These photons are meausred in the Electromagnetic Calorimeter (ECL). The ECL is located at a radius of about 1.3 m from the interaction point and covers. It consists of a barrel and two endcaps, made of CsI(Tl) crystals. The ECL covers the polar angle range from $12.4^\circ$ to $155.1^\circ$.
+SVD). Electrons have the highest probability of emitting a photon in these inner layers. The emitted photons are radiated at a tangent to the electron trajectory at the emission point. Therefore, the photons are expected to be found close to the extrapolated electron track position in the ECL. The energy of these photons can be added to the energy of the electron to account for the energy loss in the reconstruction. These photons are measured in the Electromagnetic Calorimeter (ECL). The ECL is located at a radius of about 1.3 m from the interaction point and covers. It consists of a barrel and two endcaps, made of CsI(Tl) crystals. The ECL covers the polar angle range from $12.4^\circ$ to $155.1^\circ$.
 
-
-
-\subsection{Bremsstrahlung Recovery Methods}
 
 \begin{figure}[h!]
     \centering
@@ -59,24 +62,25 @@ SVD). Electrons have a high probability of emitting a photon in these inner laye
     \label{fig:brems_schematic}
 \end{figure}
 
-\subsubsection{\texttt{correctBremsBelle} (Old- in use method)}
+\subsection{\texttt{correctBremsBelle} (Old- in use method)}
 Belle- II currently employs a simple bremsstrahlung recovery algorithm that searches for ECL clusters within a fixed cone, symmetric in phi and theta, around the extrapolated electron track position at the (ECL).
-The energy of the photons with the smallest polar angle with respect to the electron track is added to the electron energy. The method is simple but has some limitations. One is that the fixed cone assumes that the ECL is symmetrix in phi and theta. As shown in the Figure \ref{fig:BelleII_schematic} we near full coverage in phi (barrel) but in the endcaps there are gaps in phi due to the presence of the beam pipe and other detector components. Another limitation is that the fixed cone does not take into account the bremsstrahlung emission angle dependence on the electron energy. The bremsstrahlung angle difference decreases with increasing electron energy. Therefore, a fixed cone may be too large for high-energy electrons, leading to the inclusion of unrelated ECL clusters, or too small for low-energy electrons, leading to the exclusion of relevant bremsstrahlung photons. 
+
+The energy of the photons with the smallest polar angle with respect to the electron track is added to the electron energy. The method is simple but has some limitations. One is that the fixed cone assumes that the ECL is symmetric in phi and theta. As shown in the Figure \ref{fig:BelleII_schematic} we near full coverage in phi (barrel) but in the endcaps there are gaps in phi due to the presence of the beam pipe and other detector components. Another limitation is that the fixed cone does not take into account the bremsstrahlung emission angle dependence on the electron energy. The bremsstrahlung angle difference decreases with increasing electron energy. Therefore, a fixed cone may be too large for high-energy electrons, leading to the inclusion of unrelated ECL clusters, or too small for low-energy electrons, leading to the exclusion of relevant bremsstrahlung photons. 
 
 
-\subsubsection{\texttt{correctBrems} (Updated method)}
+\subsection{\texttt{correctBrems} (Updated method)}
 
-The updated bremsstrahlung recovery method in Belle-II uses a more sophisticated approach by defining a bremsstrahlung relation between the electron track and ECL clusters based on a normalized angular distance. This method should allow for a more accurate identification of bremsstrahlung photons by considering the detector geometry and the energy dependence of the bremsstrahlung photon anglular difference. 
+The updated bremsstrahlung recovery method in Belle-II uses a more sophisticated approach by defining a bremsstrahlung relation between the electron track and ECL clusters based on a normalized angular distance. This method should allow for a more accurate identification of bremsstrahlung photons by considering the detector geometry and the bremsstrahlung photon angular difference. 
 
 
 The bremsstrahlung relation weight is defined as
 \[
-\max!\left(
-\frac{\left|\phi_{\text{cluster}}-\phi_{\text{hit}}\right|}{\Delta\phi_{\text{cluster}}+\Delta\phi_{\text{hit}}},;
+\max\left(
+\frac{\left|\phi_{\text{cluster}}-\phi_{\text{hit}}\right|}{\Delta\phi_{\text{cluster}}+\Delta\phi_{\text{hit}}},
 \frac{\left|\theta_{\text{cluster}}-\theta_{\text{hit}}\right|}{\Delta\theta_{\text{cluster}}+\Delta\theta_{\text{hit}}}
 \right).
 \]
-where \(\phi_{\text{cluster}}\) and \(\theta_{\text{cluster}}\) are the azimuthal and polar angles of the ECL cluster, respectively, and \(\phi_{\text{hit}}\) and \(\theta_{\text{hit}}\) are the azimuthal and polar angles of the extrapolated electron track position at the ECL, respectively. The terms \(\Delta\phi_{\text{cluster}}\) and \(\Delta\theta_{\text{cluster}}\) represent the angular sizes of the ECL cluster in the azimuthal and polar directions, respectively, while \(\Delta\phi_{\text{hit}}\) and \(\Delta\theta_{\text{hit}}\) denote the uncertainties in the extrapolated electron track position at the ECL in the azimuthal and polar directions, respectively. \cite{Kuhr:2018lps}
+where \(\phi_{\text{cluster}}\) and \(\theta_{\text{cluster}}\) are the azimuthal and polar angles of the ECL cluster, respectively, and \(\phi_{\text{hit}}\) and \(\theta_{\text{hit}}\) are the azimuthal and polar angles of the extrapolated electron track position at the ECL, respectively. The terms \(\Delta\phi_{\text{cluster}}\) and \(\Delta\theta_{\text{cluster}}\) represent the angular sizes of the ECL cluster in the azimuthal and polar directions, respectively, while \(\Delta\phi_{\text{hit}}\) and \(\Delta\theta_{\text{hit}}\) denote the uncertainties in the extrapolated electron track position at the ECL in the azimuthal and polar directions, respectively \cite{Kuhr:2018lps}. Further details on the BremFinder module: \href{https://software.belle2.org/development/sphinx/analysis/doc/AnalysisModules.html#module-BremsFinder}{BremFinder Module}
 
 Some updates were made to \texttt{correctBrems} in MC16 as listed below:
 
@@ -84,7 +88,7 @@ Some updates were made to \texttt{correctBrems} in MC16 as listed below:
     \item The most likely hypothesis no longer needs to be an electron
     \item No requirement on the number of CDC hits or the energy fraction of clusters wrt the track (was set to 0.02- 1 times the  electron energy)
     \item Maximally allowed significance is increased from 3 to 10.  
-    \item Described in detail here \href{https://gitlab.desy.de/belle2/software/basf2/-/issues/7913#note_616152}{Gitlab Issue - 7193}
+    \item Described in detail here \href{https://gitlab.desy.de/belle2/software/basf2/-/issues/7913#note_616152}{Gitlab Issue - 7193}, 
     
 \end{itemize}
 
@@ -92,16 +96,15 @@ Some updates were made to \texttt{correctBrems} in MC16 as listed below:
 
 \section{Testing and Validation}
 
-% Mention the photos used as the generator for the bremsstrahlung photons. Also mention the samples used for testing and validation of the algorithm.
+\subsection{Methods}
 
-\subsection{Setup}
  To test the bremsstrahlung recovery we reconstructed \( B^{-} \rightarrow J/\Psi (\rightarrow \ell^+ \ell^-) K^-\). 
- Since this is a purely hadronic decay with 3 charged final state particles, it is a relatively pure sample to test the reconstruction of the electron momentum post bremsstrahlung recovery. Additionally, we can compare against the muon decay channel as the muons miniamally interact with the detector material. 
+ Since this is a purely hadronic decay with 3 charged final state particles, it is a relatively pure sample to test the reconstruction of the electron momentum post bremsstrahlung recovery. Additionally, we can compare against the muon decay channel as the muons minimally interact with the detector material. 
 
  The selection criteria for the \( B^{-} \rightarrow J/\Psi (\rightarrow \ell^+ \ell^-) K^-\) decay are listed below.
 % Left column: text
 \begin{itemize}
-    \item Analysis performed on the full Run~1 $B^+ \rightarrow J/\Psi(\ell^+\ell^-)K^+$ signal skim sample (skim code: 73000200).
+    \item Analysis performed on the full Run~1 $B^+ \rightarrow J/\Psi(\ell^+\ell^-)K^+$ signal skim sample (f-skim code: 73000200).
     \item Electron candidates are selected with an uncorrected track-based selection:
     \begin{itemize}
         \item $\texttt{electronID} > 0.3$
@@ -113,41 +116,37 @@ Some updates were made to \texttt{correctBrems} in MC16 as listed below:
     \[
         2.5 < M_{\ell^+\ell^-} < 3.5~\mathrm{GeV}.
     \]
-    \item $B^+$ candidates are reconstructed via $B^+ \rightarrow J/\Psi K^+$. (The seletion is loose for $|\Delta E|$ and $M_{bc}$ to be sensitive   electrons with large energy loss due to bremsstrahlung.)
+    \item $B^+$ candidates are reconstructed via $B^+ \rightarrow J/\Psi K^+$. (The selection is loose for $|\Delta E|$ and $M_{bc}$ to be sensitive   electrons with large energy loss due to bremsstrahlung.)
     \[
         M_{\mathrm{bc}} > 5.26~\mathrm{GeV}, \qquad |\Delta E| < 0.6~\mathrm{GeV}.
     \]
     \item Each photon is used at most once for bremsstrahlung correction.
-    \item Photon cluster candidates used for bremsstrahlung recovery must satisfy:
+    \item Photon cluster candidates used for bremsstrahlung recovery:
     \begin{itemize}
         \item $\texttt{clusterNHits} > 1.5$ ,
         \item $|\texttt{clusterTiming}| < 200~\mathrm{ns}$,
+        \item $|\texttt{clusterTimeNorm90}| < 3$ (*\textit{only tested for optimal method}),
         \item $20 < \texttt{clusterE} < 1500~\mathrm{MeV}$,
         \item $\texttt{multiplePhotons} = \texttt{False}$.
     \end{itemize}
 \end{itemize}
  
-Both \texttt{correctBrems} and \texttt{correctBremsBelle} were applied and the relavent parameters were adjusted. The minimum photon energy and the acceptance of the photon clusters were tested through the entire range of acceptance. 
+Both \texttt{correctBrems} and \texttt{correctBremsBelle} were applied. The minimum photon energy and the acceptance of the photon clusters were tested through the entire range of acceptance.
 
+To find the optimal parameters for the corrections we tested multiple photon energies on a smaller MC sample of experiment 12 MC16rd. Most brems photons have an energy range of between 20 MeV- 100 MeV. So the minimum energy threshold of the photon correction list and the angular acceptance of each method was tested to get the optimal parameters.
 
-
-
-\subsection{Optimization}
-
-To find the optimal parameters for the corrections we tested mutilpe photon evenrgies on a smaller MC sample of experiment 12 MC16rd. Most brems photons have an energy range of between 20 MeV- 100 MeV. So the minium energy threshold of the photon correction list and the angluar acceptance of each method was tested to get the optimal parameters.
-
-\subsubsection{Metrics of Correction}
+\subsubsection{Results - MC Studies}
 
 
 \subsubsection*{Electron Momentum Reconstruction}
 
 Figure~\ref{fig:momentum_residuals_nobrems} compares the reconstructed momentum residuals of signal electrons with those of the muon control channel. 
 
-The uncorrected electron sample shows a pronounced low-momentum (left) tail, consistent with energy loss from unrecovered bremsstrahlung photons. In the absence of bremsstrahlung, the electron momentum residual distribution is expected to closely resemble that of the muon channel.
+The uncorrected electron sample shows a pronounced low-momentum (left) tail, consistent with energy loss from bremsstrahlung photons. In the absence of bremsstrahlung, the electron momentum residual distribution is expected to closely resemble that of the muon channel.
 
 To characterize these effects and to evaluate the performance of bremsstrahlung correction algorithms in later sections, we use the RMS of the residual distribution and the fraction of events in the low-momentum tail as key metrics. These observables are sensitive to both under-correction, which leaves a residual tail, and over-correction, which can broaden the distribution or introduce high-momentum distortions. Multiple photon energy thresholds and angular acceptances were tested to optimize the correction performance of both algorithms. The parameter ranges scanned are summarized in the table \ref{tab:parameter_ranges} below.
 
-\begin{table}
+\begin{table}[htbp]
     \centering
     \small
     \begin{tabular}{l c c}
@@ -160,7 +159,7 @@ To characterize these effects and to evaluate the performance of bremsstrahlung 
 \end{table}
 
 
-\begin{figure}[h]
+\begin{figure}[htbp]
   \centering
   \includegraphics[width=0.48\textwidth]{/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf}
   \hfill
@@ -169,7 +168,7 @@ To characterize these effects and to evaluate the performance of bremsstrahlung 
   \label{fig:momentum_residuals_nobrems}
 \end{figure}
 
-Once the energy corrections are applied using the distribution should be closer to the muon channel without associating a fake photon which results in overcorrection as the distribution is shifted to the right. (shown in Figure \ref{fig:overcorrection_cbb_electrons})
+Once the energy corrections are applied using the distribution should be closer to the core region $\pm 25 \, \mathrm{MeV}$ without associating a fake photon which results in overcorrection as the distribution is shifted to the right. The \texttt{correctBremsBelle} method (shown in Figure \ref{fig:overcorrection_cbb_electrons}) shows a significant overcorrection effect for wider cone angles ($0.2 \mathrm{rad}$) and higher energy thresholds (60 MeV) as the momentum residual distribution is shifted to the right in the distribution. 
 
 \begin{figure}[h!]
     \centering
@@ -178,7 +177,7 @@ Once the energy corrections are applied using the distribution should be closer 
     \label{fig:overcorrection_cbb_electrons}
 \end{figure}
 
-Now we can compare teh performance of both methods based on the metrics defined above as a heatmap. 
+Now we can compare the performance of both methods based on the metrics defined above as a heatmap. 
 
 \begin{figure}
     \centering
@@ -189,7 +188,7 @@ Now we can compare teh performance of both methods based on the metrics defined 
     \label{fig:heatmaps_brems_methods_momentum}
 \end{figure}
 
-From Figure \ref{fig:heatmaps_brems_methods_momentum} we can see that for \texttt{correctBremsBelle} the optimal Angular threshold lies with a smaller range of 0. $05 - 0.07 \, \mathrm{ram}$ as it has the lowerst RMS values. This is expected as the associated photon should be closer to the electron track. Having a wider cone angle allows for the inclusion of photons that are not from bremsstrahlung which can lead to overcorrection. While for \text{correctBrems} the optimal acceptance metric lies with a wider accpetance of $3-10 \, \mathrm{Max Acceptance}$. This comes from the fact that the max acceptance metric is not an angular distance but a normalized distance based on the cluster and track uncertainties. Therefore, a wider range is expected to capture the bremsstrahlung photons. The wider acceptance also allows for $\phi$ and $\theta$ asymmetries in the detector geometry. And overall there is $5\%$ improvement in the RMS values for \texttt{correctBrems} compared to \texttt{correctBremsBelle}.
+From Figure \ref{fig:heatmaps_brems_methods_momentum} we can see that for \texttt{correctBremsBelle} the optimal Angular threshold lies with a smaller range of $0.05 - 0.07 \, \mathrm{rad}$ as it has the lowest RMS values. This is expected as the associated photon should be closer to the electron track. Having a wider cone angle allows for the inclusion of photons that are not from bremsstrahlung which can lead to overcorrection. While for \text{correctBrems} the optimal acceptance metric lies with a wider acceptance of $3-10 \, \mathrm{Max Acceptance}$. This comes from the fact that the max acceptance metric is not an angular distance but a normalized distance based on the cluster and track uncertainties. Therefore, a wider range is expected to capture the bremsstrahlung photons. The wider acceptance also allows for $\phi$ and $\theta$ asymmetries in the detector geometry. And overall there is $5\%$ improvement in the RMS values for \texttt{correctBrems} compared to \texttt{correctBremsBelle}.
 
 Now if we look at the photon energy threshold the optimal value for both methods lies around $20-40 \, \mathrm{MeV}$. This is expected as bremsstrahlung photons can have a wide range of energies but the lower energy photons are more probable. Having a higher energy threshold would exclude relevant bremsstrahlung photons leading to undercorrection. In \texttt{correctBremsBelle} we see a greater dependence on the energy threshold compared to \texttt{correctBrems}. likely due to the fixed cone angle which may include unrelated photons if the energy threshold is too low.
 
@@ -207,7 +206,43 @@ Similarly we can look at the tail fraction heatmaps for both methods shown in Fi
 
 In the \texttt{correctBremsBelle} method we can the optimal angular acceptance lies around $0.05 - 0.08 \, \mathrm{rad}$ similar to the RMS heatmap. However, the energy threshold dependence is more pronounced as lower energy thresholds lead to a significant reduction in the tail fraction. This indicates that including lower energy photons is crucial for minimizing the tail in the momentum residuals. For \texttt{correctBrems} we see a similar trend with the optimal max acceptance lying around $3-10 \, \mathrm{Max Acceptance}$ and the energy threshold around $20-40 \, \mathrm{MeV}$. Overall the tail fractions are lower for \texttt{correctBrems} compared to \texttt{correctBremsBelle} indicating better performance in recovering bremsstrahlung photons.
 
+
+\paragraph{Barrel and Endcap Performance}
+
+For a test to see how the performance is between methods in the barrel and endcap regions we can look at the electron momentum residual RMS for each region. The performance of the bremsstrahlung recovery algorithms can vary between the barrel and endcap regions due to differences in detector geometry, material distribution, and acceptance. The reason for this is that the fixed cone used in the \texttt{correctBremsBelle} method may not be optimal for both regions, as the bremsstrahlung photons may have different angular distributions in the barrel and endcap. The \texttt{correctBrems} method, with its normalized angular distance approach, is expected to perform more consistently across both regions. 
+
+\begin{figure}
+    \centering
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_momentum_rms_heatmap.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_momentum_rms_heatmap.pdf}
+    \end{minipage}
+    \\
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_momentum_rms_heatmap.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momentum_rms_heatmap.pdf}
+    \end{minipage}
+    \caption{Comparison of the momentum residual RMS for barrel and endcap regions for both bremsstrahlung recovery methods.}
+    \label{fig:barrel_endcap_comparison}
+\end{figure}
+
+
+As expected we see in Figure \ref{fig:barrel_endcap_comparison} better performance in the barrel region compared to the endcap for both methods. However, the performance degradation in the endcap is more pronounced for the \texttt{correctBremsBelle} method compared to \texttt{correctBrems}. This is likely due to the fixed cone angle not being optimal for the endcap region where the bremsstrahlung photons may have a wider angular distribution. The \texttt{correctBrems} method shows more consistent performance between the barrel and endcap regions, indicating that its normalized angular distance approach is more effective at capturing bremsstrahlung photons across different detector geometries. \texttt{correctBrems} performs marginally better in the barrel region compared to \texttt{correctBremsBelle} with a lower RMS of the momentum residuals. The optimal parameters for the barrel and endcap regions are similar for both methods so the same parameters can be used for both regions without significant performance loss.
+
+
 \subsubsection*{$J/\Psi$ Reconstruction}
+Reconstructed $J/\psi$ candidates are sensitive to bremsstrahlung photons emitted by daughter electrons. Such energy losses manifest as a prominent asymmetric tail on the low-mass side of the $J/\psi$ resonance peak. An effective bremsstrahlung recovery algorithm should reclaim these lost photons and fold their momenta back into the lepton kinematics, thereby reducing the radiative tail and sharpening the mass peak.
+
 
 To validate the reconstuction of the electron momentum post bremsstrahlung we can examine the \(J/\Psi\) mass peak reconstructed from the electron channel compared to the muon channel. The \(J/\Psi\) mass peak should be centered around the known mass of \(3.0969 \, \mathrm{GeV}/c^2\) with a narrow width if the electron momentum is accurately reconstructed. 
 
@@ -220,7 +255,7 @@ To validate the reconstuction of the electron momentum post bremsstrahlung we ca
     \label{fig:jpsi_mass_peaks_brems_methods}
 \end{figure}
 
-From the electron momentum residuals we picked the optimal parameters for both methods and reconstructed the \(J/\Psi\) mass peak shown in Figure \ref{fig:jpsi_mass_peaks_brems_methods}. We can see that both methods reconstruct the \(J/\Psi\) mass peak close to the known value of \(3.0969 \, \mathrm{GeV}/c^2\). However, \texttt{correctBrems} shows a slightly narrower width compared to \texttt{correctBremsBelle}, indicating better momentum resolution but both are within the resolution of the detector. In comparison to the muon channel with an uncorrected $\sigma = 1.2 *10^{-2}$ the \texttt{correctBrems} method has a $\sigma = 1.90 *10^{-2}$ while \texttt{correctBremsBelle} has a $\sigma = 1.92 *10^{-2}$. This shows that both methods improve the electron momentum reconstruction significantly, with \texttt{correctBrems} performing slightly better.
+From the electron momentum residuals we picked the optimal parameters for both methods and reconstructed the \(J/\Psi\) mass peak shown in Figure \ref{fig:jpsi_mass_peaks_brems_methods}. We can see that both methods reconstruct the \(J/\Psi\) mass peak close to the known value of \(3.0969 \, \mathrm{GeV}/c^2\). However, \texttt{correctBrems} shows a slightly narrower width compared to \texttt{correctBremsBelle}, indicating better momentum resolution but both are within the resolution of the detector. In comparison to the muon channel with an uncorrected $\sigma = 132$ the \texttt{correctBrems} method has a $\sigma = 104$ while \texttt{correctBremsBelle} has a $\sigma =103$. This shows that both methods improve the electron momentum reconstruction significantly.
 
 The brems recovery algorithms were also applied to the muons to see the effect on electron misidentification. Since muons do not undergo significant bremsstrahlung, applying the correction should ideally have minimal impact on their momentum reconstruction. Any significant change would indicate potential misidentification of muons as electrons. Both algorithms showed negligible changes in the muon momentum residuals and \(J/\Psi\) mass peak, confirming that they do not adversely affect muon reconstruction. But \texttt{correctBrems} is much less senstive to misidentification compared to \texttt{correctBremsBelle}. The summary of the bremsstrahlung recovery performance metrics is shown in Table \ref{tab:brems_performance_summary}. 
 
@@ -238,55 +273,113 @@ The optimal parameters used for both methods are as follows:
         \hline
         & \multicolumn{4}{c}{\textbf{Lepton}} & \textbf{Reconstruction} \\
         \cline{2-5} \cline{6-6}
-        \textbf{Method} & $\sigma_{e}$ [MeV] & \textbf{Correction \%} & \textbf{Tail \%} & \textbf{Fake $\mu$} & $\sigma_{M_{J/\psi}}$ [MeV] \\
+        \textbf{Method} & $\sigma_{e}$ [MeV] & \textbf{Correction \%} & \textbf{Tail \%} & \textbf{Fake $\mu$} & $\sigma_{M_{J/\psi}}$ \\
         \hline
-        Uncorrected  & 52.2 & 0.0  & 22.2 & -- & 131.7 \\
-        \texttt{correctBremsBelle} & 42.4 & 13.8 & 17.6 & 1.9 & 103.2 \\
-        \texttt{corectBrems}  & 40.4 & 12.3 & 16.5 & \textbf{0.7} & 103.7 \\
+        Uncorrected  & 52.2 & --  & 22.2 & -- & 132 \\
+        \texttt{correctBremsBelle} & 42.4 & 13.8 & 17.6 & 1.9 & 103 \\
+        \texttt{corectBrems}  & 40.4 & 12.3 & 16.5 & \textbf{0.7} & 104 \\
         \hline
     \end{tabular}
     \caption{Optimal bremsstrahlung performance summary}
     \label{tab:brems_performance_summary}
 \end{table}
 
+We see a similar pattern in the \(J/\Psi\) mass peak also sees an improvement in the mass resolution with both methods. In figure \ref{fig:jpsi_mass_peaks_brems_methods_comparison} we can see the comparison of the \(J/\Psi\) mass peaks for both methods across different parameter settings. The overcorrection effect is more pronounced in the \texttt{correctBremsBelle} method as the mass peak is shifted to the right for wider cone angles and lower energy thresholds. While for \texttt{correctBrems} the mass peak is more stable across different parameter settings with less pronounced overcorrection effects. This indicates that \texttt{correctBrems} is more robust to variations in the correction parameters compared to \texttt{correctBremsBelle}.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.48\textwidth]{figures/Brems_Correction_studies/heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf}
+    \hfill
+    \includegraphics[width=0.48\textwidth]{figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf}
+    \caption{Comparison of the \(J/\Psi\) reconstruction performance for \texttt{correctBrems} (left) and \texttt{correctBremsBelle} (right) methods across different parameter settings.}
+    \label{fig:jpsi_mass_peaks_brems_methods_comparison}
+\end{figure}
 
 
 
 
-\subsection{Data Comparison Studies}
 
-To validate the performance of the bremsstrahlung recovery algorithms in data and to verify the agreement between data and Monte Carlo (MC) simulation, a study was performed using the complete \texttt{proc16} dataset (f-skim code \texttt{73000200}). The distributions of the beam-constrained mass ($M_{\text{bc}}$), ($\Delta E$), and the reconstructed $J/\psi$ invariant mass.
+\newpage
+
+
+
+
+\section{Data Comparison Studies}
+\begin{figure}[h!]
+    \begin{minipage}{0.54\textwidth}
+        \raggedright % <-- Stops the Underfull \hbox warning
+        To validate the performance of the Bremsstrahlung recovery algorithms in data and to verify the agreement between data and Monte Carlo (MC) simulations. This selection wasn't applied in the MC studies as we wanted to maintain high efficiency due to using only a subset of the MC16 dataset (exp12). To select a relatively pure sample while still allowing for a radiative tail, a diagonal cut was applied on $\Delta E$ and $M_{J/\psi}$, as shown in Figure~\ref{fig:scatter_uncorrected}. This cut removes most of the $BB$ background contribution. The distributions of the beam-constrained mass($M_bc$), energy difference $\Delta E$, and  the invariant mass of $M_{J/\psi}$.
+    \end{minipage}% <-- Glues the two minipages together
+    \hfill
+    \begin{minipage}{0.42\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf}
+        \caption{Reconstructed $J/\psi$ invariant mass versus $\Delta E$ showing the diagonal selection cut.}
+        \label{fig:scatter_uncorrected}
+    \end{minipage}
+\end{figure}
+
 
 \paragraph{Binned Likelihood Normalization Fit}
-To isolate the effects of the bremsstrahlung recovery algorithms from global normalization discrepancies (such as branching fraction uncertainties etc.), a normalization fit procedure is applied. A binned maximum-likelihood fit is performed using the \texttt{pyhf} \cite{Feickert:2022lzh} software package on the \textit{uncorrected} dataset. 
+To isolate the effects of the bremsstrahlung recovery algorithms from global normalization discrepancies (such as branching fraction uncertainties etc.), a normalization fit procedure is applied.A binned maximum-likelihood fit is performed using the \texttt{pyhf} \cite{Feickert:2022lzh} software package on the \textit{uncorrected} dataset. 
+A simple one-dimensional fit with three free parameters is applied to the $M_{\text{bc}}$ distributions to float the yields of the signal component ($B^{+} \to J/\psi K^{+}$), the continuum background ($udsc\tau$), and the backgrounds ($B\bar{B}$). These fitted scale factors are then frozen and applied as constant weights to the corrected datasets. The extracted scale factors used for the comparisons are summarized in Table~\ref{tab:mbc_scale_factors}. The Fit results are shown in Figure \ref{fig:mbc_normalization_fits}
 
-A simple one-dimensional fit with three free parameters is applied to the $M_{\text{bc}}$ distributions to float the yields of the signal component ($B^{+} \to J/\psi K^{+}$), the continuum background ($udsc\tau$), and the neutral $B$ backgrounds ($B^{0}\bar{B}^{0}$). These fitted scale factors are then frozen and applied as constant weights to the corrected datasets. This approach ensures that any shifts in yields or distribution shapes are strictly driven by the bremsstrahlung recovery algorithms rather than normalization artifacts. The extracted scale factors used for the comparisons are summarized in Table~\ref{tab:mbc_scale_factors}.
+
 
 \begin{table}[htbp]
 \centering
-\caption{Global normalization scale factors obtained from the binned maximum-likelihood fit to the $M_{\text{bc}}$ distribution of the uncorrected dataset.}
+
 \label{tab:mbc_scale_factors}
 \begin{tabular}{lc}
-\textbf{Physics Component} & \textbf{Scale Factor} \\ 
+\textbf{ Component} & \textbf{Scale Factor} \\ 
 $B^{+} \to J/\psi K^{+}$  & 0.938                 \\
 Continuum                  & 0.983                 \\
-$B^{0}\bar{B}^{0}$         & 1.748                 \\ 
+$B\bar{B}$         & 1.748                 \\ 
 \end{tabular}
+\caption{Global normalization scale factors obtained from the binned maximum-likelihood fit to the $M_{\text{bc}}$ distribution of the uncorrected dataset. }
 \end{table}
 
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_prefit.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_postfit.pdf}
+    \end{minipage}
+    \caption{Distribution of the beam-constrained mass $M_{\text{bc}}$ before (left) and after (right) the global binned maximum-likelihood normalization fit using the uncorrected dataset.}
+    \label{fig:mbc_normalization_fits}
+\end{figure}
 
-\subsubsection*{$J/\psi$ Invariant Mass and Resolution Improvements}
+\newpage
 
-Reconstructed $J/\psi$ candidates are highly sensitive to unrecovered bremsstrahlung photons emitted by daughter electrons. Such energy losses manifest as a prominent asymmetric tail on the low-mass side of the $J/\psi$ resonance peak. An effective bremsstrahlung recovery algorithm should reclaim these lost photons and fold their momenta back into the lepton kinematics, thereby reducing the radiative tail and sharpening the mass peak.
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_prefit.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_postfit.pdf}
+    \end{minipage}
+    \caption{Distribution of the beam-constrained mass $M_{\text{bc}}$ before (left) and after (right) the global binned maximum-likelihood normalization fit using the corrected dataset.}
+    \label{fig:mbc_normalization_fits}
+\end{figure}
 
-Reasonable data-to-MC agreement is observed across all reconstruction methods for the $J/\psi$ invariant mass. Both the legacy \texttt{correctBremsBelle} and the updated \texttt{correctBrems} algorithms significantly improve the mass resolution standard deviation ($\sigma_{M_{J/\psi}}$) by drawing events out of the radiative tail and into the core peak. As summarized in Table~\ref{tab:jpsi_resolution}, the resolution standard deviations of the two recovery methods are nearly identical and reflect a substantial improvement over the uncorrected baseline. Uncertainties quoted in the resolution measurements are purely statistical.
+
+
 
 \begin{table}[htbp]
 \centering
 \caption{Mass resolution standard deviation ($\sigma_{M_{J/\psi}}$) for $J/\psi$ candidates in Data and MC across different recovery methods.}
 \label{tab:jpsi_resolution}
 \begin{tabular}{lcc}
-\textbf{Recovery Method} & \textbf{Data $\sigma_{M_{J/\psi}}$ (MeV)} & \textbf{MC $\sigma_{M_{J/\psi}}$ (MeV)} \\ 
+\textbf{Recovery Method} & \textbf{Data $\sigma_{M_{J/\psi}}$} & \textbf{MC $\sigma_{M_{J/\psi}}$} \\ 
 Uncorrected              & 138                                      & 132                                    \\
 \texttt{correctBremsBelle} & 115                                      & 103                                    \\
 \texttt{correctBrems}      & 114                                      & 104                                    \\ 
@@ -294,29 +387,130 @@ Uncorrected              & 138                                      & 132       
 \end{table}
 
 
+
+We see reasonable data-to-MC agreement for the $\Delta E$ and $M_{J/\psi}$ in Figures \ref{fig:jpsi_mass_shift_lepton_split}, \ref{fig:delta_e_comparisons} across both reconstruction methods. Both the legacy \texttt{correctBremsBelle} and the updated \texttt{correctBrems} algorithms improve the mass resolution standard deviation ($\sigma_{M_{J/\psi}}$) by drawing events out of the radiative tail and into the core peak. The recovery is of course not ideal as the muons but we do see an improvement of 16\%  As summarized in Table~\ref{tab:jpsi_resolution}, the resolution standard deviations of the two recovery methods are nearly identical and reflect a substantial improvement over the uncorrected baseline. Uncertainties shown in Figure \ref{fig:jpsi_mass_shift_lepton_split} are purely statistical.
+
+\paragraph{Muons vs Electrons Channel}
+
+Here we compare the Muons to the electrons as muons do not Bremsstrahlung in our detector. The resolution of the $J/\psi$ Mass is tighter for the muons as shown in the uncorrected case in Figure \ref{fig:jpsi_mass_shift_lepton_split}
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_Uncorrected_postfit.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBrems_postfit.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBremsBelle_postfit.pdf}
+    \end{minipage}
+    \caption{Relative shift of the $J/\psi$ mass resolution split between electron and muon channels for uncorrected (left), \texttt{correctBrems} (center), and \texttt{correctBremsBelle} (right) configurations.}
+    \label{fig:jpsi_mass_shift_lepton_split}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_Uncorrected_postfit.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBrems_postfit.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBremsBelle_postfit.pdf}
+    \end{minipage}
+    \caption{Beam-energy difference $\Delta E$ comparing uncorrected (left), \texttt{correctBrems} (center), and \texttt{correctBremsBelle} (right) post-fit data and MC distributions.}
+    \label{fig:delta_e_comparisons}
+\end{figure}
+
+
+
+
 \subsubsection*{$\Delta E$ Distribution and Recovery Features}
 
 The beam-energy difference $\Delta E$ serves as an excellent benchmark for bremsstrahlung recovery. Because uncorrected bremsstrahlung shifts candidate events toward negative $\Delta E$, recovery algorithms should systematically push events back toward zero. 
 
-A comparison of the post-fit $\Delta E$ distributions demonstrates excellent agreement between data and MC across all recovery methods. The primary corrections take place in the negative-tail regime ($\Delta E \geq -0.2$~GeV). By reclaiming photons in this region, the algorithms successfully restore candidates to the signal peak. This behavior confirms that the MC is modeling the kinematics of radiated photons with high fidelity.
+A comparison of the post-fit $\Delta E$ distributions demonstrates adequate agreement between data and MC across all recovery methods. The primary corrections take place in the negative-tail regime ($\Delta E \geq -0.2$~GeV) as shown in Figure \ref{fig:delta_e_comparisons}. 
+
+
+
 
 
 \subsubsection*{Photon ECL Variables and Spatial Separation}
 
-A deeper validation of the recovery algorithms is performed by analyzing the properties of the associated Electromagnetic Calorimeter (ECL) clusters.
+As a validation of the recovery algorithms is performed by analyzing the properties of the associated Electromagnetic Calorimeter (ECL) photon clusters.
 
-\begin{itemize}
-    \item \textbf{Photon Energy Spectra ($E_{\gamma}$):} The energy distributions of the associated photons show that the vast majority of recovered photons lie in the $20$ to $100$~MeV range. This is natively consistent with standard soft bremsstrahlung radiation thresholds in high-energy physics experiments. 
-    
-    \item \textbf{Angular Separation ($\Delta \phi$):} To evaluate the quality of the track-photon matching, we analyze the azimuthal angle separation ($\Delta \phi$) between the extrapolated track intercept and the ECL cluster centroid. An optimal matching routine should produce a tight, narrow peak at low values of $\Delta \phi$, indicating a highly localized emission path. While \texttt{correctBrems} maintains a narrow peak, the distribution for \texttt{correctBremsBelle} is notably broader, which hints at a poorer spatial association.
-\end{itemize}
+
+
+\paragraph{\textbf{Photon Energy Spectra ($E_{\gamma}$):}} The energy distributions of the associated photons show that the vast majority of recovered photons lie in the $20$ to $100$~MeV range as shown in Figure \ref{fig:photon_energy_spectra}. This is consistent with standard soft bremsstrahlung radiation thresholds in Belle II. 
+
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBrems.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf}
+    \end{minipage}
+    \caption{Energy spectra of the associated ECL photon clusters for \texttt{correctBrems} (left) and \texttt{correctBremsBelle} (right) recovery methods}
+    \label{fig:photon_energy_spectra}
+\end{figure}
+
+
+\paragraph{\textbf{Angular Separation ($\Delta \phi$):}} To evaluate the quality of the track-photon matching, we analyze the azimuthal angle separation ($\Delta \phi$) between the extrapolated track intercept and the ECL cluster hit. An optimal matching routine should produce a tight, narrow peak at low values of $\Delta \phi$, indicating a highly localized emission path. While \texttt{correctBrems} maintains a narrow peak as seen in Figure \ref{fig:angular_separations}, the distribution for \texttt{correctBremsBelle} is notably broader, which hints at a poorer spatial association. This is more evident in the azimuthal angle separation ($\Delta \phi$) where the detector geometry and the magnetic field means we have lower resolution compared to the polar angle separation ($\Delta \theta$). The broader $\Delta \phi$ specifically below $0.02 \text{rad}$ indicates a higher rate of false photon associations in the \texttt{correctBremsBelle} routine, which can lead to overcorrection and degraded momentum resolution for the associated leptons.
+
+
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBrems.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBremsBelle.pdf}
+    \end{minipage}
+    \\
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBrems.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBremsBelle.pdf}
+    \end{minipage}
+    \caption{Angular separations between the extrapolated track intercept and the ECL cluster centroid: azimuthal ($\Delta\phi$) for \texttt{correctBrems} (top left) and \texttt{correctBremsBelle} (top right), and polar ($\Delta\theta$) for \texttt{correctBrems} (bottom left) and \texttt{correctBremsBelle} (bottom right) recovery methods}
+    \label{fig:angular_separations}
+\end{figure}
+
 
 
 \subsubsection*{False Associations and Lepton Momentum Resolution}
 
-The broader $\Delta \phi$ distribution observed in the \texttt{correctBremsBelle} routine is symptomatic of a higher rate of false photon associations (unrelated calorimeter noise or beam backgrounds being erroneously associated with a track).
+The broader $\Delta \phi$ distribution observed in the \texttt{correctBremsBelle} routine is symptomatic of a higher rate of false photon associations.
 
-To quantify this, a tight cut of $|\Delta \phi| < 0.02$ was used to isolate the population of events with poor angular matching. It was found that \texttt{correctBremsBelle} contains roughly $2.5$ times more events in this false-association regime than \texttt{correctBrems}. These misassociations pull true signal events away from their actual kinematics, leading to a degraded lepton momentum resolution for those specific candidates. 
+To investigate this, a selection of candidates with $\Delta \phi < \pm 0.02$ (the sign is flipped based on lepton charge as they bend in the magnetic field) was used to isolate the population of events with poor angular matching. It was found that \texttt{correctBremsBelle} contains roughly $2.5$ times more events in this false-association regime than \texttt{correctBrems}. These misassociations pull true signal events away from their actual kinematics, leading to a degraded lepton momentum resolution for those specific candidates. These events are shown in the figure
+
+\begin{figure}
+    \includegraphics[width=0.8\textwidth]{Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf}
+    \caption{Momentum residuals for electrons with poor angular matching ($\Delta \phi < \pm 0.02$) comparing \texttt{correctBrems} and \texttt{correctBremsBelle} methods.}
+    \label{fig:momentum_residuals_dphi_selected}
+\end{figure}
 
 Moreover, this over-association can accidentally merge photons with muons (which do not undergo significant bremsstrahlung). Table~\ref{tab:summary_performances} shows that the muon fake rate for the \texttt{correctBrems} algorithm is only $0.8\%$, whereas the legacy algorithm sits at $2.5\%$. This reflects a three-fold reduction in muon fake rates by using the updated algorithm.
 
@@ -329,10 +523,21 @@ Given that no resolution benefits were observed for \texttt{correctBremsBelle} s
 \begin{quote}
     $20 < E_{\gamma} < 1500$~MeV \\
     $\text{maxAcceptance} \leq 3$
+    \texttt{UsePhotonOnlyOnce} = \texttt{False}
 \end{quote}
 
 These settings are just a baseline and can be adjusted per analysis.
-The final, comprehensive metrics comparing data and simulation for the algorithms are listed in Table~\ref{tab:summary_performances}.
+The final, comprehensive metrics comparing data and simulation for the algorithms are listed in Table~\ref{tab:summary_performances}. 
+
+
+For the photon cluster requirements, we recommend the following settings for future analyses:
+\begin{itemize}
+    \item $\texttt{clusterNHits} > 1.5$
+    \item $|\texttt{clusterTimeNorm90}|< 3$
+    \item   $|\texttt{clusterTiming}| < 200$~ns 
+    \item $20 < \texttt{clusterE} < 1500$~MeV 
+    \item No use of MVA based beamBackgroundSuppression and fakePhotonSuppression as they are not trained on low energy photons and all  secondary decay photons are omitted in training.
+\end{itemize}
 
 \begin{table}[htbp]
 \centering
@@ -355,9 +560,6 @@ CBrems      & —    & 12.9 & —   & 114.4 & \textbf{0.8} & 40.4 & 12.3 & 16.5 
 
 
 
-\section{Angular distribution of Bremsstrahlung Photons}
 
-Hereov
 
-\section{Further steps and Conclusion}
 

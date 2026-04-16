@@ -1,3 +1,39 @@
 % INCLUDE ALL FIGURES AND NUMBERS THAT SHOULD BE APPROVED FOR PUBLIC PRESENTATION IN THIS FILE.
-\section*{Additional Material}
-This sections contains all figures and numbers that are requested to be approved for public presentation.
+\section{Additional Material}
+
+The photon truth matching information was tested to see if it could be used to identify bremsstrahlung photons. The results are shown in figure~\ref{fig:photon_truth_matching}. The left plot shows the distribution of the angle between the photon and the electron track, while the right plot shows the distribution of the photon energy. The red histogram corresponds to photons that are matched to a bremsstrahlung photon in the Monte Carlo truth information, while the blue histogram corresponds to unmatched photons. The plots shows that most of 
+the photons to do not have truth matching information.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{figures/Data_vs_MC/scatter_diag/photon_truth.pdf}
+    \caption{Photon truth matching information}
+    \label{fig:photon_truth_matching}
+\end{figure}
+
+The secondary decay processes photons are not stored due to the large number of photons produced in the simulation, and only the primary bremsstrahlung photons are stored. This means that many of the photons that are produced in the simulation are not stored in the Monte Carlo truth information, and therefore cannot be matched to the electron track. This is a limitation of the current simulation setup, and it is not possible to use the photon truth matching information to identify bremsstrahlung photons in this analysis. It would be useful for future studies to explore alternative methods for identifying bremsstrahlung photons, such as using machine learning techniques or developing new algorithms that can better distinguish between bremsstrahlung photons and other sources of photons in the detector.
+
+
+
+
+\subsection*{Cluster Time Normalization Study }
+
+
+
+\begin{figure}[h!]
+    \centering
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf}
+    \end{minipage}
+    \caption{Momentum residual (left) and photon energy distribution (right) with and with the cluster time normalization selection}
+    \label{fig:cluster_time_normalization}
+\end{figure}
+
+
+This study was done to add a additional selection using a normalized cluster time variable. The normalized cluster time is defined as the difference between the cluster time and the expected time of flight for a photon from the interaction point to the cluster position, divided by the timing resolution of the detector. This selection was added to see if it could help to reduce the background from accidental photons, which are photons that are not produced in the same interaction as the electron track, but are instead produced in other interactions or from noise in the detector. The results of this study are shown in figure~\ref{fig:cluster_time_normalization}. The RMS and the other metrics indicate that the selection has a minimal impact on the reconstructed photon energy distribution as shown in the summary Table \ref{tab:summary_performances}. This small sample run on exp12 MC16rd showed that the selection had no major effect on reconstructed photon energy distribution but the selection was added to the recommendation as there may be some improvement in the background reduction. It would be useful for future studies to explore the impact of this selection on the overall performance of the algorithms. This is could be done when the Truth matched photon information is available, as it would allow for a more detailed study of the impact of this selection on the truly GEANT4 brems photons. 

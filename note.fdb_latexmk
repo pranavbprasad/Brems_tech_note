@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex note"] 1776374103.92483 "note.aux" "note.bbl" "note" 1776374460.9966 0
+["bibtex note"] 1777423112.43805 "note.aux" "note.bbl" "note" 1777423316.53409 0
   "./belle2.bst" 1765838913.6072 24161 ecfa31892b7d054c9686b67e189ebfcb ""
   "./references.bib" 1774472157.00289 19602 48a8254f80f98f3186b84aed39435d33 ""
-  "note.aux" 1776374460.83583 12673 068246c543c45c3d8048f86cf259787c "pdflatex"
+  "note.aux" 1777423316.24654 13578 ce512af9128a78648f5cdb73c0598998 "pdflatex"
   (generated)
   "note.bbl"
   "note.blg"
   (rewritten before read)
-["pdflatex"] 1776374459.53649 "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" "note.pdf" "note" 1776374460.99672 0
+["pdflatex"] 1777423313.97225 "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" "note.pdf" "note" 1777423316.53429 0
   "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" 1766009446.52803 1268 174a4042af2128c6c2cf1319209af223 ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1741388039 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/map/fontname/texfonts.map" 1741388039 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -206,8 +206,8 @@
   "Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_Uncorrected_postfit.pdf" 1774464549.34703 35278 8e7ba0e1ffe32bab9e93ce3038d5e049 ""
   "Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBremsBelle_postfit.pdf" 1774464549.3461 35582 6193efff3236ea8b623c4e8060976212 ""
   "Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBrems_postfit.pdf" 1774464549.34656 35562 1faa84dcb47783c628726ac4b9bfda1b ""
-  "abstract.tex" 1775859701.77732 1659 f4c5b775a1a3332390d00afa114b2f38 ""
-  "authors.tex" 1776374459.3803 444 f2c85763385b6bb32bad10460870b81f ""
+  "abstract.tex" 1777418974.3418 1669 358119920609fdea7873b2c04e47a391 ""
+  "authors.tex" 1777311877.26707 436 8b755fa0a1935f5723e0f55ead879db0 ""
   "belle2-symbols.tex" 1765838913.60697 23852 782a66c64a7fcda8387b6d558994150d ""
   "definitions.tex" 1765838913.6078 2028 081f9c378e39ddea1d5ba726b59318ba ""
   "figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png" 1766002680.5393 1692826 e13a865e3dee37f2f679d12d73ed6f91 ""
@@ -219,7 +219,9 @@
   "figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf" 1776373258.57105 34302 3c940dfed2903159904a40fd2ea3c007 ""
   "figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf" 1766002680.56212 32586 99b38c416cecb2a758d5afe04ddabd74 ""
   "figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf" 1766002680.56792 32857 314f1af0bccc5d7822c1202cfa76c894 ""
+  "figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf" 1766002680.57059 21645 06c419447e92b8eeb03398e962dc5430 ""
   "figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf" 1766002680.57107 24003 e672952aba55549afffd8bd16937884a ""
+  "figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf" 1766002680.5716 21935 489458d66b876ce4cd840f3f7fa0ebf7 ""
   "figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf" 1766002680.57215 23911 1091293a0e3b125cd881bf118958f8c9 ""
   "figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf" 1766002680.59253 25777 fb027a660c108f745812678a9a6485c7 ""
   "figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf" 1766002680.59307 24857 2a534d3ae1730badcf1717a3a77a47c1 ""
@@ -243,14 +245,14 @@
   "figures/belle_visual.png" 1765929787.89695 212145 8719e74876e5c276bf2691c58c976622 ""
   "figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf" 1776213907.4292 21966 c5b54a001273e88bf19d2a4ebfaa681f ""
   "figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf" 1776213907.55876 15351 493da989f57026073f9927e66e183136 ""
-  "instructions.tex" 1776374459.3803 41583 14f655564ce58198bcb7e52d6965e883 ""
-  "material.tex" 1776273080.16809 3849 07b42fdd58c5b8434e792ee5311e9698 ""
-  "note.aux" 1776374460.83583 12673 068246c543c45c3d8048f86cf259787c "pdflatex"
-  "note.bbl" 1776374103.97248 910 e11b0bc090b867f4f6c90eeb2298341a "bibtex note"
-  "note.out" 1776374460.83701 1494 5300824a1a35b7bdc58b1d3b513d9de7 "pdflatex"
+  "instructions.tex" 1777423313.79772 46840 6b3a7f379c2ac91c4a070bbb83e8b58c ""
+  "material.tex" 1776381162.09034 3849 07b42fdd58c5b8434e792ee5311e9698 ""
+  "note.aux" 1777423316.24654 13578 ce512af9128a78648f5cdb73c0598998 "pdflatex"
+  "note.bbl" 1777423112.53023 910 e11b0bc090b867f4f6c90eeb2298341a "bibtex note"
+  "note.out" 1777423316.24855 1704 09d092566177c8b28f414b236d7f657f "pdflatex"
   "note.tex" 1766009446.52803 1268 174a4042af2128c6c2cf1319209af223 ""
-  "note.toc" 1776374460.83717 1331 b72186b04c1bdf9b6a07f75573ec2df5 "pdflatex"
-  "title.tex" 1765915883.52335 157 37d4efcad5a1ec7bd35f2ae7be1bf3de ""
+  "note.toc" 1777423316.24889 1479 58bc5a22fae4406ef776a8afe17b8451 "pdflatex"
+  "title.tex" 1777418917.35421 171 1ae7b865b13942a04c97f0bad370434b ""
   (generated)
   "note.aux"
   "note.log"

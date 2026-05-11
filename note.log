@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025/Homebrew) (preloaded format=pdflatex 2025.11.7)  28 APR 2026 17:41
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025/Homebrew) (preloaded format=pdflatex 2025.11.7)  11 MAY 2026 16:35
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -537,9 +537,6 @@ File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
 LaTeX Warning: Label `fig:momentum_residuals_nobrems' multiply defined.
 
 
-LaTeX Warning: Label `fig:jpsi_mass_peaks_brems_methods' multiply defined.
-
-
 LaTeX Warning: Label `fig:mbc_normalization_fits' multiply defined.
 
 )
@@ -614,7 +611,7 @@ l.51 \clearpage
 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Schematic-view-of-the-Belle-II-detector-top-half-in-comparison-to-the-previous-Belle.png, id=113, 284.39583pt x 192.72pt>
 File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Schematic-view-of-the-Belle-II-detector-top-half-in-comparison-to-the-previous-Belle.png Graphic file (type png)
 <use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Schematic-view-of-the-Belle-II-detector-top-half-in-comparison-to-the-previous-Belle.png>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Schematic-view-of-the-Belle-II-detector-top-half-in-comparison-to-the-previous-Belle.png  used on input line 47.
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Schematic-view-of-the-Belle-II-detector-top-half-in-comparison-to-the-previous-Belle.png  used on input line 41.
 (pdftex.def)             Requested size: 273.14922pt x 185.10905pt.
 
 
@@ -625,280 +622,304 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 [2
 
 ]
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png, id=156, 1776.6375pt x 912.40875pt>
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png, id=162, 1776.6375pt x 912.40875pt>
 File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png Graphic file (type png)
 <use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png  used on input line 59.
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png  used on input line 53.
 (pdftex.def)             Requested size: 273.14922pt x 140.26634pt.
 LaTeX Font Info:    Font shape `OT1/cmtt/bx/n' in size <14.4> not available
-(Font)              Font shape `OT1/cmtt/m/n' tried instead on input line 66.
+(Font)              Font shape `OT1/cmtt/m/n' tried instead on input line 60.
 
 
 [3 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Schematic-view-of-the-Belle-II-detector-top-half-in-comparison-to-the-previous-Belle.png> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/belle_visual.png>]
 
 [4{/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
-Overfull \hbox (42.08743pt too wide) in paragraph at lines 142--144
+Overfull \hbox (42.08743pt too wide) in paragraph at lines 137--139
 []\OT1/cmr/m/n/12 Both \OT1/cmtt/m/n/12 correctBrems \OT1/cmr/m/n/12 and \OT1/cmtt/m/n/12 correctBremsBelle \OT1/cmr/m/n/12 al-go-rithms are ap-plied to re-cover bremsstrahlung
  []
 
 
 
 [5]
-<figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf, id=267, 572.14755pt x 423.4204pt>
-File: figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf Graphic file (type pdf)
-<use figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf>
-Package pdftex.def Info: figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf  used on input line 153.
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf, id=272, 572.14755pt x 423.4204pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf  used on input line 155.
 (pdftex.def)             Requested size: 218.51521pt x 161.70903pt.
-<figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf, id=268, 572.14755pt x 423.4204pt>
-File: figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf Graphic file (type pdf)
-<use figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf>
-Package pdftex.def Info: figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf  used on input line 155.
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf, id=273, 572.14755pt x 423.4204pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf  used on input line 157.
 (pdftex.def)             Requested size: 218.51521pt x 161.70903pt.
 
 
-[6 <./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf> <./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf>]
-<figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf, id=426, 570.82823pt x 422.241pt>
+[6 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf>]
+<figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf, id=429, 570.82823pt x 422.241pt>
 File: figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf Graphic file (type pdf)
 <use figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf>
-Package pdftex.def Info: figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf  used on input line 178.
+Package pdftex.def Info: figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf  used on input line 179.
 (pdftex.def)             Requested size: 218.51521pt x 161.63873pt.
-<figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf, id=427, 570.79747pt x 422.241pt>
+<figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf, id=430, 570.79747pt x 422.241pt>
 File: figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf Graphic file (type pdf)
 <use figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf>
-Package pdftex.def Info: figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf  used on input line 180.
+Package pdftex.def Info: figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf  used on input line 181.
 (pdftex.def)             Requested size: 218.51521pt x 161.64517pt.
 
 
 [7 <./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf> <./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf>]
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf, id=571, 572.14755pt x 423.4204pt>
-File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf Graphic file (type pdf)
-<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf  used on input line 219.
-(pdftex.def)             Requested size: 218.51521pt x 161.70903pt.
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf, id=572, 572.14755pt x 423.4204pt>
-File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf Graphic file (type pdf)
-<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf  used on input line 221.
-(pdftex.def)             Requested size: 218.51521pt x 161.70903pt.
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png, id=574, 1249.66875pt x 891.33pt>
+<figures/Brems_Correction_studies/special/special_momentum_comparison.pdf, id=575, 993.08553pt x 338.85358pt>
+File: figures/Brems_Correction_studies/special/special_momentum_comparison.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/special/special_momentum_comparison.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/special/special_momentum_comparison.pdf  used on input line 222.
+(pdftex.def)             Requested size: 455.24408pt x 155.33679pt.
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png, id=577, 1249.66875pt x 891.33pt>
 File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png Graphic file (type png)
 <use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png  used on input line 230.
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png  used on input line 232.
 (pdftex.def)             Requested size: 273.14922pt x 194.81474pt.
 
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf, id=575, 919.90985pt x 571.37402pt>
-File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf Graphic file (type pdf)
-<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf  used on input line 239.
-(pdftex.def)             Requested size: 218.51521pt x 135.72017pt.
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf, id=576, 920.03532pt x 571.37402pt>
-File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf Graphic file (type pdf)
-<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf  used on input line 241.
-(pdftex.def)             Requested size: 218.51521pt x 135.70273pt.
+<figures/Brems_Correction_studies/heatmaps/correctbrems_all_momentum_std_heatmap.pdf, id=578, 921.47455pt x 569.96562pt>
+File: figures/Brems_Correction_studies/heatmaps/correctbrems_all_momentum_std_heatmap.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/heatmaps/correctbrems_all_momentum_std_heatmap.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbrems_all_momentum_std_heatmap.pdf  used on input line 241.
+(pdftex.def)             Requested size: 218.51521pt x 135.15952pt.
+<figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_momentum_std_heatmap.pdf, id=579, 934.55466pt x 569.96562pt>
+File: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_momentum_std_heatmap.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_momentum_std_heatmap.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_momentum_std_heatmap.pdf  used on input line 243.
+(pdftex.def)             Requested size: 218.51521pt x 133.26357pt.
 
 
-[8 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf>]
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf, id=733, 919.62755pt x 571.37402pt>
-File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf Graphic file (type pdf)
-<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf  used on input line 252.
-(pdftex.def)             Requested size: 218.51521pt x 135.76376pt.
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf, id=734, 919.75302pt x 571.37402pt>
-File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf Graphic file (type pdf)
-<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf  used on input line 254.
-(pdftex.def)             Requested size: 218.51521pt x 135.74632pt.
+[8 <./figures/Brems_Correction_studies/special/special_momentum_comparison.pdf>]
+<figures/Brems_Correction_studies/heatmaps/correctbrems_all_tail_frac_heatmap.pdf, id=703, 921.47455pt x 569.96562pt>
+File: figures/Brems_Correction_studies/heatmaps/correctbrems_all_tail_frac_heatmap.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/heatmaps/correctbrems_all_tail_frac_heatmap.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbrems_all_tail_frac_heatmap.pdf  used on input line 254.
+(pdftex.def)             Requested size: 218.51521pt x 135.15952pt.
+<figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_tail_frac_heatmap.pdf, id=704, 934.55466pt x 569.96562pt>
+File: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_tail_frac_heatmap.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_tail_frac_heatmap.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_tail_frac_heatmap.pdf  used on input line 256.
+(pdftex.def)             Requested size: 218.51521pt x 133.26357pt.
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 
 
-[9 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf>]
-<figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_momentum_rms_heatmap.pdf, id=927, 921.47455pt x 569.96562pt>
+[9 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png> <./figures/Brems_Correction_studies/heatmaps/correctbrems_all_momentum_std_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_momentum_std_heatmap.pdf>]
+<figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_momentum_rms_heatmap.pdf, id=896, 921.47455pt x 569.96562pt>
 File: figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_momentum_rms_heatmap.pdf Graphic file (type pdf)
 <use figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_momentum_rms_heatmap.pdf>
 Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_momentum_rms_heatmap.pdf  used on input line 273.
 (pdftex.def)             Requested size: 218.51521pt x 135.15952pt.
-<figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_momentum_rms_heatmap.pdf, id=928, 921.47455pt x 569.96562pt>
+<figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_momentum_rms_heatmap.pdf, id=897, 921.47455pt x 569.96562pt>
 File: figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_momentum_rms_heatmap.pdf Graphic file (type pdf)
 <use figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_momentum_rms_heatmap.pdf>
 Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_momentum_rms_heatmap.pdf  used on input line 278.
 (pdftex.def)             Requested size: 218.51521pt x 135.15952pt.
-<figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_momentum_rms_heatmap.pdf, id=929, 921.6pt x 569.96562pt>
+<figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_momentum_rms_heatmap.pdf, id=898, 921.6pt x 569.96562pt>
 File: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_momentum_rms_heatmap.pdf Graphic file (type pdf)
 <use figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_momentum_rms_heatmap.pdf>
 Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_momentum_rms_heatmap.pdf  used on input line 283.
 (pdftex.def)             Requested size: 218.51521pt x 135.13342pt.
-<figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momentum_rms_heatmap.pdf, id=930, 921.6pt x 569.96562pt>
+<figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momentum_rms_heatmap.pdf, id=899, 921.6pt x 569.96562pt>
 File: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momentum_rms_heatmap.pdf Graphic file (type pdf)
 <use figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momentum_rms_heatmap.pdf>
 Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momentum_rms_heatmap.pdf  used on input line 288.
 (pdftex.def)             Requested size: 218.51521pt x 135.13342pt.
 
 
-[10 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf>]
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf, id=1126, 570.63812pt x 422.78pt>
-File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf Graphic file (type pdf)
-<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf  used on input line 306.
-(pdftex.def)             Requested size: 218.51521pt x 161.89667pt.
-</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf, id=1127, 570.54782pt x 422.78pt>
-File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf Graphic file (type pdf)
-<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf>
-Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf  used on input line 308.
-(pdftex.def)             Requested size: 218.51521pt x 161.92247pt.
+LaTeX Warning: `!h' float specifier changed to `!ht'.
 
+<figures/Brems_Correction_studies/special/special_jpsi_comparison.pdf, id=901, 993.19978pt x 339.27917pt>
+File: figures/Brems_Correction_studies/special/special_jpsi_comparison.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/special/special_jpsi_comparison.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/special/special_jpsi_comparison.pdf  used on input line 309.
+(pdftex.def)             Requested size: 455.24408pt x 155.51118pt.
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 
 
-[11 <./figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_momentum_rms_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_momentum_rms_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_momentum_rms_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momentum_rms_heatmap.pdf>]
-Overfull \hbox (12.57857pt too wide) in paragraph at lines 327--338
+[10 <./figures/Brems_Correction_studies/heatmaps/correctbrems_all_tail_frac_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_tail_frac_heatmap.pdf>]
+
+[11 <./figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_momentum_rms_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_momentum_rms_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_momentum_rms_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momentum_rms_heatmap.pdf> <./figures/Brems_Correction_studies/special/special_jpsi_comparison.pdf>]
+Overfull \hbox (12.57857pt too wide) in paragraph at lines 328--339
  [][] 
  []
 
-<figures/Brems_Correction_studies/heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf, id=1494, 924.20717pt x 571.37402pt>
-File: figures/Brems_Correction_studies/heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf Graphic file (type pdf)
-<use figures/Brems_Correction_studies/heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf>
-Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf  used on input line 346.
-(pdftex.def)             Requested size: 218.51521pt x 135.09244pt.
-<figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf, id=1495, 932.70767pt x 571.37402pt>
-File: figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf Graphic file (type pdf)
-<use figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf>
-Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf  used on input line 348.
-(pdftex.def)             Requested size: 218.51521pt x 133.85442pt.
+
+LaTeX Warning: Reference `fig:jpsi_mass_peaks_brems_methods_comparison' on page 12 undefined on input line 343.
 
 
-[12 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf>]
-<figures/Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf, id=1655, 547.5569pt x 472.76273pt>
+
+[12]
+<figures/Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf, id=1581, 547.5569pt x 472.76273pt>
 File: figures/Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf Graphic file (type pdf)
 <use figures/Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf  used on input line 371.
+Package pdftex.def Info: figures/Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf  used on input line 363.
 (pdftex.def)             Requested size: 191.20168pt x 165.07988pt.
-<figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_prefit.pdf, id=1659, 655.06181pt x 540.59589pt>
+<figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_prefit.pdf, id=1585, 655.06181pt x 540.59589pt>
 File: figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_prefit.pdf Graphic file (type pdf)
 <use figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_prefit.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_prefit.pdf  used on input line 401.
+Package pdftex.def Info: figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_prefit.pdf  used on input line 393.
 (pdftex.def)             Requested size: 218.51521pt x 180.32741pt.
-<figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_postfit.pdf, id=1660, 655.06181pt x 540.59589pt>
+<figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_postfit.pdf, id=1586, 655.06181pt x 540.59589pt>
 File: figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_postfit.pdf Graphic file (type pdf)
 <use figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_postfit.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_postfit.pdf  used on input line 406.
+Package pdftex.def Info: figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_postfit.pdf  used on input line 398.
 (pdftex.def)             Requested size: 218.51521pt x 180.32741pt.
 
 
-[13 <./figures/Brems_Correction_studies/heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf> <./figures/Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf>]
-<figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_prefit.pdf, id=1920, 655.06181pt x 540.59589pt>
+[13 <./figures/Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf>]
+<figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_prefit.pdf, id=1670, 655.06181pt x 540.59589pt>
 File: figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_prefit.pdf Graphic file (type pdf)
 <use figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_prefit.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_prefit.pdf  used on input line 418.
+Package pdftex.def Info: figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_prefit.pdf  used on input line 410.
 (pdftex.def)             Requested size: 218.51521pt x 180.32741pt.
-<figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_postfit.pdf, id=1921, 655.06181pt x 540.59589pt>
+<figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_postfit.pdf, id=1671, 655.06181pt x 540.59589pt>
 File: figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_postfit.pdf Graphic file (type pdf)
 <use figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_postfit.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_postfit.pdf  used on input line 423.
+Package pdftex.def Info: figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_postfit.pdf  used on input line 415.
 (pdftex.def)             Requested size: 218.51521pt x 180.32741pt.
-<Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_Uncorrected_postfit.pdf, id=1927, 694.03198pt x 602.2663pt>
+<Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_Uncorrected_postfit.pdf, id=1676, 708.34326pt x 602.2663pt>
 File: Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_Uncorrected_postfit.pdf Graphic file (type pdf)
 <use Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_Uncorrected_postfit.pdf>
-Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_Uncorrected_postfit.pdf  used on input line 455.
-(pdftex.def)             Requested size: 145.68143pt x 126.41531pt.
-<Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBrems_postfit.pdf, id=1928, 702.69717pt x 602.2663pt>
+Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_Uncorrected_postfit.pdf  used on input line 445.
+(pdftex.def)             Requested size: 145.68143pt x 123.86055pt.
+<Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBrems_postfit.pdf, id=1677, 717.40839pt x 602.2663pt>
 File: Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBrems_postfit.pdf Graphic file (type pdf)
 <use Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBrems_postfit.pdf>
-Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBrems_postfit.pdf  used on input line 460.
-(pdftex.def)             Requested size: 145.68143pt x 124.85304pt.
-<Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBremsBelle_postfit.pdf, id=1929, 733.60953pt x 602.2663pt>
+Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBrems_postfit.pdf  used on input line 450.
+(pdftex.def)             Requested size: 145.68143pt x 122.29828pt.
+<Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBremsBelle_postfit.pdf, id=1678, 764.7101pt x 602.2663pt>
 File: Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBremsBelle_postfit.pdf Graphic file (type pdf)
 <use Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBremsBelle_postfit.pdf>
-Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBremsBelle_postfit.pdf  used on input line 465.
-(pdftex.def)             Requested size: 145.68143pt x 119.59647pt.
-<Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_Uncorrected_postfit.pdf, id=1930, 728.73193pt x 594.29903pt>
+Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBremsBelle_postfit.pdf  used on input line 455.
+(pdftex.def)             Requested size: 145.68143pt x 114.73505pt.
+<Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_Uncorrected_postfit.pdf, id=1679, 754.21777pt x 597.31029pt>
 File: Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_Uncorrected_postfit.pdf Graphic file (type pdf)
 <use Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_Uncorrected_postfit.pdf>
-Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_Uncorrected_postfit.pdf  used on input line 475.
-(pdftex.def)             Requested size: 145.68143pt x 118.80328pt.
-<Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBrems_postfit.pdf, id=1931, 744.18027pt x 594.29903pt>
+Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_Uncorrected_postfit.pdf  used on input line 465.
+(pdftex.def)             Requested size: 145.68143pt x 115.36766pt.
+<Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBrems_postfit.pdf, id=1680, 772.28528pt x 597.31029pt>
 File: Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBrems_postfit.pdf Graphic file (type pdf)
 <use Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBrems_postfit.pdf>
-Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBrems_postfit.pdf  used on input line 480.
-(pdftex.def)             Requested size: 145.68143pt x 116.33672pt.
-<Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBremsBelle_postfit.pdf, id=1932, 803.40152pt x 594.29903pt>
+Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBrems_postfit.pdf  used on input line 470.
+(pdftex.def)             Requested size: 145.68143pt x 112.66985pt.
+<Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBremsBelle_postfit.pdf, id=1681, 833.51402pt x 597.31029pt>
 File: Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBremsBelle_postfit.pdf Graphic file (type pdf)
 <use Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBremsBelle_postfit.pdf>
-Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBremsBelle_postfit.pdf  used on input line 485.
-(pdftex.def)             Requested size: 145.68143pt x 107.75813pt.
+Package pdftex.def Info: Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBremsBelle_postfit.pdf  used on input line 475.
+(pdftex.def)             Requested size: 145.68143pt x 104.39415pt.
 
 
-[14 <./figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_prefit.pdf> <./figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_postfit.pdf>]
+[14 <./figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_prefit.pdf> <./figures/Data_vs_MC/pyhf_fits/Mbc_Uncorrected_postfit.pdf> <./figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_prefit.pdf> <./figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_postfit.pdf>]
 
-[15 <./figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_prefit.pdf> <./figures/Data_vs_MC/pyhf_fits/Mbc_correctBrems_postfit.pdf> <./Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_Uncorrected_postfit.pdf> <./Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBrems_postfit.pdf> <./Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBremsBelle_postfit.pdf> <./Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_Uncorrected_postfit.pdf> <./Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBrems_postfit.pdf> <./Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBremsBelle_postfit.pdf>]
-<figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBrems.pdf, id=2712, 662.98631pt x 541.3644pt>
+[15 <./Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_Uncorrected_postfit.pdf> <./Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBrems_postfit.pdf> <./Figures/Data_vs_MC/photon_plots/Jpsi_relshift_mu_vs_el_CorrectBremsBelle_postfit.pdf> <./Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_Uncorrected_postfit.pdf> <./Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBrems_postfit.pdf> <./Figures/Data_vs_MC/photon_plots/deltaE_mu_vs_el_correctBremsBelle_postfit.pdf>]
+<figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBrems.pdf, id=2465, 662.98631pt x 541.3644pt>
 File: figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBrems.pdf Graphic file (type pdf)
 <use figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBrems.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBrems.pdf  used on input line 516.
+Package pdftex.def Info: figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBrems.pdf  used on input line 506.
 (pdftex.def)             Requested size: 218.51521pt x 178.42776pt.
-<figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf, id=2713, 690.08755pt x 541.3644pt>
+<figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf, id=2466, 690.08755pt x 541.3644pt>
 File: figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf Graphic file (type pdf)
 <use figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf  used on input line 521.
+Package pdftex.def Info: figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf  used on input line 511.
 (pdftex.def)             Requested size: 218.51521pt x 171.42282pt.
+<figures/Brems_Correction_studies/photon_energy_muons/CorrectBrems_photon_energy_muons.pdf, id=2467, 578.16pt x 433.62pt>
+File: figures/Brems_Correction_studies/photon_energy_muons/CorrectBrems_photon_energy_muons.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/photon_energy_muons/CorrectBrems_photon_energy_muons.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/photon_energy_muons/CorrectBrems_photon_energy_muons.pdf  used on input line 521.
+(pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
+<figures/Brems_Correction_studies/photon_energy_muons/CorrectBremsBelle_photon_energy_muons.pdf, id=2468, 578.16pt x 433.62pt>
+File: figures/Brems_Correction_studies/photon_energy_muons/CorrectBremsBelle_photon_energy_muons.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/photon_energy_muons/CorrectBremsBelle_photon_energy_muons.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/photon_energy_muons/CorrectBremsBelle_photon_energy_muons.pdf  used on input line 526.
+(pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
 
 
-[16 <./figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBrems.pdf> <./figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf>]
-<figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBrems.pdf, id=2888, 641.45273pt x 535.05959pt>
+[16 <./figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBrems.pdf> <./figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf> <./figures/Brems_Correction_studies/photon_energy_muons/CorrectBrems_photon_energy_muons.pdf> <./figures/Brems_Correction_studies/photon_energy_muons/CorrectBremsBelle_photon_energy_muons.pdf>]
+<figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBrems.pdf, id=2727, 641.45273pt x 535.05959pt>
 File: figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBrems.pdf Graphic file (type pdf)
 <use figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBrems.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBrems.pdf  used on input line 535.
+Package pdftex.def Info: figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBrems.pdf  used on input line 544.
 (pdftex.def)             Requested size: 218.51521pt x 182.2689pt.
-<figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBremsBelle.pdf, id=2889, 641.45273pt x 535.05959pt>
+<figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBremsBelle.pdf, id=2728, 641.45273pt x 535.05959pt>
 File: figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBremsBelle.pdf Graphic file (type pdf)
 <use figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBremsBelle.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBremsBelle.pdf  used on input line 540.
+Package pdftex.def Info: figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBremsBelle.pdf  used on input line 549.
 (pdftex.def)             Requested size: 218.51521pt x 182.2689pt.
-<figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBrems.pdf, id=2890, 641.85622pt x 534.35382pt>
+<figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBrems.pdf, id=2729, 641.85622pt x 534.35382pt>
 File: figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBrems.pdf Graphic file (type pdf)
 <use figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBrems.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBrems.pdf  used on input line 545.
+Package pdftex.def Info: figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBrems.pdf  used on input line 554.
 (pdftex.def)             Requested size: 218.51521pt x 181.91434pt.
-<figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBremsBelle.pdf, id=2891, 641.85622pt x 534.35382pt>
+<figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBremsBelle.pdf, id=2730, 641.85622pt x 534.35382pt>
 File: figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBremsBelle.pdf Graphic file (type pdf)
 <use figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBremsBelle.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBremsBelle.pdf  used on input line 550.
+Package pdftex.def Info: figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBremsBelle.pdf  used on input line 559.
 (pdftex.def)             Requested size: 218.51521pt x 181.91434pt.
-<figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf, id=2892, 692.91563pt x 472.77942pt>
-File: figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf Graphic file (type pdf)
-<use figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf  used on input line 565.
-(pdftex.def)             Requested size: 364.19664pt x 248.49425pt.
 
 
 [17 <./figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBrems.pdf> <./figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBremsBelle.pdf> <./figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBrems.pdf> <./figures/Data_vs_MC/photon_plots/delta_theta_lm_CorrectBremsBelle.pdf>]
+<figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf, id=3021, 692.91563pt x 472.77942pt>
+File: figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf Graphic file (type pdf)
+<use figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf>
+Package pdftex.def Info: figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf  used on input line 574.
+(pdftex.def)             Requested size: 364.19664pt x 248.49425pt.
 
-[18 <./figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf>])
 
-[19] (./note.bbl)
+LaTeX Warning: Reference `fig:deltaE_comparison' on page 18 undefined on input line 579.
 
-[20
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_el_data.pdf, id=3023, 579.30238pt x 490.7679pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_el_data.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_el_data.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_el_data.pdf  used on input line 588.
+(pdftex.def)             Requested size: 218.51521pt x 185.11584pt.
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_mu_data.pdf, id=3024, 579.30238pt x 492.61856pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_mu_data.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_mu_data.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_mu_data.pdf  used on input line 593.
+(pdftex.def)             Requested size: 218.51521pt x 185.81392pt.
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_el_data.pdf, id=3025, 579.30238pt x 490.7679pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_el_data.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_el_data.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_el_data.pdf  used on input line 598.
+(pdftex.def)             Requested size: 218.51521pt x 185.11584pt.
+</Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_mu_data.pdf, id=3026, 579.30238pt x 492.61856pt>
+File: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_mu_data.pdf Graphic file (type pdf)
+<use /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_mu_data.pdf>
+Package pdftex.def Info: /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_mu_data.pdf  used on input line 603.
+(pdftex.def)             Requested size: 218.51521pt x 185.81392pt.
+
+
+[18 <./figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf>]
+
+[19 </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_el_data.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_mu_data.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_el_data.pdf> </Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_mu_data.pdf>]
+
+[20])
+
+[21] (./note.bbl)
+
+[22
 
 ] (./material.tex
-<figures/Data_vs_MC/scatter_diag/photon_truth.pdf, id=3298, 665.99756pt x 541.36446pt>
-File: figures/Data_vs_MC/scatter_diag/photon_truth.pdf Graphic file (type pdf)
-<use figures/Data_vs_MC/scatter_diag/photon_truth.pdf>
-Package pdftex.def Info: figures/Data_vs_MC/scatter_diag/photon_truth.pdf  used on input line 9.
-(pdftex.def)             Requested size: 227.62204pt x 185.02795pt.
-<figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf, id=3299, 578.16pt x 361.35pt>
+<figures/Data_vs_MC/CorrectBrems_mc_stack_corrected_only.pdf, id=3470, 650.43pt x 433.62pt>
+File: figures/Data_vs_MC/CorrectBrems_mc_stack_corrected_only.pdf Graphic file (type pdf)
+<use figures/Data_vs_MC/CorrectBrems_mc_stack_corrected_only.pdf>
+Package pdftex.def Info: figures/Data_vs_MC/CorrectBrems_mc_stack_corrected_only.pdf  used on input line 9.
+(pdftex.def)             Requested size: 227.62204pt x 151.74942pt.
+<figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf, id=3471, 578.16pt x 361.35pt>
 File: figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf Graphic file (type pdf)
 <use figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf>
 Package pdftex.def Info: figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf  used on input line 27.
 (pdftex.def)             Requested size: 218.51521pt x 136.57007pt.
-<figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf, id=3300, 578.16pt x 361.35pt>
+<figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf, id=3472, 578.16pt x 361.35pt>
 File: figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf Graphic file (type pdf)
 <use figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf>
 Package pdftex.def Info: figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf  used on input line 32.
@@ -907,17 +928,41 @@ Package pdftex.def Info: figures/plots_clusterTimeNorm/momentum_residual_cluster
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
+
+
+[23
+
+ <./figures/Data_vs_MC/CorrectBrems_mc_stack_corrected_only.pdf>]
+<figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_tail_frac_heatmap.pdf, id=3565, 921.47455pt x 569.96562pt>
+File: figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_tail_frac_heatmap.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_tail_frac_heatmap.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_tail_frac_heatmap.pdf  used on input line 46.
+(pdftex.def)             Requested size: 218.51521pt x 135.15952pt.
+<figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_tail_frac_heatmap.pdf, id=3566, 921.47455pt x 569.96562pt>
+File: figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_tail_frac_heatmap.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_tail_frac_heatmap.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_tail_frac_heatmap.pdf  used on input line 51.
+(pdftex.def)             Requested size: 218.51521pt x 135.15952pt.
+<figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_tail_frac_heatmap.pdf, id=3567, 921.6pt x 569.96562pt>
+File: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_tail_frac_heatmap.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_tail_frac_heatmap.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_tail_frac_heatmap.pdf  used on input line 56.
+(pdftex.def)             Requested size: 218.51521pt x 135.13342pt.
+<figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_tail_frac_heatmap.pdf, id=3568, 921.6pt x 569.96562pt>
+File: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_tail_frac_heatmap.pdf Graphic file (type pdf)
+<use figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_tail_frac_heatmap.pdf>
+Package pdftex.def Info: figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_tail_frac_heatmap.pdf  used on input line 61.
+(pdftex.def)             Requested size: 218.51521pt x 135.13342pt.
 )
 
-[21
-
- <./figures/Data_vs_MC/scatter_diag/photon_truth.pdf>]
-
-[22 <./figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf> <./figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf>] (./note.aux)
+[24 <./figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf> <./figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_tail_frac_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_tail_frac_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_tail_frac_heatmap.pdf> <./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_tail_frac_heatmap.pdf>] (./note.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
  ***********
+
+
+LaTeX Warning: There were undefined references.
 
 
 LaTeX Warning: There were multiply-defined labels.
@@ -926,18 +971,18 @@ Package rerunfilecheck Info: File `note.out' has not changed.
 (rerunfilecheck)             Checksum: 09D092566177C8B28F414B236D7F657F;1704.
  ) 
 Here is how much of TeX's memory you used:
- 23682 strings out of 473190
- 470666 string characters out of 5704335
- 817814 words of memory out of 5000000
- 46023 multiletter control sequences out of 15000+600000
+ 23738 strings out of 473190
+ 471483 string characters out of 5704335
+ 820591 words of memory out of 5000000
+ 46068 multiletter control sequences out of 15000+600000
  574135 words of font info for 96 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 104i,11n,104p,1597b,552s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 104i,11n,104p,1597b,541s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb></opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb>
-Output written on note.pdf (23 pages, 3161215 bytes).
+Output written on note.pdf (25 pages, 3365819 bytes).
 PDF statistics:
- 3652 PDF objects out of 4296 (max. 8388607)
- 1301 compressed objects within 14 object streams
- 500 named destinations out of 1000 (max. 500000)
- 316 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 4250 PDF objects out of 4296 (max. 8388607)
+ 1466 compressed objects within 15 object streams
+ 511 named destinations out of 1000 (max. 500000)
+ 346 words of extra memory for PDF output out of 10000 (max. 10000000)
 

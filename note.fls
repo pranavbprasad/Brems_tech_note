@@ -372,26 +372,6 @@ INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Gra
 INPUT /opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/tfm/public/cm/cmtt12.tfm
 INPUT /opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/tfm/jknappen/ec/tcrm1200.tfm
 INPUT /opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf
-INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf
 INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf
 INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf
 INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_momentum.pdf
@@ -402,31 +382,46 @@ INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Gra
 INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf
 INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf
 INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_momentum.pdf
+INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf
+INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf
+INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf
+INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf
+INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_e+_diffJpsi.pdf
+INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf
+INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf
+INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf
+INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf
+INPUT ./figures/Brems_Correction_studies/momentum_residuals/momentum_residuals_nobrems/nobrems_mu+_diffJpsi.pdf
+INPUT ./figures/Brems_Correction_studies/special/special_momentum_comparison.pdf
+INPUT ./figures/Brems_Correction_studies/special/special_momentum_comparison.pdf
+INPUT ./figures/Brems_Correction_studies/special/special_momentum_comparison.pdf
+INPUT ./figures/Brems_Correction_studies/special/special_momentum_comparison.pdf
+INPUT ./figures/Brems_Correction_studies/special/special_momentum_comparison.pdf
 INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png
 INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png
 INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png
 INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png
 INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/Screenshot 2025-09-15 at 22.11.40.png
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbrems_e-_CorrectBrems_Electron_momentum_std_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/momentum_residuals/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_momentum_std_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbrems_e-_CorrectBrems_Electron_tail_fraction_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/tail_analysis/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_tail_fraction_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_all_momentum_std_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_all_momentum_std_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_all_momentum_std_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_all_momentum_std_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_all_momentum_std_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_momentum_std_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_momentum_std_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_momentum_std_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_momentum_std_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_momentum_std_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_all_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_all_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_all_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_all_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_all_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_all_tail_frac_heatmap.pdf
 INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_momentum_rms_heatmap.pdf
 INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_momentum_rms_heatmap.pdf
 INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_momentum_rms_heatmap.pdf
@@ -447,26 +442,11 @@ INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momen
 INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momentum_rms_heatmap.pdf
 INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momentum_rms_heatmap.pdf
 INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_momentum_rms_heatmap.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_e+.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf
-INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Brems_Correction_studies/special_comparison/special_diffJpsi_mu+.pdf
-INPUT ./figures/Brems_Correction_studies/heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf
-INPUT ./figures/Brems_Correction_studies/heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf
-INPUT ./figures/Brems_Correction_studies/heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf
-INPUT ./figures/Brems_Correction_studies/heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf
-INPUT ./figures/Brems_Correction_studies/heatmaps/electron_correctbrems_e-_CorrectBrems_Electron_jpsi_std_heatmap.pdf
-INPUT ./figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf
-INPUT ./figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf
-INPUT ./figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf
-INPUT ./figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf
-INPUT ./figures/Brems_Correction_studies/heatmaps/electron_correctbremsbelle_e-_CorrectBremsBelle_Electron_jpsi_std_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/special/special_jpsi_comparison.pdf
+INPUT ./figures/Brems_Correction_studies/special/special_jpsi_comparison.pdf
+INPUT ./figures/Brems_Correction_studies/special/special_jpsi_comparison.pdf
+INPUT ./figures/Brems_Correction_studies/special/special_jpsi_comparison.pdf
+INPUT ./figures/Brems_Correction_studies/special/special_jpsi_comparison.pdf
 INPUT ./figures/Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf
 INPUT ./figures/Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf
 INPUT ./figures/Data_vs_MC/scatter_diag/scatter_JpsiInvM_vs_dE_Uncorrected.pdf
@@ -531,6 +511,16 @@ INPUT ./figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf
 INPUT ./figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf
 INPUT ./figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf
 INPUT ./figures/Data_vs_MC/photon_plots/photon_E_combined_CorrectBremsBelle.pdf
+INPUT ./figures/Brems_Correction_studies/photon_energy_muons/CorrectBrems_photon_energy_muons.pdf
+INPUT ./figures/Brems_Correction_studies/photon_energy_muons/CorrectBrems_photon_energy_muons.pdf
+INPUT ./figures/Brems_Correction_studies/photon_energy_muons/CorrectBrems_photon_energy_muons.pdf
+INPUT ./figures/Brems_Correction_studies/photon_energy_muons/CorrectBrems_photon_energy_muons.pdf
+INPUT ./figures/Brems_Correction_studies/photon_energy_muons/CorrectBrems_photon_energy_muons.pdf
+INPUT ./figures/Brems_Correction_studies/photon_energy_muons/CorrectBremsBelle_photon_energy_muons.pdf
+INPUT ./figures/Brems_Correction_studies/photon_energy_muons/CorrectBremsBelle_photon_energy_muons.pdf
+INPUT ./figures/Brems_Correction_studies/photon_energy_muons/CorrectBremsBelle_photon_energy_muons.pdf
+INPUT ./figures/Brems_Correction_studies/photon_energy_muons/CorrectBremsBelle_photon_energy_muons.pdf
+INPUT ./figures/Brems_Correction_studies/photon_energy_muons/CorrectBremsBelle_photon_energy_muons.pdf
 INPUT ./figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBrems.pdf
 INPUT ./figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBrems.pdf
 INPUT ./figures/Data_vs_MC/photon_plots/delta_phi_lm_CorrectBrems.pdf
@@ -555,6 +545,26 @@ INPUT ./figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf
 INPUT ./figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf
 INPUT ./figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf
 INPUT ./figures/Data_vs_MC/scatter_diag/momentum_residual_dphi_selected.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_el_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_el_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_el_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_el_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_el_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_mu_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_mu_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_mu_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_mu_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbrems_mu_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_el_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_el_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_el_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_el_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_el_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_mu_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_mu_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_mu_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_mu_data.pdf
+INPUT /Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/figures/Data_vs_MC/photon_plots/deltaE_heatmap_corr_vs_uncorr_correctbremsbelle_mu_data.pdf
 INPUT /opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm
 INPUT ./note.bbl
 INPUT ./note.bbl
@@ -564,11 +574,11 @@ INPUT ./material.tex
 INPUT ./material.tex
 INPUT ./material.tex
 INPUT material.tex
-INPUT ./figures/Data_vs_MC/scatter_diag/photon_truth.pdf
-INPUT ./figures/Data_vs_MC/scatter_diag/photon_truth.pdf
-INPUT ./figures/Data_vs_MC/scatter_diag/photon_truth.pdf
-INPUT ./figures/Data_vs_MC/scatter_diag/photon_truth.pdf
-INPUT ./figures/Data_vs_MC/scatter_diag/photon_truth.pdf
+INPUT ./figures/Data_vs_MC/CorrectBrems_mc_stack_corrected_only.pdf
+INPUT ./figures/Data_vs_MC/CorrectBrems_mc_stack_corrected_only.pdf
+INPUT ./figures/Data_vs_MC/CorrectBrems_mc_stack_corrected_only.pdf
+INPUT ./figures/Data_vs_MC/CorrectBrems_mc_stack_corrected_only.pdf
+INPUT ./figures/Data_vs_MC/CorrectBrems_mc_stack_corrected_only.pdf
 INPUT ./figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf
 INPUT ./figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf
 INPUT ./figures/plots_clusterTimeNorm/photon_energy_clusterTimeNorm.pdf
@@ -579,6 +589,26 @@ INPUT ./figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf
 INPUT ./figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf
 INPUT ./figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf
 INPUT ./figures/plots_clusterTimeNorm/momentum_residual_clusterTimeNorm.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_tail_frac_heatmap.pdf
+INPUT ./figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_tail_frac_heatmap.pdf
 INPUT note.aux
 INPUT ./note.out
 INPUT ./note.out

@@ -6,7 +6,7 @@ the photons to do not have truth matching information.
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.5\textwidth]{figures/Data_vs_MC/scatter_diag/photon_truth.pdf}
+    \includegraphics[width=0.5\textwidth]{figures/Data_vs_MC/CorrectBrems_mc_stack_corrected_only.pdf}
     \caption{Photon truth matching information}
     \label{fig:photon_truth_matching}
 \end{figure}
@@ -37,3 +37,30 @@ The secondary decay processes photons are not stored due to the large number of 
 
 
 This study was done to add a additional selection using a normalized cluster time variable. The normalized cluster time is defined as the difference between the cluster time and the expected time of flight for a photon from the interaction point to the cluster position, divided by the timing resolution of the detector. This selection was added to see if it could help to reduce the background from accidental photons, which are photons that are not produced in the same interaction as the electron track, but are instead produced in other interactions or from noise in the detector. The results of this study are shown in figure~\ref{fig:cluster_time_normalization}. The RMS and the other metrics indicate that the selection has a minimal impact on the reconstructed photon energy distribution as shown in the summary Table \ref{tab:summary_performances}. This small sample run on exp12 MC16rd showed that the selection had no major effect on reconstructed photon energy distribution but the selection was added to the recommendation as there may be some improvement in the background reduction. It would be useful for future studies to explore the impact of this selection on the overall performance of the algorithms. This is could be done when the Truth matched photon information is available, as it would allow for a more detailed study of the impact of this selection on the truly GEANT4 brems photons. 
+
+
+\begin{figure}[h!]
+\centering
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Brems_Correction_studies/heatmaps/correctbrems_barrel_tail_frac_heatmap.pdf}
+    \end{minipage}
+\hfill
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Brems_Correction_studies/heatmaps/correctbrems_endcap_tail_frac_heatmap.pdf}
+    \end{minipage}
+    \\
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Brems_Correction_studies/heatmaps/correctbremsbelle_barrel_tail_frac_heatmap.pdf}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/Brems_Correction_studies/heatmaps/correctbremsbelle_endcap_tail_frac_heatmap.pdf}
+    \end{minipage}
+    \caption{Comparison of the tail fraction for barrel and endcap regions for both bremsstrahlung recovery methods.}
+    \label{fig:barrel_endcap_comparison_tailfraction}
+\end{figure}
+

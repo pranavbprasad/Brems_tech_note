@@ -2,8 +2,10 @@
 
 Bremsstrahlung radiation leads to  energy loss for electrons traversing detector material, resulting in degraded momentum reconstruction and pronounced radiative tails. In this study, we evaluate and compare two bremsstrahlung recovery algorithms implemented in Belle II: the legacy \texttt{correctBremsBelle} method and the updated \texttt{correctBrems} approach. Using $B^{-} \rightarrow J/\psi(\ell^{+}\ell^{-})K^{-}$ decays, we systematically scan photon energy thresholds and angular acceptance parameters to optimize reconstruction performance.
 
-Performance is assessed using momentum residual distributions, RMS resolution, with the muon channel serving as a control. Both algorithms significantly improve electron momentum reconstruction relative to the uncorrected case, reducing radiative tails and sharpening the $J/\psi$ mass peak. However, \texttt{correctBrems} shows lower rate (factor 3) of missasociated photons, indicating more effective recovery of bremsstrahlung photons. 
+Performance is assessed using momentum residual distributions, RMS resolution, with the muon channel serving as a control. Both algorithms significantly improve electron momentum reconstruction relative to the uncorrected case, reducing radiative tails and improving the $J/\psi$ mass peak. However, \texttt{correctBrems} shows lower rate (factor 3) of missasociated photons, indicating more effective recovery of bremsstrahlung photons. 
 
-Comparisons between data and Monte Carlo simulations also show acceptable agreement across all observables. Both methods yield comparable improvements in $J/\psi$ mass resolution, but \texttt{correctBrems} provides a cleaner and more robust reconstruction with reduced sensitivity to detector geometry effects.
+Comparisons between data and Monte Carlo simulations  show acceptable agreement across all observables. Both methods yield comparable improvements in $J/\psi$ mass resolution, but \texttt{correctBrems} provides a cleaner and more robust reconstruction with less sensitivity to parameter variations. 
 
-We therefore recommend \texttt{correctBrems} as the default bremsstrahlung recovery algorithm for future Belle II analyses, with optimized settings of $E_{\gamma}^{\mathrm{min}} \approx 20~\mathrm{MeV}$ and $\texttt{maxAcceptance} \leq 3$. There are no benefits of using the \texttt{correctBremsBelle} routine since release-08.
+The improved performance of \texttt{correctBrems} support its recommendation as the default bremsstrahlung recovery algorithm for future Belle II analyses, with optimized settings of $E_{\gamma}^{\mathrm{min}} \approx 20~\mathrm{MeV}$ and $\texttt{maxAcceptance} \leq 3$. There are no benefits of using the \texttt{correctBremsBelle} routine since release-08.
+
+

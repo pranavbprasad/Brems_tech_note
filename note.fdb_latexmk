@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex note"] 1778859218.16414 "note.aux" "note.bbl" "note" 1778859219.87663 0
+["bibtex note"] 1778859218.16414 "note.aux" "note.bbl" "note" 1779265323.02105 0
   "./belle2.bst" 1765838913.6072 24161 ecfa31892b7d054c9686b67e189ebfcb ""
   "./references.bib" 1774472157.00289 19602 48a8254f80f98f3186b84aed39435d33 ""
-  "note.aux" 1778859219.58656 18275 af4565fd012f90af24802d494eb11ab8 "pdflatex"
+  "note.aux" 1779265321.36836 18275 af4565fd012f90af24802d494eb11ab8 "pdflatex"
   (generated)
   "note.bbl"
   "note.blg"
   (rewritten before read)
-["pdflatex"] 1778859218.25755 "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" "note.pdf" "note" 1778859219.87689 0
+["pdflatex"] 1779265315.80156 "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" "note.pdf" "note" 1779265323.02155 0
   "/Users/pranavprasad/Library/CloudStorage/OneDrive-UniversityofVictoria/Grad School/Belle-II/Technical_notes/Brems_tech_note/note.tex" 1766009446.52803 1268 174a4042af2128c6c2cf1319209af223 ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1741388039 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/opt/homebrew/Cellar/texlive/20250308_2/share/texmf-dist/fonts/map/fontname/texfonts.map" 1741388039 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -256,13 +256,13 @@
   "figures/special/muon_mom_optimal.pdf" 1778856544.35403 27779 1d01c9462abe13098acc00e9269b455b ""
   "figures/special/muon_mom_overcorrected.pdf" 1778856544.36316 28936 8162e50a7d001cf37a01662f3867196e ""
   "figures/special/muon_mom_uncorr_only.pdf" 1778856544.81969 25263 ccc153830873c7337d2816d2004019b7 ""
-  "instructions.tex" 1778859216.08871 51172 b003d3a634a1afbb5a7c79c262c74b69 ""
+  "instructions.tex" 1779265314.71683 51172 127912c0bd27d2aa8ab3716c716fcb73 ""
   "material.tex" 1778777397.42887 4899 35cfbdd7a23695a35623758018b1952a ""
-  "note.aux" 1778859219.58656 18275 af4565fd012f90af24802d494eb11ab8 "pdflatex"
+  "note.aux" 1779265321.36836 18275 af4565fd012f90af24802d494eb11ab8 "pdflatex"
   "note.bbl" 1778859218.25268 910 e11b0bc090b867f4f6c90eeb2298341a "bibtex note"
-  "note.out" 1778859219.58893 1883 9579c6753b4e16b58c138b06c275a290 "pdflatex"
+  "note.out" 1779265321.38215 1883 9579c6753b4e16b58c138b06c275a290 "pdflatex"
   "note.tex" 1766009446.52803 1268 174a4042af2128c6c2cf1319209af223 ""
-  "note.toc" 1778859219.58925 1502 ecdb388d2dfc0aa17993229897640165 "pdflatex"
+  "note.toc" 1779265321.38673 1502 ecdb388d2dfc0aa17993229897640165 "pdflatex"
   "title.tex" 1777418917.35421 171 1ae7b865b13942a04c97f0bad370434b ""
   (generated)
   "note.aux"
